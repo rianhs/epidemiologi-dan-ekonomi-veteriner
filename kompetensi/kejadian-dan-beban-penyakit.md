@@ -1,7 +1,7 @@
 ---
 title: "C5. Kejadian dan beban penyakit"
 toc: true
-toc-title: Subkompetensi
+toc-title: "Kompetensi C5 [Kejadian dan beban penyakit]{.toc-name}"
 listing:
   - id: m-s5-1
     contents:
@@ -111,16 +111,17 @@ listing:
 ---
 
 ```{=html}
-<div class="comp-intro" style="--dc:var(--d1)">
-<p class="comp-domain"><a href="../bahan-ajar.html#d1"><span class="dot"></span>Tahap 1: Apa yang terjadi?</a></p>
-<p class="comp-lead">Mengukur kejadian dan beban penyakit.</p>
-<dl class="comp-facts"><div><dt>Subkompetensi</dt><dd>7</dd></div></dl>
+<header class="page-head" style="--dc:var(--d1)">
+<nav class="crumb" aria-label="Jejak halaman"><a href="../bahan-ajar.html">Bahan ajar</a><span aria-hidden="true">›</span><a href="../bahan-ajar.html#d1">Tahap 1</a></nav>
+<h1>Kejadian dan beban penyakit</h1>
+<p class="page-lead">Mengukur kejadian dan beban penyakit.</p>
+<dl class="page-facts"><div><dt>Kode</dt><dd>C5</dd></div><div><dt>Tahap 1</dt><dd><span class="dot"></span>Apa yang terjadi?</dd></div><div><dt>Subkompetensi</dt><dd>7</dd></div></dl>
+</header>
 <div class="comp-links">
 <div><h2 class="mini-title">Prasyarat</h2><ul><li><a href="populasi-unit-dan-kasus.html"><span class="code">C2</span> Populasi, unit, dan kasus</a></li><li><a href="../peta-subkompetensi.html#x-skills"><span class="code">X2</span> Menafsirkan interval kepercayaan untuk proporsi atau rerata</a></li></ul></div>
 <div><h2 class="mini-title">Lanjutan</h2><ul><li><a href="pola-menurut-hewan-tempat-dan-waktu.html"><span class="code">C6</span> Pola menurut hewan, tempat, dan waktu</a></li><li><a href="perbandingan-kelompok-dan-asosiasi.html"><span class="code">C8</span> Perbandingan kelompok dan asosiasi</a></li><li><a href="risiko-masuk-dan-menyebarnya-penyakit.html"><span class="code">C14</span> Risiko masuk dan menyebarnya penyakit</a></li><li><a href="dampak-ekonomi-penyakit.html"><span class="code">C16</span> Dampak ekonomi penyakit</a></li></ul></div>
 </div>
 <p class="comp-howto">Pelajari subkompetensi secara berurutan.</p>
-</div>
 ```
 
 ## S5.1 Prevalensi titik dan prevalensi periode {#s5-1}

@@ -1,7 +1,7 @@
 ---
 title: "C3. Sumber data dan penarikan sampel"
 toc: true
-toc-title: Subkompetensi
+toc-title: "Kompetensi C3 [Sumber data dan penarikan sampel]{.toc-name}"
 listing:
   - id: m-s3-1
     contents:
@@ -186,16 +186,17 @@ listing:
 ---
 
 ```{=html}
-<div class="comp-intro" style="--dc:var(--d1)">
-<p class="comp-domain"><a href="../bahan-ajar.html#d1"><span class="dot"></span>Tahap 1: Apa yang terjadi?</a></p>
-<p class="comp-lead">Memilih sumber data dan strategi penarikan sampel untuk suatu tujuan, dan menghitung ukuran sampel.</p>
-<dl class="comp-facts"><div><dt>Subkompetensi</dt><dd>12</dd></div></dl>
+<header class="page-head" style="--dc:var(--d1)">
+<nav class="crumb" aria-label="Jejak halaman"><a href="../bahan-ajar.html">Bahan ajar</a><span aria-hidden="true">›</span><a href="../bahan-ajar.html#d1">Tahap 1</a></nav>
+<h1>Sumber data dan penarikan sampel</h1>
+<p class="page-lead">Memilih sumber data dan strategi penarikan sampel untuk suatu tujuan, dan menghitung ukuran sampel.</p>
+<dl class="page-facts"><div><dt>Kode</dt><dd>C3</dd></div><div><dt>Tahap 1</dt><dd><span class="dot"></span>Apa yang terjadi?</dd></div><div><dt>Subkompetensi</dt><dd>12</dd></div></dl>
+</header>
 <div class="comp-links">
 <div><h2 class="mini-title">Prasyarat</h2><ul><li><a href="cara-berpikir-epidemiologi-dan-ekonomi.html"><span class="code">C1</span> Cara berpikir epidemiologi dan ekonomi</a></li><li><a href="populasi-unit-dan-kasus.html"><span class="code">C2</span> Populasi, unit, dan kasus</a></li><li><a href="../peta-subkompetensi.html#x-skills"><span class="code">X2</span> Menafsirkan interval kepercayaan untuk proporsi atau rerata</a></li><li><a href="../peta-subkompetensi.html#x-skills"><span class="code">X3</span> Menerapkan aturan probabilitas dasar (komplemen, kejadian bebas, aturan perkalian)</a></li></ul></div>
 <div><h2 class="mini-title">Lanjutan</h2><ul><li><a href="kualitas-uji-diagnostik.html"><span class="code">C4</span> Kualitas uji diagnostik</a></li><li><a href="sistem-surveilans.html"><span class="code">C7</span> Sistem surveilans</a></li><li><a href="telaah-laporan-kajian-observasional.html"><span class="code">C10</span> Telaah laporan kajian observasional</a></li><li><a href="rancangan-kajian-observasional.html"><span class="code">C11</span> Rancangan kajian observasional</a></li></ul></div>
 </div>
 <p class="comp-howto">Pelajari subkompetensi secara berurutan.</p>
-</div>
 ```
 
 ## S3.1 Pendekatan informasi kesehatan populasi {#s3-1}

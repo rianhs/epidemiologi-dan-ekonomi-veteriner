@@ -1,7 +1,7 @@
 ---
 title: "C16. Dampak ekonomi penyakit"
 toc: true
-toc-title: Subkompetensi
+toc-title: "Kompetensi C16 [Dampak ekonomi penyakit]{.toc-name}"
 listing:
   - id: m-s16-1
     contents:
@@ -126,16 +126,17 @@ listing:
 ---
 
 ```{=html}
-<div class="comp-intro" style="--dc:var(--d4)">
-<p class="comp-domain"><a href="../bahan-ajar.html#d4"><span class="dot"></span>Tahap 4: Apa yang perlu dilakukan?</a></p>
-<p class="comp-lead">Memperkirakan dampak ekonomi sebuah penyakit.</p>
-<dl class="comp-facts"><div><dt>Subkompetensi</dt><dd>8</dd></div></dl>
+<header class="page-head" style="--dc:var(--d4)">
+<nav class="crumb" aria-label="Jejak halaman"><a href="../bahan-ajar.html">Bahan ajar</a><span aria-hidden="true">›</span><a href="../bahan-ajar.html#d4">Tahap 4</a></nav>
+<h1>Dampak ekonomi penyakit</h1>
+<p class="page-lead">Memperkirakan dampak ekonomi sebuah penyakit.</p>
+<dl class="page-facts"><div><dt>Kode</dt><dd>C16</dd></div><div><dt>Tahap 4</dt><dd><span class="dot"></span>Apa yang perlu dilakukan?</dd></div><div><dt>Subkompetensi</dt><dd>8</dd></div></dl>
+</header>
 <div class="comp-links">
 <div><h2 class="mini-title">Prasyarat</h2><ul><li><a href="cara-berpikir-epidemiologi-dan-ekonomi.html"><span class="code">C1</span> Cara berpikir epidemiologi dan ekonomi</a></li><li><a href="kejadian-dan-beban-penyakit.html"><span class="code">C5</span> Kejadian dan beban penyakit</a></li></ul></div>
 <div><h2 class="mini-title">Lanjutan</h2><ul><li><a href="perbandingan-ekonomi-dan-pengambilan-keputusan.html"><span class="code">C17</span> Perbandingan ekonomi dan pengambilan keputusan</a></li></ul></div>
 </div>
 <p class="comp-howto">Pelajari subkompetensi secara berurutan.</p>
-</div>
 ```
 
 ## S16.1 Penyakit dan nilai produksi {#s16-1}

@@ -1,7 +1,7 @@
 ---
 title: "C13. Penyebaran dan model penyakit"
 toc: true
-toc-title: Subkompetensi
+toc-title: "Kompetensi C13 [Penyebaran dan model penyakit]{.toc-name}"
 listing:
   - id: m-s13-1
     contents:
@@ -111,16 +111,17 @@ listing:
 ---
 
 ```{=html}
-<div class="comp-intro" style="--dc:var(--d3)">
-<p class="comp-domain"><a href="../bahan-ajar.html#d3"><span class="dot"></span>Tahap 3: Apa yang dapat terjadi?</a></p>
-<p class="comp-lead">Memproyeksikan penyebaran penyakit dalam populasi dengan model kompartemen.</p>
-<dl class="comp-facts"><div><dt>Subkompetensi</dt><dd>7</dd></div></dl>
+<header class="page-head" style="--dc:var(--d3)">
+<nav class="crumb" aria-label="Jejak halaman"><a href="../bahan-ajar.html">Bahan ajar</a><span aria-hidden="true">›</span><a href="../bahan-ajar.html#d3">Tahap 3</a></nav>
+<h1>Penyebaran dan model penyakit</h1>
+<p class="page-lead">Memproyeksikan penyebaran penyakit dalam populasi dengan model kompartemen.</p>
+<dl class="page-facts"><div><dt>Kode</dt><dd>C13</dd></div><div><dt>Tahap 3</dt><dd><span class="dot"></span>Apa yang dapat terjadi?</dd></div><div><dt>Subkompetensi</dt><dd>7</dd></div></dl>
+</header>
 <div class="comp-links">
 <div><h2 class="mini-title">Prasyarat</h2><ul><li><a href="populasi-unit-dan-kasus.html"><span class="code">C2</span> Populasi, unit, dan kasus</a></li><li><a href="pola-menurut-hewan-tempat-dan-waktu.html"><span class="code">C6</span> Pola menurut hewan, tempat, dan waktu</a></li></ul></div>
 <div><h2 class="mini-title">Lanjutan</h2><ul><li><a href="risiko-masuk-dan-menyebarnya-penyakit.html"><span class="code">C14</span> Risiko masuk dan menyebarnya penyakit</a></li><li><a href="opsi-intervensi.html"><span class="code">C15</span> Opsi intervensi</a></li><li><a href="evaluasi-intervensi.html"><span class="code">C18</span> Evaluasi intervensi</a></li><li><a href="strategi-terpadu.html"><span class="code">C19</span> Strategi terpadu</a></li></ul></div>
 </div>
 <p class="comp-howto">Pelajari subkompetensi secara berurutan.</p>
-</div>
 ```
 
 ## S13.1 Populasi sebagai kompartemen {#s13-1}

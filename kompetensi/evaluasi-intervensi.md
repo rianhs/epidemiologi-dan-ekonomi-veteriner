@@ -1,7 +1,7 @@
 ---
 title: "C18. Evaluasi intervensi"
 toc: true
-toc-title: Subkompetensi
+toc-title: "Kompetensi C18 [Evaluasi intervensi]{.toc-name}"
 listing:
   - id: m-s18-1
     contents:
@@ -111,16 +111,17 @@ listing:
 ---
 
 ```{=html}
-<div class="comp-intro" style="--dc:var(--d5)">
-<p class="comp-domain"><a href="../bahan-ajar.html#d5"><span class="dot"></span>Tahap 5: Apakah intervensinya berhasil?</a></p>
-<p class="comp-lead">Mengevaluasi apakah sebuah intervensi berhasil.</p>
-<dl class="comp-facts"><div><dt>Subkompetensi</dt><dd>7</dd></div></dl>
+<header class="page-head" style="--dc:var(--d5)">
+<nav class="crumb" aria-label="Jejak halaman"><a href="../bahan-ajar.html">Bahan ajar</a><span aria-hidden="true">›</span><a href="../bahan-ajar.html#d5">Tahap 5</a></nav>
+<h1>Evaluasi intervensi</h1>
+<p class="page-lead">Mengevaluasi apakah sebuah intervensi berhasil.</p>
+<dl class="page-facts"><div><dt>Kode</dt><dd>C18</dd></div><div><dt>Tahap 5</dt><dd><span class="dot"></span>Apakah intervensinya berhasil?</dd></div><div><dt>Subkompetensi</dt><dd>7</dd></div></dl>
+</header>
 <div class="comp-links">
 <div><h2 class="mini-title">Prasyarat</h2><ul><li><a href="sistem-surveilans.html"><span class="code">C7</span> Sistem surveilans</a></li><li><a href="analisis-beberapa-faktor-secara-bersamaan.html"><span class="code">C9</span> Analisis beberapa faktor secara bersamaan</a></li><li><a href="telaah-laporan-kajian-observasional.html"><span class="code">C10</span> Telaah laporan kajian observasional</a></li><li><a href="penyebaran-dan-model-penyakit.html"><span class="code">C13</span> Penyebaran dan model penyakit</a></li><li><a href="opsi-intervensi.html"><span class="code">C15</span> Opsi intervensi</a></li><li><a href="perbandingan-ekonomi-dan-pengambilan-keputusan.html"><span class="code">C17</span> Perbandingan ekonomi dan pengambilan keputusan</a></li></ul></div>
 <div><h2 class="mini-title">Lanjutan</h2><ul><li><a href="strategi-terpadu.html"><span class="code">C19</span> Strategi terpadu</a></li></ul></div>
 </div>
 <p class="comp-howto">Pelajari subkompetensi secara berurutan.</p>
-</div>
 ```
 
 ## S18.1 Tujuan evaluasi dan indikator {#s18-1}

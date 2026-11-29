@@ -78,8 +78,14 @@ def skill_url(k): return f"{comp_url(S[k]['comp'])}#{anc(k)}"
 nC, nS = len(C), len(S)
 
 # ---------------- halaman peta ----------------
-out = ['---', 'title: Peta subkompetensi', 'toc: true', 'toc-depth: 2', 'toc-title: Tahap', '---', '',
+out = ['---', 'title: Peta subkompetensi', 'toc: true', 'toc-depth: 2', 'toc-title: "Bahan ajar [Peta subkompetensi]{.toc-name}"', '---', '',
 '```{=html}',
+'<header class="page-head">',
+'<nav class="crumb" aria-label="Jejak halaman"><a href="bahan-ajar.html">Bahan ajar</a></nav>',
+'<h1>Peta subkompetensi</h1>',
+'<p class="page-lead">Seluruh tahap, kompetensi, dan subkompetensi mata kuliah dalam satu halaman.</p>',
+f'<dl class="page-facts"><div><dt>Tahap</dt><dd>6</dd></div><div><dt>Kompetensi</dt><dd>{nC}</dd></div><div><dt>Subkompetensi</dt><dd>{nS}</dd></div></dl>',
+'</header>',
 '<div class="readme">',
 '<h2 class="readme-title" id="cara-membaca">Cara membaca halaman ini</h2>',
 '<p>Halaman ini memuat keseluruhan subkompetensi pada mata kuliah ini. Terdapat enam tahap yang dibagi menjadi 19 kompetensi dan 137 subkompetensi.</p>',
@@ -136,25 +142,28 @@ def tautan_sub(k):
 daftar = list(C.values())
 for i, c in enumerate(daftar):
     t = next(x for x in TAHAP if x[0] == c['tahap'])
-    judul_tahap = f'{t[2]}: {t[3]}' if c['tahap'] != 'Integrasi' else f'{t[2]}: semua pertanyaan bersama'
     milik = [v for v in S.values() if v['comp'] == c['code']]
     sebelum = sorted({S[p]['comp'] for v in milik for p in v['pre'] if p in S and S[p]['comp'] != c['code']}, key=urut)
     luar = sorted({p for v in milik for p in v['pre'] if p in X}, key=urut)
     sesudah = sorted({S[q]['comp'] for v in milik for q in lanjutan[v['code']] if S[q]['comp'] != c['code']}, key=urut)
-    L = ['---', f'title: "{c["code"]}. {c["nama"]}"', 'toc: true', 'toc-title: Subkompetensi', 'listing:']
+    L = ['---', f'title: "{c["code"]}. {c["nama"]}"', 'toc: true', f'toc-title: "Kompetensi {c["code"]} [{c["nama"]}]{{.toc-name}}"', 'listing:']
     for v in milik:
         L += [f'  - id: m-{anc(v["code"])}', '    contents:', '      - "../ensiklopedia/*.md"', '      - "../panduan/*.md"',
               '      - "../bahan-tayang/daftar.yml"', '    type: table', '    fields: [type, title]', '    field-display-names:',
               '      type: Jenis', '      title: Judul', '    sort: type', '    sort-ui: false', '    filter-ui: false', '    include:',
               f'      categories: "{v["code"]}"']
-    L += ['---', '', '```{=html}', f'<div class="comp-intro" style="--dc:var({VAR[c["tahap"]]})">',
-          f'<p class="comp-domain"><a href="../bahan-ajar.html#{t[1]}"><span class="dot"></span>{judul_tahap}</a></p>',
-          f'<p class="comp-lead">{e(c["capaian"])}.</p>',
-          f'<dl class="comp-facts"><div><dt>Subkompetensi</dt><dd>{len(milik)}</dd></div></dl>',
+    nama_tahap = t[2]
+    tanya = t[3] if c['tahap'] != 'Integrasi' else 'Semua pertanyaan bersama'
+    L += ['---', '', '```{=html}', f'<header class="page-head" style="--dc:var({VAR[c["tahap"]]})">',
+          f'<nav class="crumb" aria-label="Jejak halaman"><a href="../bahan-ajar.html">Bahan ajar</a><span aria-hidden="true">›</span><a href="../bahan-ajar.html#{t[1]}">{nama_tahap}</a></nav>',
+          f'<h1>{e(c["nama"])}</h1>',
+          f'<p class="page-lead">{e(c["capaian"])}.</p>',
+          f'<dl class="page-facts"><div><dt>Kode</dt><dd>{c["code"]}</dd></div><div><dt>{nama_tahap}</dt><dd><span class="dot"></span>{tanya}</dd></div><div><dt>Subkompetensi</dt><dd>{len(milik)}</dd></div></dl>',
+          '</header>',
           '<div class="comp-links">',
           '<div><h2 class="mini-title">Prasyarat</h2><ul>' + (''.join(map(tautan_komp, sebelum)) + ''.join(map(tautan_x, luar)) or '<li>Tidak ada</li>') + '</ul></div>',
           '<div><h2 class="mini-title">Lanjutan</h2><ul>' + (''.join(map(tautan_komp, sesudah)) or '<li>Tidak ada dalam mata kuliah ini</li>') + '</ul></div>',
-          '</div>', '<p class="comp-howto">Pelajari subkompetensi secara berurutan.</p>', '</div>', '```', '']
+          '</div>', '<p class="comp-howto">Pelajari subkompetensi secara berurutan.</p>', '```', '']
     for v in milik:
         pre = ''.join(map(tautan_sub, v['pre'])) or '<li>Tidak ada</li>'
         nxt = ''.join(map(tautan_sub, lanjutan[v['code']])) or '<li>Tidak ada dalam mata kuliah ini</li>'

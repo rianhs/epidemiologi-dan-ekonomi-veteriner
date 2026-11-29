@@ -1,7 +1,7 @@
 ---
 title: "C11. Rancangan kajian observasional"
 toc: true
-toc-title: Subkompetensi
+toc-title: "Kompetensi C11 [Rancangan kajian observasional]{.toc-name}"
 listing:
   - id: m-s11-1
     contents:
@@ -96,16 +96,17 @@ listing:
 ---
 
 ```{=html}
-<div class="comp-intro" style="--dc:var(--d2)">
-<p class="comp-domain"><a href="../bahan-ajar.html#d2"><span class="dot"></span>Tahap 2: Mengapa ia terjadi?</a></p>
-<p class="comp-lead">Merancang sebuah kajian observasional.</p>
-<dl class="comp-facts"><div><dt>Subkompetensi</dt><dd>6</dd></div></dl>
+<header class="page-head" style="--dc:var(--d2)">
+<nav class="crumb" aria-label="Jejak halaman"><a href="../bahan-ajar.html">Bahan ajar</a><span aria-hidden="true">›</span><a href="../bahan-ajar.html#d2">Tahap 2</a></nav>
+<h1>Rancangan kajian observasional</h1>
+<p class="page-lead">Merancang sebuah kajian observasional.</p>
+<dl class="page-facts"><div><dt>Kode</dt><dd>C11</dd></div><div><dt>Tahap 2</dt><dd><span class="dot"></span>Mengapa ia terjadi?</dd></div><div><dt>Subkompetensi</dt><dd>6</dd></div></dl>
+</header>
 <div class="comp-links">
 <div><h2 class="mini-title">Prasyarat</h2><ul><li><a href="populasi-unit-dan-kasus.html"><span class="code">C2</span> Populasi, unit, dan kasus</a></li><li><a href="sumber-data-dan-penarikan-sampel.html"><span class="code">C3</span> Sumber data dan penarikan sampel</a></li><li><a href="perbandingan-kelompok-dan-asosiasi.html"><span class="code">C8</span> Perbandingan kelompok dan asosiasi</a></li><li><a href="analisis-beberapa-faktor-secara-bersamaan.html"><span class="code">C9</span> Analisis beberapa faktor secara bersamaan</a></li><li><a href="telaah-laporan-kajian-observasional.html"><span class="code">C10</span> Telaah laporan kajian observasional</a></li></ul></div>
 <div><h2 class="mini-title">Lanjutan</h2><ul><li>Tidak ada dalam mata kuliah ini</li></ul></div>
 </div>
 <p class="comp-howto">Pelajari subkompetensi secara berurutan.</p>
-</div>
 ```
 
 ## S11.1 Rancangan kajian untuk pertanyaan penelitian {#s11-1}

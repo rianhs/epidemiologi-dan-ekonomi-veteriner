@@ -1,7 +1,7 @@
 ---
 title: "C1. Cara berpikir epidemiologi dan ekonomi"
 toc: true
-toc-title: Subkompetensi
+toc-title: "Kompetensi C1 [Cara berpikir epidemiologi dan ekonomi]{.toc-name}"
 listing:
   - id: m-s1-1
     contents:
@@ -81,16 +81,17 @@ listing:
 ---
 
 ```{=html}
-<div class="comp-intro" style="--dc:var(--d0)">
-<p class="comp-domain"><a href="../bahan-ajar.html#d0"><span class="dot"></span>Tahap 0: Mengapa epidemiologi?</a></p>
-<p class="comp-lead">Menjelaskan apa itu epidemiologi dan ekonomi veteriner serta cara berpikir pada tingkat populasi.</p>
-<dl class="comp-facts"><div><dt>Subkompetensi</dt><dd>5</dd></div></dl>
+<header class="page-head" style="--dc:var(--d0)">
+<nav class="crumb" aria-label="Jejak halaman"><a href="../bahan-ajar.html">Bahan ajar</a><span aria-hidden="true">›</span><a href="../bahan-ajar.html#d0">Tahap 0</a></nav>
+<h1>Cara berpikir epidemiologi dan ekonomi</h1>
+<p class="page-lead">Menjelaskan apa itu epidemiologi dan ekonomi veteriner serta cara berpikir pada tingkat populasi.</p>
+<dl class="page-facts"><div><dt>Kode</dt><dd>C1</dd></div><div><dt>Tahap 0</dt><dd><span class="dot"></span>Mengapa epidemiologi?</dd></div><div><dt>Subkompetensi</dt><dd>5</dd></div></dl>
+</header>
 <div class="comp-links">
 <div><h2 class="mini-title">Prasyarat</h2><ul><li>Tidak ada</li></ul></div>
 <div><h2 class="mini-title">Lanjutan</h2><ul><li><a href="populasi-unit-dan-kasus.html"><span class="code">C2</span> Populasi, unit, dan kasus</a></li><li><a href="sumber-data-dan-penarikan-sampel.html"><span class="code">C3</span> Sumber data dan penarikan sampel</a></li><li><a href="risiko-masuk-dan-menyebarnya-penyakit.html"><span class="code">C14</span> Risiko masuk dan menyebarnya penyakit</a></li><li><a href="opsi-intervensi.html"><span class="code">C15</span> Opsi intervensi</a></li><li><a href="dampak-ekonomi-penyakit.html"><span class="code">C16</span> Dampak ekonomi penyakit</a></li></ul></div>
 </div>
 <p class="comp-howto">Pelajari subkompetensi secara berurutan.</p>
-</div>
 ```
 
 ## S1.1 Epidemiologi dan perspektif populasi {#s1-1}

@@ -1,7 +1,7 @@
 ---
 title: "C19. Strategi terpadu"
 toc: true
-toc-title: Subkompetensi
+toc-title: "Kompetensi C19 [Strategi terpadu]{.toc-name}"
 listing:
   - id: m-s19-1
     contents:
@@ -66,16 +66,17 @@ listing:
 ---
 
 ```{=html}
-<div class="comp-intro" style="--dc:var(--dint)">
-<p class="comp-domain"><a href="../bahan-ajar.html#integration"><span class="dot"></span>Integrasi: semua pertanyaan bersama</a></p>
-<p class="comp-lead">Menyusun dan mempertahankan strategi pengendalian atau pencegahan terpadu.</p>
-<dl class="comp-facts"><div><dt>Subkompetensi</dt><dd>4</dd></div></dl>
+<header class="page-head" style="--dc:var(--dint)">
+<nav class="crumb" aria-label="Jejak halaman"><a href="../bahan-ajar.html">Bahan ajar</a><span aria-hidden="true">›</span><a href="../bahan-ajar.html#integration">Integrasi</a></nav>
+<h1>Strategi terpadu</h1>
+<p class="page-lead">Menyusun dan mempertahankan strategi pengendalian atau pencegahan terpadu.</p>
+<dl class="page-facts"><div><dt>Kode</dt><dd>C19</dd></div><div><dt>Integrasi</dt><dd><span class="dot"></span>Semua pertanyaan bersama</dd></div><div><dt>Subkompetensi</dt><dd>4</dd></div></dl>
+</header>
 <div class="comp-links">
 <div><h2 class="mini-title">Prasyarat</h2><ul><li><a href="penyebaran-dan-model-penyakit.html"><span class="code">C13</span> Penyebaran dan model penyakit</a></li><li><a href="risiko-masuk-dan-menyebarnya-penyakit.html"><span class="code">C14</span> Risiko masuk dan menyebarnya penyakit</a></li><li><a href="perbandingan-ekonomi-dan-pengambilan-keputusan.html"><span class="code">C17</span> Perbandingan ekonomi dan pengambilan keputusan</a></li><li><a href="evaluasi-intervensi.html"><span class="code">C18</span> Evaluasi intervensi</a></li></ul></div>
 <div><h2 class="mini-title">Lanjutan</h2><ul><li>Tidak ada dalam mata kuliah ini</li></ul></div>
 </div>
 <p class="comp-howto">Pelajari subkompetensi secara berurutan.</p>
-</div>
 ```
 
 ## S19.1 Dokumen strategi {#s19-1}

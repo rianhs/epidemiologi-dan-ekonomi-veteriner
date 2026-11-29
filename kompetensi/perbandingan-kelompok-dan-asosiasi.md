@@ -1,7 +1,7 @@
 ---
 title: "C8. Perbandingan kelompok dan asosiasi"
 toc: true
-toc-title: Subkompetensi
+toc-title: "Kompetensi C8 [Perbandingan kelompok dan asosiasi]{.toc-name}"
 listing:
   - id: m-s8-1
     contents:
@@ -111,16 +111,17 @@ listing:
 ---
 
 ```{=html}
-<div class="comp-intro" style="--dc:var(--d2)">
-<p class="comp-domain"><a href="../bahan-ajar.html#d2"><span class="dot"></span>Tahap 2: Mengapa ia terjadi?</a></p>
-<p class="comp-lead">Membandingkan kelompok, mengukur asosiasi, dan membedakan faktor yang terasosiasi, faktor risiko, dan faktor penyebab.</p>
-<dl class="comp-facts"><div><dt>Subkompetensi</dt><dd>7</dd></div></dl>
+<header class="page-head" style="--dc:var(--d2)">
+<nav class="crumb" aria-label="Jejak halaman"><a href="../bahan-ajar.html">Bahan ajar</a><span aria-hidden="true">›</span><a href="../bahan-ajar.html#d2">Tahap 2</a></nav>
+<h1>Perbandingan kelompok dan asosiasi</h1>
+<p class="page-lead">Membandingkan kelompok, mengukur asosiasi, dan membedakan faktor yang terasosiasi, faktor risiko, dan faktor penyebab.</p>
+<dl class="page-facts"><div><dt>Kode</dt><dd>C8</dd></div><div><dt>Tahap 2</dt><dd><span class="dot"></span>Mengapa ia terjadi?</dd></div><div><dt>Subkompetensi</dt><dd>7</dd></div></dl>
+</header>
 <div class="comp-links">
 <div><h2 class="mini-title">Prasyarat</h2><ul><li><a href="populasi-unit-dan-kasus.html"><span class="code">C2</span> Populasi, unit, dan kasus</a></li><li><a href="kejadian-dan-beban-penyakit.html"><span class="code">C5</span> Kejadian dan beban penyakit</a></li><li><a href="pola-menurut-hewan-tempat-dan-waktu.html"><span class="code">C6</span> Pola menurut hewan, tempat, dan waktu</a></li><li><a href="../peta-subkompetensi.html#x-skills"><span class="code">X4</span> Menafsirkan uji hipotesis dan nilai p</a></li><li><a href="../peta-subkompetensi.html#x-skills"><span class="code">X7</span> Membaca tabel kontingensi dua kali dua dan hasil uji khi-kuadrat</a></li></ul></div>
 <div><h2 class="mini-title">Lanjutan</h2><ul><li><a href="analisis-beberapa-faktor-secara-bersamaan.html"><span class="code">C9</span> Analisis beberapa faktor secara bersamaan</a></li><li><a href="telaah-laporan-kajian-observasional.html"><span class="code">C10</span> Telaah laporan kajian observasional</a></li><li><a href="rancangan-kajian-observasional.html"><span class="code">C11</span> Rancangan kajian observasional</a></li><li><a href="investigasi-wabah.html"><span class="code">C12</span> Investigasi wabah</a></li><li><a href="opsi-intervensi.html"><span class="code">C15</span> Opsi intervensi</a></li></ul></div>
 </div>
 <p class="comp-howto">Pelajari subkompetensi secara berurutan.</p>
-</div>
 ```
 
 ## S8.1 Determinan peristiwa kesehatan {#s8-1}

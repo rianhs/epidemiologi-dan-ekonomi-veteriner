@@ -1,29 +1,27 @@
 ---
 title: "Bahan ajar"
 title-block-style: none
-toc: true
-toc-title: Bahan ajar
+toc: false
 ---
 
 ```{=html}
-<style>#title-block-header{display:none}</style>
 <div class="home">
-<section class="home-hero">
-<div class="hero-text">
+<header class="home-hero">
+<div class="hero-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></div>
 <h1>Bahan ajar</h1>
 <p class="lead">Seorang dokter hewan yang menghadapi masalah kesehatan pada populasi hewan akan mengajukan lima pertanyaan. Mata kuliah ini mengajarkan Anda cara menjawab pertanyaan-pertanyaan tersebut dengan menggunakan bukti serta penalaran ilmiah.</p>
 <div class="hero-actions"><a class="btn-main" href="kompetensi/cara-berpikir-epidemiologi-dan-ekonomi.html">Mulai dari Tahap 0</a><a class="btn-quiet" href="peta-subkompetensi.html">Buka peta subkompetensi</a></div>
 <p class="hero-note">Mata kuliah ini diberikan untuk mahasiswa semester 6 Program Studi Kedokteran Hewan, Fakultas Kedokteran Universitas Hasanuddin.</p>
-</div>
+</header>
 <figure class="hero-loop"><svg viewBox="0 0 660 460" role="img" aria-labelledby="loop-title"><title id="loop-title">Lima pertanyaan membentuk siklus di sekeliling Tahap 0</title><defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="loop-head"/></marker></defs><path d="M358.6,92.8 A150,150 0 0 1 461.2,167.3" class="loop-arc" marker-end="url(#arrow)"/><path d="M478.9,221.7 A150,150 0 0 1 439.7,342.3" class="loop-arc" marker-end="url(#arrow)"/><path d="M393.4,375.9 A150,150 0 0 1 266.6,375.9" class="loop-arc" marker-end="url(#arrow)"/><path d="M220.3,342.3 A150,150 0 0 1 181.1,221.7" class="loop-arc" marker-end="url(#arrow)"/><path d="M198.8,167.3 A150,150 0 0 1 301.4,92.8" class="loop-arc" marker-end="url(#arrow)"/><a href="#d0" class="loop-node"><circle cx="330" cy="240" r="66" class="center-disc"/><text x="330" y="222" text-anchor="middle"><tspan class="loop-code" x="330">Tahap 0</tspan><tspan class="loop-q" x="330" dy="20">Mengapa</tspan><tspan class="loop-q" x="330" dy="20">epidemiologi?</tspan></text></a><a href="#d1" class="loop-node"><circle cx="330.0" cy="90.0" r="11" style="fill:var(--d1)"/><text x="330.0" y="42.0" text-anchor="middle"><tspan class="loop-code" x="330.0">Tahap 1</tspan><tspan class="loop-q" x="330.0" dy="20">Apa yang terjadi?</tspan></text></a><a href="#d2" class="loop-node"><circle cx="472.7" cy="193.6" r="11" style="fill:var(--d2)"/><text x="492.7" y="187.6" text-anchor="start"><tspan class="loop-code" x="492.7">Tahap 2</tspan><tspan class="loop-q" x="492.7" dy="20">Mengapa ia terjadi?</tspan></text></a><a href="#d3" class="loop-node"><circle cx="418.2" cy="361.4" r="11" style="fill:var(--d3)"/><text x="426.2" y="395.4" text-anchor="start"><tspan class="loop-code" x="426.2">Tahap 3</tspan><tspan class="loop-q" x="426.2" dy="20">Apa yang dapat terjadi?</tspan></text></a><a href="#d4" class="loop-node"><circle cx="241.8" cy="361.4" r="11" style="fill:var(--d4)"/><text x="233.8" y="395.4" text-anchor="end"><tspan class="loop-code" x="233.8">Tahap 4</tspan><tspan class="loop-q" x="233.8" dy="20">Apa yang perlu dilakukan?</tspan></text></a><a href="#d5" class="loop-node"><circle cx="187.3" cy="193.6" r="11" style="fill:var(--d5)"/><text x="167.3" y="187.6" text-anchor="end"><tspan class="loop-code" x="167.3">Tahap 5</tspan><tspan class="loop-q" x="167.3" dy="20">Apakah intervensinya</tspan><tspan class="loop-q" x="167.3" dy="20">berhasil?</tspan></text></a></svg></figure>
 <ol class="loop-mobile"><li><a href="#d0"><span class="dot" style="background:var(--d0)"></span><span class="ml-code">Tahap 0</span><span>Mengapa epidemiologi?</span></a></li><li><a href="#d1"><span class="dot" style="background:var(--d1)"></span><span class="ml-code">Tahap 1</span><span>Apa yang terjadi?</span></a></li><li><a href="#d2"><span class="dot" style="background:var(--d2)"></span><span class="ml-code">Tahap 2</span><span>Mengapa ia terjadi?</span></a></li><li><a href="#d3"><span class="dot" style="background:var(--d3)"></span><span class="ml-code">Tahap 3</span><span>Apa yang dapat terjadi?</span></a></li><li><a href="#d4"><span class="dot" style="background:var(--d4)"></span><span class="ml-code">Tahap 4</span><span>Apa yang perlu dilakukan?</span></a></li><li><a href="#d5"><span class="dot" style="background:var(--d5)"></span><span class="ml-code">Tahap 5</span><span>Apakah intervensinya berhasil?</span></a></li></ol>
 </div>
 ```
 
-## Bagaimana mata kuliah ini disusun {#org-title}
-
 ```{=html}
-<div class="home home-section">
+<section class="home home-section" aria-labelledby="org-title">
+<p class="eyebrow">Struktur</p>
+<h2 id="org-title">Bagaimana mata kuliah ini disusun</h2>
 <p class="section-lead">Mata kuliah ini disusun untuk menjawab lima pertanyaan utama. Setiap pertanyaan merupakan satu tahap. Tahap 0 diberikan lebih dulu untuk mengajarkan cara berpikir pada tingkat populasi. Setiap tahap terdiri atas berbagai kompetensi, dan setiap kompetensi memiliki banyak subkompetensi. Mata kuliah ini memiliki 19 kompetensi dan 137 subkompetensi.</p>
 <ol class="chain">
 <li class="chain-step"><p class="chain-level">Pertanyaan</p><p class="chain-def">Pertanyaan yang diajukan dokter hewan mengenai suatu populasi.</p><p class="chain-ex">Apa yang terjadi?</p></li>
@@ -36,27 +34,27 @@ toc-title: Bahan ajar
 <p><strong>Urutan.</strong> Beberapa subkompetensi membutuhkan penguasaan subkompetensi lain lebih dulu sebagai prasyarat. Hal ini tercantum pada halaman setiap kompetensi.</p>
 <p><strong>Contoh.</strong> Kasus, angka, dan nama organisasi dalam bahan ajar bersifat fiktif untuk keperluan pengajaran, kecuali jika sumbernya dicantumkan.</p>
 </div>
-</div>
+</section>
 ```
 
-## Tiga jenis bahan ajar {#materials-title}
-
 ```{=html}
-<div class="home home-section">
+<section class="home home-section" aria-labelledby="materials-title">
+<p class="eyebrow">Sumber belajar</p>
+<h2 id="materials-title">Tiga jenis bahan ajar</h2>
 <p class="section-lead">Setiap bahan ajar melayani satu subkompetensi atau lebih.</p>
 <div class="materials">
 <a class="material" href="bahan-tayang/index.html"><h3>Bahan tayang</h3><p>Jelajahi sebuah topik secara interaktif.</p></a>
 <div class="material is-off"><h3>Ensiklopedia</h3><p>Pelajari makna suatu konsep, cara kerjanya, serta keterbatasannya.</p><p class="soon">Segera hadir</p></div>
 <div class="material is-off"><h3>Panduan</h3><p>Ikuti sebuah prosedur untuk menyelesaikan masalah langkah demi langkah.</p><p class="soon">Segera hadir</p></div>
 </div>
-</div>
+</section>
 ```
 
-## Tahap dan kompetensi {#domains-title}
-
 ```{=html}
-<div class="home home-section">
+<section class="home home-section" aria-labelledby="domains-title">
+<p class="eyebrow">Jelajahi</p>
+<h2 id="domains-title">Tahap dan kompetensi</h2>
 <p class="section-lead">Pilih sebuah kompetensi untuk melihat subkompetensinya.</p>
 <div class="domain" id="d0" style="--dc:var(--d0)"><div class="domain-head"><p class="domain-code"><span class="dot"></span>Tahap 0</p><h3>Mengapa epidemiologi?</h3><p class="domain-desc">Apa itu epidemiologi dan ekonomi veteriner, serta cara melihat masalah kesehatan hewan sebagai masalah populasi.</p></div><ol class="comp-list"><li><a href="kompetensi/cara-berpikir-epidemiologi-dan-ekonomi.html"><span class="code">C1</span><span class="c-name">Cara berpikir epidemiologi dan ekonomi</span><span class="c-count">5 subkompetensi</span></a></li></ol></div><div class="domain" id="d1" style="--dc:var(--d1)"><div class="domain-head"><p class="domain-code"><span class="dot"></span>Tahap 1</p><h3>Apa yang terjadi?</h3><p class="domain-desc">Tentukan populasi dan kasus, kumpulkan data, nilai uji diagnostik, dan deskripsikan pola penyakit.</p></div><ol class="comp-list"><li><a href="kompetensi/populasi-unit-dan-kasus.html"><span class="code">C2</span><span class="c-name">Populasi, unit, dan kasus</span><span class="c-count">6 subkompetensi</span></a></li><li><a href="kompetensi/sumber-data-dan-penarikan-sampel.html"><span class="code">C3</span><span class="c-name">Sumber data dan penarikan sampel</span><span class="c-count">12 subkompetensi</span></a></li><li><a href="kompetensi/kualitas-uji-diagnostik.html"><span class="code">C4</span><span class="c-name">Kualitas uji diagnostik</span><span class="c-count">10 subkompetensi</span></a></li><li><a href="kompetensi/kejadian-dan-beban-penyakit.html"><span class="code">C5</span><span class="c-name">Kejadian dan beban penyakit</span><span class="c-count">7 subkompetensi</span></a></li><li><a href="kompetensi/pola-menurut-hewan-tempat-dan-waktu.html"><span class="code">C6</span><span class="c-name">Pola menurut hewan, tempat, dan waktu</span><span class="c-count">8 subkompetensi</span></a></li><li><a href="kompetensi/sistem-surveilans.html"><span class="code">C7</span><span class="c-name">Sistem surveilans</span><span class="c-count">6 subkompetensi</span></a></li></ol></div><div class="domain" id="d2" style="--dc:var(--d2)"><div class="domain-head"><p class="domain-code"><span class="dot"></span>Tahap 2</p><h3>Mengapa ia terjadi?</h3><p class="domain-desc">Bandingkan kelompok, analisis beberapa faktor secara bersamaan, telaah laporan, rancang kajian, dan selidiki wabah.</p></div><ol class="comp-list"><li><a href="kompetensi/perbandingan-kelompok-dan-asosiasi.html"><span class="code">C8</span><span class="c-name">Perbandingan kelompok dan asosiasi</span><span class="c-count">7 subkompetensi</span></a></li><li><a href="kompetensi/analisis-beberapa-faktor-secara-bersamaan.html"><span class="code">C9</span><span class="c-name">Analisis beberapa faktor secara bersamaan</span><span class="c-count">7 subkompetensi</span></a></li><li><a href="kompetensi/telaah-laporan-kajian-observasional.html"><span class="code">C10</span><span class="c-name">Telaah laporan kajian observasional</span><span class="c-count">7 subkompetensi</span></a></li><li><a href="kompetensi/rancangan-kajian-observasional.html"><span class="code">C11</span><span class="c-name">Rancangan kajian observasional</span><span class="c-count">6 subkompetensi</span></a></li><li><a href="kompetensi/investigasi-wabah.html"><span class="code">C12</span><span class="c-name">Investigasi wabah</span><span class="c-count">9 subkompetensi</span></a></li></ol></div><div class="domain" id="d3" style="--dc:var(--d3)"><div class="domain-head"><p class="domain-code"><span class="dot"></span>Tahap 3</p><h3>Apa yang dapat terjadi?</h3><p class="domain-desc">Proyeksikan penyebaran penyakit dalam populasi dan nilai risiko masuknya penyakit.</p></div><ol class="comp-list"><li><a href="kompetensi/penyebaran-dan-model-penyakit.html"><span class="code">C13</span><span class="c-name">Penyebaran dan model penyakit</span><span class="c-count">7 subkompetensi</span></a></li><li><a href="kompetensi/risiko-masuk-dan-menyebarnya-penyakit.html"><span class="code">C14</span><span class="c-name">Risiko masuk dan menyebarnya penyakit</span><span class="c-count">8 subkompetensi</span></a></li></ol></div><div class="domain" id="d4" style="--dc:var(--d4)"><div class="domain-head"><p class="domain-code"><span class="dot"></span>Tahap 4</p><h3>Apa yang perlu dilakukan?</h3><p class="domain-desc">Pilih intervensi dan bandingkan dari sisi kesehatan dan ekonomi.</p></div><ol class="comp-list"><li><a href="kompetensi/opsi-intervensi.html"><span class="code">C15</span><span class="c-name">Opsi intervensi</span><span class="c-count">6 subkompetensi</span></a></li><li><a href="kompetensi/dampak-ekonomi-penyakit.html"><span class="code">C16</span><span class="c-name">Dampak ekonomi penyakit</span><span class="c-count">8 subkompetensi</span></a></li><li><a href="kompetensi/perbandingan-ekonomi-dan-pengambilan-keputusan.html"><span class="code">C17</span><span class="c-name">Perbandingan ekonomi dan pengambilan keputusan</span><span class="c-count">7 subkompetensi</span></a></li></ol></div><div class="domain" id="d5" style="--dc:var(--d5)"><div class="domain-head"><p class="domain-code"><span class="dot"></span>Tahap 5</p><h3>Apakah intervensinya berhasil?</h3><p class="domain-desc">Nilai apakah intervensi mengubah penyakit atau mengubah cara deteksinya.</p></div><ol class="comp-list"><li><a href="kompetensi/evaluasi-intervensi.html"><span class="code">C18</span><span class="c-name">Evaluasi intervensi</span><span class="c-count">7 subkompetensi</span></a></li></ol></div><div class="domain" id="integration" style="--dc:var(--dint)"><div class="domain-head"><p class="domain-code"><span class="dot"></span>Integrasi</p><h3>Semua pertanyaan bersama</h3><p class="domain-desc">Gabungkan bukti menjadi satu strategi dan pertahankan strategi itu.</p></div><ol class="comp-list"><li><a href="kompetensi/strategi-terpadu.html"><span class="code">C19</span><span class="c-name">Strategi terpadu</span><span class="c-count">4 subkompetensi</span></a></li></ol></div>
-</div>
+</section>
 ```

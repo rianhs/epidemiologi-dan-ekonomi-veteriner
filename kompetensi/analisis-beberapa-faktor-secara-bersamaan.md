@@ -1,7 +1,7 @@
 ---
 title: "C9. Analisis beberapa faktor secara bersamaan"
 toc: true
-toc-title: Subkompetensi
+toc-title: "Kompetensi C9 [Analisis beberapa faktor secara bersamaan]{.toc-name}"
 listing:
   - id: m-s9-1
     contents:
@@ -111,16 +111,17 @@ listing:
 ---
 
 ```{=html}
-<div class="comp-intro" style="--dc:var(--d2)">
-<p class="comp-domain"><a href="../bahan-ajar.html#d2"><span class="dot"></span>Tahap 2: Mengapa ia terjadi?</a></p>
-<p class="comp-lead">Menganalisis beberapa faktor secara bersamaan dan menafsirkan ukuran asosiasi yang disesuaikan.</p>
-<dl class="comp-facts"><div><dt>Subkompetensi</dt><dd>7</dd></div></dl>
+<header class="page-head" style="--dc:var(--d2)">
+<nav class="crumb" aria-label="Jejak halaman"><a href="../bahan-ajar.html">Bahan ajar</a><span aria-hidden="true">›</span><a href="../bahan-ajar.html#d2">Tahap 2</a></nav>
+<h1>Analisis beberapa faktor secara bersamaan</h1>
+<p class="page-lead">Menganalisis beberapa faktor secara bersamaan dan menafsirkan ukuran asosiasi yang disesuaikan.</p>
+<dl class="page-facts"><div><dt>Kode</dt><dd>C9</dd></div><div><dt>Tahap 2</dt><dd><span class="dot"></span>Mengapa ia terjadi?</dd></div><div><dt>Subkompetensi</dt><dd>7</dd></div></dl>
+</header>
 <div class="comp-links">
 <div><h2 class="mini-title">Prasyarat</h2><ul><li><a href="perbandingan-kelompok-dan-asosiasi.html"><span class="code">C8</span> Perbandingan kelompok dan asosiasi</a></li><li><a href="../peta-subkompetensi.html#x-skills"><span class="code">X5</span> Memasukkan, membersihkan, dan meringkas data di lembar kerja</a></li><li><a href="../peta-subkompetensi.html#x-skills"><span class="code">X7</span> Membaca tabel kontingensi dua kali dua dan hasil uji khi-kuadrat</a></li><li><a href="../peta-subkompetensi.html#x-skills"><span class="code">X8</span> Menafsirkan keluaran regresi linier sederhana</a></li></ul></div>
 <div><h2 class="mini-title">Lanjutan</h2><ul><li><a href="telaah-laporan-kajian-observasional.html"><span class="code">C10</span> Telaah laporan kajian observasional</a></li><li><a href="rancangan-kajian-observasional.html"><span class="code">C11</span> Rancangan kajian observasional</a></li><li><a href="evaluasi-intervensi.html"><span class="code">C18</span> Evaluasi intervensi</a></li></ul></div>
 </div>
 <p class="comp-howto">Pelajari subkompetensi secara berurutan.</p>
-</div>
 ```
 
 ## S9.1 Perancuan {#s9-1}

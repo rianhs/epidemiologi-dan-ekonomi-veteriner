@@ -1,7 +1,7 @@
 ---
 title: "C12. Investigasi wabah"
 toc: true
-toc-title: Subkompetensi
+toc-title: "Kompetensi C12 [Investigasi wabah]{.toc-name}"
 listing:
   - id: m-s12-1
     contents:
@@ -141,16 +141,17 @@ listing:
 ---
 
 ```{=html}
-<div class="comp-intro" style="--dc:var(--d2)">
-<p class="comp-domain"><a href="../bahan-ajar.html#d2"><span class="dot"></span>Tahap 2: Mengapa ia terjadi?</a></p>
-<p class="comp-lead">Menyelidiki sebuah wabah.</p>
-<dl class="comp-facts"><div><dt>Subkompetensi</dt><dd>9</dd></div></dl>
+<header class="page-head" style="--dc:var(--d2)">
+<nav class="crumb" aria-label="Jejak halaman"><a href="../bahan-ajar.html">Bahan ajar</a><span aria-hidden="true">›</span><a href="../bahan-ajar.html#d2">Tahap 2</a></nav>
+<h1>Investigasi wabah</h1>
+<p class="page-lead">Menyelidiki sebuah wabah.</p>
+<dl class="page-facts"><div><dt>Kode</dt><dd>C12</dd></div><div><dt>Tahap 2</dt><dd><span class="dot"></span>Mengapa ia terjadi?</dd></div><div><dt>Subkompetensi</dt><dd>9</dd></div></dl>
+</header>
 <div class="comp-links">
 <div><h2 class="mini-title">Prasyarat</h2><ul><li><a href="populasi-unit-dan-kasus.html"><span class="code">C2</span> Populasi, unit, dan kasus</a></li><li><a href="pola-menurut-hewan-tempat-dan-waktu.html"><span class="code">C6</span> Pola menurut hewan, tempat, dan waktu</a></li><li><a href="sistem-surveilans.html"><span class="code">C7</span> Sistem surveilans</a></li><li><a href="perbandingan-kelompok-dan-asosiasi.html"><span class="code">C8</span> Perbandingan kelompok dan asosiasi</a></li><li><a href="../peta-subkompetensi.html#x-skills"><span class="code">X5</span> Memasukkan, membersihkan, dan meringkas data di lembar kerja</a></li></ul></div>
 <div><h2 class="mini-title">Lanjutan</h2><ul><li>Tidak ada dalam mata kuliah ini</li></ul></div>
 </div>
 <p class="comp-howto">Pelajari subkompetensi secara berurutan.</p>
-</div>
 ```
 
 ## S12.1 Konfirmasi wabah {#s12-1}

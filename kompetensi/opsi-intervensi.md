@@ -1,7 +1,7 @@
 ---
 title: "C15. Opsi intervensi"
 toc: true
-toc-title: Subkompetensi
+toc-title: "Kompetensi C15 [Opsi intervensi]{.toc-name}"
 listing:
   - id: m-s15-1
     contents:
@@ -96,16 +96,17 @@ listing:
 ---
 
 ```{=html}
-<div class="comp-intro" style="--dc:var(--d4)">
-<p class="comp-domain"><a href="../bahan-ajar.html#d4"><span class="dot"></span>Tahap 4: Apa yang perlu dilakukan?</a></p>
-<p class="comp-lead">Menyusun opsi intervensi dan menyaringnya terhadap kendala dan kepentingan pemangku kepentingan.</p>
-<dl class="comp-facts"><div><dt>Subkompetensi</dt><dd>6</dd></div></dl>
+<header class="page-head" style="--dc:var(--d4)">
+<nav class="crumb" aria-label="Jejak halaman"><a href="../bahan-ajar.html">Bahan ajar</a><span aria-hidden="true">›</span><a href="../bahan-ajar.html#d4">Tahap 4</a></nav>
+<h1>Opsi intervensi</h1>
+<p class="page-lead">Menyusun opsi intervensi dan menyaringnya terhadap kendala dan kepentingan pemangku kepentingan.</p>
+<dl class="page-facts"><div><dt>Kode</dt><dd>C15</dd></div><div><dt>Tahap 4</dt><dd><span class="dot"></span>Apa yang perlu dilakukan?</dd></div><div><dt>Subkompetensi</dt><dd>6</dd></div></dl>
+</header>
 <div class="comp-links">
 <div><h2 class="mini-title">Prasyarat</h2><ul><li><a href="cara-berpikir-epidemiologi-dan-ekonomi.html"><span class="code">C1</span> Cara berpikir epidemiologi dan ekonomi</a></li><li><a href="perbandingan-kelompok-dan-asosiasi.html"><span class="code">C8</span> Perbandingan kelompok dan asosiasi</a></li><li><a href="penyebaran-dan-model-penyakit.html"><span class="code">C13</span> Penyebaran dan model penyakit</a></li></ul></div>
 <div><h2 class="mini-title">Lanjutan</h2><ul><li><a href="perbandingan-ekonomi-dan-pengambilan-keputusan.html"><span class="code">C17</span> Perbandingan ekonomi dan pengambilan keputusan</a></li><li><a href="evaluasi-intervensi.html"><span class="code">C18</span> Evaluasi intervensi</a></li></ul></div>
 </div>
 <p class="comp-howto">Pelajari subkompetensi secara berurutan.</p>
-</div>
 ```
 
 ## S15.1 Titik intervensi {#s15-1}

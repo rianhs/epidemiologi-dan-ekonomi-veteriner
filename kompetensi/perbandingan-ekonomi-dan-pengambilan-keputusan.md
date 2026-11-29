@@ -1,7 +1,7 @@
 ---
 title: "C17. Perbandingan ekonomi dan pengambilan keputusan"
 toc: true
-toc-title: Subkompetensi
+toc-title: "Kompetensi C17 [Perbandingan ekonomi dan pengambilan keputusan]{.toc-name}"
 listing:
   - id: m-s17-1
     contents:
@@ -111,16 +111,17 @@ listing:
 ---
 
 ```{=html}
-<div class="comp-intro" style="--dc:var(--d4)">
-<p class="comp-domain"><a href="../bahan-ajar.html#d4"><span class="dot"></span>Tahap 4: Apa yang perlu dilakukan?</a></p>
-<p class="comp-lead">Membandingkan intervensi secara ekonomi dan merekomendasikan keputusan dalam ketidakpastian.</p>
-<dl class="comp-facts"><div><dt>Subkompetensi</dt><dd>7</dd></div></dl>
+<header class="page-head" style="--dc:var(--d4)">
+<nav class="crumb" aria-label="Jejak halaman"><a href="../bahan-ajar.html">Bahan ajar</a><span aria-hidden="true">›</span><a href="../bahan-ajar.html#d4">Tahap 4</a></nav>
+<h1>Perbandingan ekonomi dan pengambilan keputusan</h1>
+<p class="page-lead">Membandingkan intervensi secara ekonomi dan merekomendasikan keputusan dalam ketidakpastian.</p>
+<dl class="page-facts"><div><dt>Kode</dt><dd>C17</dd></div><div><dt>Tahap 4</dt><dd><span class="dot"></span>Apa yang perlu dilakukan?</dd></div><div><dt>Subkompetensi</dt><dd>7</dd></div></dl>
+</header>
 <div class="comp-links">
 <div><h2 class="mini-title">Prasyarat</h2><ul><li><a href="opsi-intervensi.html"><span class="code">C15</span> Opsi intervensi</a></li><li><a href="dampak-ekonomi-penyakit.html"><span class="code">C16</span> Dampak ekonomi penyakit</a></li></ul></div>
 <div><h2 class="mini-title">Lanjutan</h2><ul><li><a href="evaluasi-intervensi.html"><span class="code">C18</span> Evaluasi intervensi</a></li><li><a href="strategi-terpadu.html"><span class="code">C19</span> Strategi terpadu</a></li></ul></div>
 </div>
 <p class="comp-howto">Pelajari subkompetensi secara berurutan.</p>
-</div>
 ```
 
 ## S17.1 Anggaran parsial {#s17-1}

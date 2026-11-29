@@ -1,7 +1,7 @@
 ---
 title: "C6. Pola menurut hewan, tempat, dan waktu"
 toc: true
-toc-title: Subkompetensi
+toc-title: "Kompetensi C6 [Pola menurut hewan, tempat, dan waktu]{.toc-name}"
 listing:
   - id: m-s6-1
     contents:
@@ -126,16 +126,17 @@ listing:
 ---
 
 ```{=html}
-<div class="comp-intro" style="--dc:var(--d1)">
-<p class="comp-domain"><a href="../bahan-ajar.html#d1"><span class="dot"></span>Tahap 1: Apa yang terjadi?</a></p>
-<p class="comp-lead">Menggambarkan pola penyakit menurut hewan, tempat, dan waktu.</p>
-<dl class="comp-facts"><div><dt>Subkompetensi</dt><dd>8</dd></div></dl>
+<header class="page-head" style="--dc:var(--d1)">
+<nav class="crumb" aria-label="Jejak halaman"><a href="../bahan-ajar.html">Bahan ajar</a><span aria-hidden="true">›</span><a href="../bahan-ajar.html#d1">Tahap 1</a></nav>
+<h1>Pola menurut hewan, tempat, dan waktu</h1>
+<p class="page-lead">Menggambarkan pola penyakit menurut hewan, tempat, dan waktu.</p>
+<dl class="page-facts"><div><dt>Kode</dt><dd>C6</dd></div><div><dt>Tahap 1</dt><dd><span class="dot"></span>Apa yang terjadi?</dd></div><div><dt>Subkompetensi</dt><dd>8</dd></div></dl>
+</header>
 <div class="comp-links">
 <div><h2 class="mini-title">Prasyarat</h2><ul><li><a href="populasi-unit-dan-kasus.html"><span class="code">C2</span> Populasi, unit, dan kasus</a></li><li><a href="kejadian-dan-beban-penyakit.html"><span class="code">C5</span> Kejadian dan beban penyakit</a></li><li><a href="../peta-subkompetensi.html#x-skills"><span class="code">X6</span> Membuat dan membaca tabel dan grafik dasar</a></li></ul></div>
 <div><h2 class="mini-title">Lanjutan</h2><ul><li><a href="sistem-surveilans.html"><span class="code">C7</span> Sistem surveilans</a></li><li><a href="perbandingan-kelompok-dan-asosiasi.html"><span class="code">C8</span> Perbandingan kelompok dan asosiasi</a></li><li><a href="investigasi-wabah.html"><span class="code">C12</span> Investigasi wabah</a></li><li><a href="penyebaran-dan-model-penyakit.html"><span class="code">C13</span> Penyebaran dan model penyakit</a></li></ul></div>
 </div>
 <p class="comp-howto">Pelajari subkompetensi secara berurutan.</p>
-</div>
 ```
 
 ## S6.1 Kejadian menurut karakter hewan {#s6-1}

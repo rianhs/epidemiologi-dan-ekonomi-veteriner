@@ -11,16 +11,8 @@ website:
   title: "Epidemiologi dan Ekonomi Veteriner"
   site-url: https://rianhs.github.io/epidemiologi-dan-ekonomi-veteriner/
   repo-url: https://github.com/rianhs/epidemiologi-dan-ekonomi-veteriner
-  search: true
-  navbar:
-    title: "Epid dan Ekon Vet"
-    left:
-      - text: Bahan ajar
-        href: bahan-ajar.md
-      - text: Peta subkompetensi
-        href: peta-subkompetensi.md
-      - text: Bahan tayang
-        href: bahan-tayang/index.md
+  search:
+    type: overlay
   page-footer:
     left: "Epidemiologi dan Ekonomi Veteriner, Universitas Hasanuddin"
     right: "Situs web ini dibuat dengan ♡️ oleh RianHS."

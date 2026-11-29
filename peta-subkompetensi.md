@@ -2,10 +2,16 @@
 title: Peta subkompetensi
 toc: true
 toc-depth: 2
-toc-title: Tahap
+toc-title: "Bahan ajar [Peta subkompetensi]{.toc-name}"
 ---
 
 ```{=html}
+<header class="page-head">
+<nav class="crumb" aria-label="Jejak halaman"><a href="bahan-ajar.html">Bahan ajar</a></nav>
+<h1>Peta subkompetensi</h1>
+<p class="page-lead">Seluruh tahap, kompetensi, dan subkompetensi mata kuliah dalam satu halaman.</p>
+<dl class="page-facts"><div><dt>Tahap</dt><dd>6</dd></div><div><dt>Kompetensi</dt><dd>19</dd></div><div><dt>Subkompetensi</dt><dd>137</dd></div></dl>
+</header>
 <div class="readme">
 <h2 class="readme-title" id="cara-membaca">Cara membaca halaman ini</h2>
 <p>Halaman ini memuat keseluruhan subkompetensi pada mata kuliah ini. Terdapat enam tahap yang dibagi menjadi 19 kompetensi dan 137 subkompetensi.</p>

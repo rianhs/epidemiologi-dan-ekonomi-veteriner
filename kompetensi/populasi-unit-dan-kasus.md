@@ -1,7 +1,7 @@
 ---
 title: "C2. Populasi, unit, dan kasus"
 toc: true
-toc-title: Subkompetensi
+toc-title: "Kompetensi C2 [Populasi, unit, dan kasus]{.toc-name}"
 listing:
   - id: m-s2-1
     contents:
@@ -96,16 +96,17 @@ listing:
 ---
 
 ```{=html}
-<div class="comp-intro" style="--dc:var(--d1)">
-<p class="comp-domain"><a href="../bahan-ajar.html#d1"><span class="dot"></span>Tahap 1: Apa yang terjadi?</a></p>
-<p class="comp-lead">Menentukan populasi, unit epidemiologi, peristiwa kesehatan, dan kasus.</p>
-<dl class="comp-facts"><div><dt>Subkompetensi</dt><dd>6</dd></div></dl>
+<header class="page-head" style="--dc:var(--d1)">
+<nav class="crumb" aria-label="Jejak halaman"><a href="../bahan-ajar.html">Bahan ajar</a><span aria-hidden="true">›</span><a href="../bahan-ajar.html#d1">Tahap 1</a></nav>
+<h1>Populasi, unit, dan kasus</h1>
+<p class="page-lead">Menentukan populasi, unit epidemiologi, peristiwa kesehatan, dan kasus.</p>
+<dl class="page-facts"><div><dt>Kode</dt><dd>C2</dd></div><div><dt>Tahap 1</dt><dd><span class="dot"></span>Apa yang terjadi?</dd></div><div><dt>Subkompetensi</dt><dd>6</dd></div></dl>
+</header>
 <div class="comp-links">
 <div><h2 class="mini-title">Prasyarat</h2><ul><li><a href="cara-berpikir-epidemiologi-dan-ekonomi.html"><span class="code">C1</span> Cara berpikir epidemiologi dan ekonomi</a></li><li><a href="../peta-subkompetensi.html#x-skills"><span class="code">X1</span> Menghitung proporsi, rasio, dan laju</a></li></ul></div>
 <div><h2 class="mini-title">Lanjutan</h2><ul><li><a href="sumber-data-dan-penarikan-sampel.html"><span class="code">C3</span> Sumber data dan penarikan sampel</a></li><li><a href="kualitas-uji-diagnostik.html"><span class="code">C4</span> Kualitas uji diagnostik</a></li><li><a href="kejadian-dan-beban-penyakit.html"><span class="code">C5</span> Kejadian dan beban penyakit</a></li><li><a href="pola-menurut-hewan-tempat-dan-waktu.html"><span class="code">C6</span> Pola menurut hewan, tempat, dan waktu</a></li><li><a href="perbandingan-kelompok-dan-asosiasi.html"><span class="code">C8</span> Perbandingan kelompok dan asosiasi</a></li><li><a href="rancangan-kajian-observasional.html"><span class="code">C11</span> Rancangan kajian observasional</a></li><li><a href="investigasi-wabah.html"><span class="code">C12</span> Investigasi wabah</a></li><li><a href="penyebaran-dan-model-penyakit.html"><span class="code">C13</span> Penyebaran dan model penyakit</a></li></ul></div>
 </div>
 <p class="comp-howto">Pelajari subkompetensi secara berurutan.</p>
-</div>
 ```
 
 ## S2.1 Unit epidemiologi {#s2-1}

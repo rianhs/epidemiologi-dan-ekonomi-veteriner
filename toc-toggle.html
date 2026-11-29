@@ -1,71 +1,47 @@
-<!-- Show or hide the contents list on the left. Loaded on every page by _quarto.yml. Styles: theme.scss. -->
+<!-- Kerangka halaman Quarto: tombol bundar kanan atas dan bilah subjudul layar kecil. Gaya: theme.scss. -->
+<div class="ctl-bar">
+  <a class="ctl no-external" id="ctl-home" href="index.html" aria-label="Kembali ke portal mata kuliah" title="Portal mata kuliah">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M10 21v-6h4v6"/></svg>
+  </a>
+  <div id="quarto-search" title="Cari"></div>
+  <button class="ctl quarto-color-scheme-toggle" type="button" onclick="window.quartoToggleColorScheme(); return false;" aria-label="Ganti mode terang atau gelap" title="Ganti mode terang atau gelap">
+    <svg class="ic-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+    <svg class="ic-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+  </button>
+</div>
 <script>
 (function () {
-  var toc = document.querySelector('#quarto-sidebar nav[role="doc-toc"]');
-  if (!toc) return;
-  var title = toc.querySelector('#toc-title');
-  var label = title ? title.textContent.trim() : 'Daftar isi';
-  var KEY = 'eev-toc';
-  function read() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
-  function save(v) { try { localStorage.setItem(KEY, v); } catch (e) {} }
-  function make(mark, cls, text) {
-    var b = document.createElement('button');
-    b.type = 'button'; b.className = 'toc-toggle ' + cls;
-    b.innerHTML = '<span class="toc-mark" aria-hidden="true">' + mark + '</span><span></span>';
-    b.lastChild.textContent = label;
-    b.setAttribute('aria-label', text + ' ' + label.toLowerCase());
-    b.title = text + ' ' + label.toLowerCase();
-    return b;
-  }
-  var hide = make('▼', 'toc-hide', 'Sembunyikan daftar:');
-  var show = make('▶', 'toc-show', 'Tampilkan daftar:');
-  hide.setAttribute('aria-expanded', 'true'); show.setAttribute('aria-expanded', 'false');
-  if (title) { title.textContent = ''; title.appendChild(hide); } else { toc.insertBefore(hide, toc.firstChild); }
-  document.body.appendChild(show);
-  function place() {
-    var head = document.querySelector('#quarto-header');
-    show.style.top = ((head ? head.getBoundingClientRect().height : 0) + 14) + 'px';
-  }
-  function set(hidden, focus) {
-    document.body.classList.toggle('toc-hidden', hidden);
-    save(hidden ? 'hidden' : 'shown'); place();
-    if (focus) (hidden ? show : hide).focus();
-  }
-  hide.addEventListener('click', function () { set(true, true); });
-  show.addEventListener('click', function () { set(false, true); });
-  window.addEventListener('resize', place);
-  set(read() === 'hidden', false);
+  /* Tautan portal mengikuti kedalaman folder halaman. */
+  var offset = document.querySelector('meta[name="quarto:offset"]');
+  document.getElementById('ctl-home').href = (offset ? offset.content : './') + 'index.html';
 })();
-</script>
-<!-- Di ponsel, daftar subjudul tampil sebagai baris yang bisa digeser, seperti di RPS. -->
-<script>
 document.addEventListener('DOMContentLoaded', function () {
   var asal = document.querySelectorAll('nav[role="doc-toc"] > ul > li > a');
   var main = document.getElementById('quarto-document-content');
   if (!asal.length || !main) return;
+  var bilah = document.createElement('div');
+  bilah.className = 'toc-strip';
   var nav = document.createElement('nav');
-  nav.className = 'toc-strip'; nav.setAttribute('aria-label', 'Daftar subjudul');
+  nav.setAttribute('aria-label', 'Daftar subjudul');
   var tautan = Array.prototype.map.call(asal, function (a) {
     var b = document.createElement('a');
     b.className = 'no-external'; b.href = a.getAttribute('href'); b.textContent = a.textContent.trim();
     nav.appendChild(b); return b;
   });
-  main.insertBefore(nav, main.firstChild);
+  bilah.appendChild(nav);
+  main.insertBefore(bilah, main.firstChild);
   var aktif = null;
   function perbarui() {
-    var kepala = document.getElementById('quarto-header');
-    var atas = kepala && !kepala.classList.contains('headroom--unpinned') ? kepala.offsetHeight : 0;
-    nav.style.top = atas + 'px';
-    var pilih = tautan[0];
+    var pilih = null;
     tautan.forEach(function (b) {
       var s = document.getElementById(decodeURIComponent(b.getAttribute('href').slice(1)));
-      if (s && s.getBoundingClientRect().top < atas + 120) pilih = b;
+      if (s && s.getBoundingClientRect().top < 140) pilih = b;
     });
-    if (pilih !== aktif) {
-      if (aktif) aktif.removeAttribute('aria-current');
-      aktif = pilih; pilih.setAttribute('aria-current', 'true');
-      nav.scrollLeft = pilih.offsetLeft - 16;
-    }
+    if (pilih === aktif) return;
+    if (aktif) aktif.removeAttribute('aria-current');
+    aktif = pilih;
+    if (pilih) { pilih.setAttribute('aria-current', 'true'); nav.scrollLeft = pilih.offsetLeft - nav.offsetLeft - 12; }
+    else nav.scrollLeft = 0;
   }
   addEventListener('scroll', perbarui, { passive: true });
   addEventListener('resize', perbarui);
