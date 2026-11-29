@@ -462,6 +462,7 @@ function renderLebar(id, d) {
 
 /* Tema terang/gelap */
 function setupTheme() {
+  addEventListener("pageshow", e => { if (e.persisted) location.reload(); });
   const btn = $("theme-toggle"), root = document.documentElement;
   const sync = () => {
     const label = root.dataset.theme === "dark" ? "Ganti ke mode terang" : "Ganti ke mode gelap";

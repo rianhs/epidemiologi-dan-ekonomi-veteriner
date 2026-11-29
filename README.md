@@ -1,20 +1,20 @@
-# Veterinary Epidemiology and Economics
+# Epidemiologi dan Ekonomi Veteriner
 
-Teaching materials for the course Veterinary Epidemiology and Economics, Veterinary Medicine Study Program, Universitas Hasanuddin, Makassar, Indonesia.
+Bahan ajar mata kuliah Epidemiologi dan Ekonomi Veteriner, Program Studi Kedokteran Hewan, Universitas Hasanuddin, Makassar.
 
-The site is built with [Quarto](https://quarto.org) and published with GitHub Pages.
+Situs dibangun dengan [Quarto](https://quarto.org) dan diterbitkan dengan GitHub Pages. Portal mata kuliah ada di `index.html`.
 
-## Structure
+## Struktur
 
-| Folder | Content |
+| Folder | Isi |
 |-|-|
-| `encyclopedia/` | Encyclopedia articles, one Markdown file per concept |
-| `guides/` | Guides, one Markdown file per procedure |
-| `slides/` | Interactive slide decks, one HTML file per deck |
-| `competencies/` | One page per competency, with the materials listed under each skill (generated) |
-| `templates/` | Slide shell template |
-| `tools/` | Script that makes the generated pages |
+| `ensiklopedia/` | Artikel ensiklopedia, satu berkas untuk satu konsep |
+| `panduan/` | Panduan, satu berkas untuk satu prosedur |
+| `bahan-tayang/` | Bahan tayang interaktif, satu berkas HTML untuk satu bahan |
+| `kompetensi/` | Satu halaman untuk satu kompetensi (dibangkitkan) |
+| `templates/` | Templat shell bahan tayang |
+| `tools/` | Skrip pembangkit halaman |
 
-## Coordinator
+## Koordinator
 
 drh. Rian Hari Suharto, M.Sc.

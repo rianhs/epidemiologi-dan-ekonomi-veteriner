@@ -1,36 +1,16 @@
-"""Membuat halaman peta subkompetensi (skills.md) dari 02-kompetensi-dan-subkompetensi.md.
+"""Membuat peta-subkompetensi.md dan halaman di folder kompetensi/ dari 02-kompetensi-dan-subkompetensi.md.
 
 Pemakaian (dari akar repositori):
     python3 tools/buat_peta.py path/ke/02-kompetensi-dan-subkompetensi.md .
 
-Skrip menulis skills.md. Sebelum menulis, skrip memeriksa isi 02: jumlah subkompetensi
-per kompetensi, kode prasyarat, siklus, nama kembar, awalan capaian, serta panjang nama
-dan capaian. Hasil pemeriksaan dicetak sebagai peringatan.
-
-Skrip ini belum membuat index.md dan halaman kompetensi. Keduanya masih memakai
-tools/generate_pages.py versi Inggris sampai diterjemahkan.
+Sebelum menulis, skrip memeriksa isi 02: jumlah subkompetensi per kompetensi, kode
+prasyarat, siklus, nama kembar, awalan capaian, serta panjang nama dan capaian.
+Hasil pemeriksaan dicetak sebagai peringatan. bahan-ajar.md disunting dengan tangan.
 """
-import re, sys, html
+import os, re, sys, html
 
 ref, site = sys.argv[1], sys.argv[2]
 s = open(ref, encoding='utf-8').read()
-
-# Tautan ke halaman kompetensi. Selama halaman kompetensi masih memakai nama berkas
-# berbahasa Inggris, PAKAI_SLUG_LAMA bernilai True. Ubah menjadi False setelah halaman
-# kompetensi dibuat ulang dengan slug dari kolom "Slug halaman" di 02.
-PAKAI_SLUG_LAMA = True
-SLUG_LAMA = {
-    'C1': 'epidemiological-and-economic-thinking', 'C2': 'population-unit-and-case',
-    'C3': 'data-sources-and-sampling', 'C4': 'diagnostic-test-quality',
-    'C5': 'occurrence-and-burden', 'C6': 'patterns-by-animal-place-and-time',
-    'C7': 'surveillance-systems', 'C8': 'comparing-groups-and-association',
-    'C9': 'analysing-several-factors-together', 'C10': 'appraising-analytical-reports',
-    'C11': 'designing-observational-studies', 'C12': 'outbreak-investigation',
-    'C13': 'disease-spread-and-models', 'C14': 'risk-of-introduction-and-spread',
-    'C15': 'intervention-options', 'C16': 'economic-impact-of-disease',
-    'C17': 'economic-comparison-and-decision', 'C18': 'evaluating-interventions',
-    'C19': 'integrated-strategy',
-}
 
 # ---------------- baca 02 ----------------
 comps = re.findall(r'^\| (C\d+) \| (T\d|Integrasi) \| (.+?) \| (.+?) \| (\d+) \| ([a-z0-9-]+) \|$', s, re.M)
@@ -92,8 +72,7 @@ TAHAP = [
 VAR = {"T0": "--d0", "T1": "--d1", "T2": "--d2", "T3": "--d3", "T4": "--d4", "T5": "--d5", "Integrasi": "--dint"}
 def e(t): return html.escape(t, quote=True)
 def anc(code): return code.lower().replace('.', '-')
-def comp_slug(c): return SLUG_LAMA[c] if PAKAI_SLUG_LAMA else C[c]['slug']
-def comp_url(c): return f"competencies/{comp_slug(c)}.html"
+def comp_url(c): return f"kompetensi/{C[c]['slug']}.html"
 def skill_url(k): return f"{comp_url(S[k]['comp'])}#{anc(k)}"
 
 nC, nS = len(C), len(S)
@@ -103,9 +82,9 @@ out = ['---', 'title: Peta subkompetensi', 'toc: true', 'toc-depth: 2', 'toc-tit
 '```{=html}',
 '<div class="readme">',
 '<h2 class="readme-title" id="cara-membaca">Cara membaca halaman ini</h2>',
-f'<p>Halaman ini memuat semua {nS} subkompetensi dalam mata kuliah. Subkompetensi dikelompokkan menurut kompetensi, dan kompetensi dikelompokkan menurut tahap.</p>',
-'<p>Setiap kompetensi dan subkompetensi punya nama dan capaian. Nama berupa frasa nomina yang menyebut topiknya. Capaian berupa kalimat berkata kerja yang menyatakan apa yang dilakukan mahasiswa. Daftar di bawah menampilkan nama. Capaian subkompetensi muncul saat penunjuk diarahkan ke nama, atau dapat ditampilkan sekaligus dengan tombol di bawah.</p>',
-'<p>Pilih sebuah kompetensi atau subkompetensi untuk membuka halamannya. Halaman itu memuat cakupan, prasyarat, dan bahan ajar.</p>',
+'<p>Halaman ini memuat keseluruhan subkompetensi pada mata kuliah ini. Terdapat enam tahap yang dibagi menjadi 19 kompetensi dan 137 subkompetensi.</p>',
+'<p>Setiap kompetensi dan subkompetensi punya nama dan capaian pembelajaran. Nama berupa frasa yang menyebut topiknya. Capaian menyatakan apa yang akan mampu dilakukan oleh mahasiswa. Daftar di bawah ini hanya menampilkan nama. Capaian subkompetensi muncul saat penunjuk diarahkan ke nama atau dapat ditampilkan sekaligus dengan tombol di bawah.</p>',
+'<p>Pilih sebuah kompetensi atau subkompetensi untuk membuka halaman baru yang memberikan uraian secara mendetail.</p>',
 '<button type="button" class="btn-toggle" id="toggle-capaian" aria-pressed="false">Tampilkan capaian subkompetensi</button>',
 '<script>',
 "document.addEventListener('DOMContentLoaded', function () {",
@@ -137,11 +116,63 @@ for t, did, tn, q, desc in TAHAP:
             f'<p class="skill-count">{n} subkompetensi</p>'
             f'<ol class="skill-list">{lis}</ol></article>')
     out += ['</div>', '```', '']
-out += ['## Kemampuan dari mata kuliah sebelumnya {#x-skills}', '',
-        'Kemampuan ini berasal dari Biostatistika dan mata kuliah sebelumnya. Mata kuliah ini memakainya tanpa mengajarkannya lagi.',
-        '', '| Kode | Kemampuan |', '|-|-|']
+out += ['## Kompetensi dari mata kuliah sebelumnya {#x-skills}', '',
+        'Kompetensi ini berasal dari Biostatistika dan mata kuliah sebelumnya. Mata kuliah ini memakainya tanpa mengajarkannya lagi.',
+        '', '| Kode | Kompetensi |', '|-|-|']
 out += [f'| {k} | {v} |' for k, v in X.items()]
-open(f'{site}/skills.md', 'w', newline='', encoding='utf-8').write('\r\n'.join(out) + '\r\n')
+open(f'{site}/peta-subkompetensi.md', 'w', newline='', encoding='utf-8').write('\r\n'.join(out) + '\r\n')
+
+# ---------------- halaman kompetensi ----------------
+os.makedirs(f'{site}/kompetensi', exist_ok=True)
+for f in os.listdir(f'{site}/kompetensi'):
+    if f.endswith('.md'): os.remove(f'{site}/kompetensi/{f}')
+lanjutan = {k: [q for q, v in S.items() if k in v['pre']] for k in S}
+urut = lambda kode: int(kode[1:])
+def tautan_komp(c): return f'<li><a href="{C[c]["slug"]}.html"><span class="code">{c}</span> {e(C[c]["nama"])}</a></li>'
+def tautan_x(x): return f'<li><a href="../peta-subkompetensi.html#x-skills"><span class="code">{x}</span> {e(X[x])}</a></li>'
+def tautan_sub(k):
+    if k in X: return tautan_x(k)
+    return f'<li><a href="{C[S[k]["comp"]]["slug"]}.html#{anc(k)}"><span class="code">{k}</span> {e(S[k]["nama"])}</a></li>'
+daftar = list(C.values())
+for i, c in enumerate(daftar):
+    t = next(x for x in TAHAP if x[0] == c['tahap'])
+    judul_tahap = f'{t[2]}: {t[3]}' if c['tahap'] != 'Integrasi' else f'{t[2]}: semua pertanyaan bersama'
+    milik = [v for v in S.values() if v['comp'] == c['code']]
+    sebelum = sorted({S[p]['comp'] for v in milik for p in v['pre'] if p in S and S[p]['comp'] != c['code']}, key=urut)
+    luar = sorted({p for v in milik for p in v['pre'] if p in X}, key=urut)
+    sesudah = sorted({S[q]['comp'] for v in milik for q in lanjutan[v['code']] if S[q]['comp'] != c['code']}, key=urut)
+    L = ['---', f'title: "{c["code"]}. {c["nama"]}"', 'toc: true', 'toc-title: Subkompetensi', 'listing:']
+    for v in milik:
+        L += [f'  - id: m-{anc(v["code"])}', '    contents:', '      - "../ensiklopedia/*.md"', '      - "../panduan/*.md"',
+              '      - "../bahan-tayang/daftar.yml"', '    type: table', '    fields: [type, title]', '    field-display-names:',
+              '      type: Jenis', '      title: Judul', '    sort: type', '    sort-ui: false', '    filter-ui: false', '    include:',
+              f'      categories: "{v["code"]}"']
+    L += ['---', '', '```{=html}', f'<div class="comp-intro" style="--dc:var({VAR[c["tahap"]]})">',
+          f'<p class="comp-domain"><a href="../bahan-ajar.html#{t[1]}"><span class="dot"></span>{judul_tahap}</a></p>',
+          f'<p class="comp-lead">{e(c["capaian"])}.</p>',
+          f'<dl class="comp-facts"><div><dt>Subkompetensi</dt><dd>{len(milik)}</dd></div></dl>',
+          '<div class="comp-links">',
+          '<div><h2 class="mini-title">Prasyarat</h2><ul>' + (''.join(map(tautan_komp, sebelum)) + ''.join(map(tautan_x, luar)) or '<li>Tidak ada</li>') + '</ul></div>',
+          '<div><h2 class="mini-title">Lanjutan</h2><ul>' + (''.join(map(tautan_komp, sesudah)) or '<li>Tidak ada dalam mata kuliah ini</li>') + '</ul></div>',
+          '</div>', '<p class="comp-howto">Pelajari subkompetensi secara berurutan.</p>', '</div>', '```', '']
+    for v in milik:
+        pre = ''.join(map(tautan_sub, v['pre'])) or '<li>Tidak ada</li>'
+        nxt = ''.join(map(tautan_sub, lanjutan[v['code']])) or '<li>Tidak ada dalam mata kuliah ini</li>'
+        L += [f'## {v["code"]} {v["nama"]} {{#{anc(v["code"])}}}', '', '```{=html}',
+              f'<div class="skill-body"><p class="skill-outcome"><strong>Capaian.</strong> {e(v["capaian"])}.</p><p class="skill-scope">{e(v["cakupan"])}</p>',
+              f'<div class="skill-grid"><div><h3 class="mini-title">Prasyarat</h3><ul>{pre}</ul></div>',
+              f'<div><h3 class="mini-title">Lanjutan</h3><ul>{nxt}</ul></div></div></div>',
+              '```', '', f'::: {{#m-{anc(v["code"])} .skill-materials}}', ':::', '']
+    nav = '<nav class="comp-pager">'
+    for kelas, label, j in (('prev', 'Sebelumnya', i - 1), ('next', 'Berikutnya', i + 1)):
+        if 0 <= j < len(daftar):
+            d = daftar[j]
+            nav += f'<a class="{kelas}" href="{d["slug"]}.html"><span>{label}</span><strong>{d["code"]} {e(d["nama"])}</strong></a>'
+        else:
+            nav += '<span></span>'
+    L += ['```{=html}', nav + '</nav>', '```']
+    with open(f'{site}/kompetensi/{c["slug"]}.md', 'w', newline='', encoding='utf-8') as fh:
+        fh.write('\r\n'.join(L) + '\r\n')
 
 print(f'{nC} kompetensi, {nS} subkompetensi, {len(X)} kemampuan prasyarat')
 for w in warn: print('PERINGATAN:', w)

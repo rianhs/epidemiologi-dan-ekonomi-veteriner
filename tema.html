@@ -1,0 +1,20 @@
+<!-- Satu pilihan tema untuk portal dan halaman Quarto. Kunci bersama: eev-tema. Bawaan: gelap. -->
+<script>
+(function () {
+  var t = null;
+  try { t = localStorage.getItem('eev-tema'); } catch (e) {}
+  try { localStorage.setItem('quarto-color-scheme', t === 'light' ? 'default' : 'alternate'); } catch (e) {}
+  document.addEventListener('DOMContentLoaded', function () {
+    function simpan() {
+      var c = document.body.classList;
+      if (!c.contains('quarto-light') && !c.contains('quarto-dark')) return;
+      try { localStorage.setItem('eev-tema', c.contains('quarto-light') ? 'light' : 'dark'); } catch (e) {}
+    }
+    document.addEventListener('click', function (ev) {
+      if (ev.target.closest && ev.target.closest('.quarto-color-scheme-toggle')) setTimeout(simpan, 0);
+    });
+  });
+  /* Halaman yang dibuka lagi dengan tombol Kembali mengikuti pilihan terbaru. */
+  window.addEventListener('pageshow', function (ev) { if (ev.persisted) location.reload(); });
+})();
+</script>

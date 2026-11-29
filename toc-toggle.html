@@ -4,7 +4,7 @@
   var toc = document.querySelector('#quarto-sidebar nav[role="doc-toc"]');
   if (!toc) return;
   var title = toc.querySelector('#toc-title');
-  var label = title ? title.textContent.trim() : 'Contents';
+  var label = title ? title.textContent.trim() : 'Daftar isi';
   var KEY = 'eev-toc';
   function read() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
   function save(v) { try { localStorage.setItem(KEY, v); } catch (e) {} }
@@ -17,8 +17,8 @@
     b.title = text + ' ' + label.toLowerCase();
     return b;
   }
-  var hide = make('▼', 'toc-hide', 'Hide the list:');
-  var show = make('▶', 'toc-show', 'Show the list:');
+  var hide = make('▼', 'toc-hide', 'Sembunyikan daftar:');
+  var show = make('▶', 'toc-show', 'Tampilkan daftar:');
   hide.setAttribute('aria-expanded', 'true'); show.setAttribute('aria-expanded', 'false');
   if (title) { title.textContent = ''; title.appendChild(hide); } else { toc.insertBefore(hide, toc.firstChild); }
   document.body.appendChild(show);
@@ -36,4 +36,39 @@
   window.addEventListener('resize', place);
   set(read() === 'hidden', false);
 })();
+</script>
+<!-- Di ponsel, daftar subjudul tampil sebagai baris yang bisa digeser, seperti di RPS. -->
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var asal = document.querySelectorAll('nav[role="doc-toc"] > ul > li > a');
+  var main = document.getElementById('quarto-document-content');
+  if (!asal.length || !main) return;
+  var nav = document.createElement('nav');
+  nav.className = 'toc-strip'; nav.setAttribute('aria-label', 'Daftar subjudul');
+  var tautan = Array.prototype.map.call(asal, function (a) {
+    var b = document.createElement('a');
+    b.className = 'no-external'; b.href = a.getAttribute('href'); b.textContent = a.textContent.trim();
+    nav.appendChild(b); return b;
+  });
+  main.insertBefore(nav, main.firstChild);
+  var aktif = null;
+  function perbarui() {
+    var kepala = document.getElementById('quarto-header');
+    var atas = kepala && !kepala.classList.contains('headroom--unpinned') ? kepala.offsetHeight : 0;
+    nav.style.top = atas + 'px';
+    var pilih = tautan[0];
+    tautan.forEach(function (b) {
+      var s = document.getElementById(decodeURIComponent(b.getAttribute('href').slice(1)));
+      if (s && s.getBoundingClientRect().top < atas + 120) pilih = b;
+    });
+    if (pilih !== aktif) {
+      if (aktif) aktif.removeAttribute('aria-current');
+      aktif = pilih; pilih.setAttribute('aria-current', 'true');
+      nav.scrollLeft = pilih.offsetLeft - 16;
+    }
+  }
+  addEventListener('scroll', perbarui, { passive: true });
+  addEventListener('resize', perbarui);
+  perbarui();
+});
 </script>
