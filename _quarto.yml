@@ -17,6 +17,9 @@ website:
     left: "Epidemiologi dan Ekonomi Veteriner, Universitas Hasanuddin"
     right: "Situs web ini dibuat dengan ♡️ oleh RianHS."
 
+filters:
+  - tools/bahan.lua
+
 format:
   html:
     theme:

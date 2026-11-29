@@ -33,145 +33,111 @@ a:hover { text-decoration: underline; text-underline-offset: 0.18em; }
 .input-group-text, .form-select, .form-control { background-color: var(--bg); color: var(--ink); border-color: var(--line); }
 .input-group-text i, .input-group-text svg { color: var(--muted); }
 .quarto-category { border-radius: 6px; border-color: var(--line); color: var(--muted); font-size: 0.8rem; }
-/* Shared blocks */
-.mini-title { font-size: 0.85rem !important; font-weight: 600; color: var(--muted) !important; margin: 0 0 0.35rem !important; letter-spacing: 0; }
-.depth { display: inline-block; font-size: 0.78rem; font-weight: 600; padding: 0.1rem 0.5rem; border-radius: 999px; border: 1px solid var(--line); color: var(--muted); white-space: nowrap; margin: 0; }
-.depth-core { color: var(--ink); border-color: var(--muted); }
-
-/* ---------- Bahan ajar ---------- */
-.home { max-width: none; margin: 0; padding: 0; }
-.home h2 { font-size: 1.7rem; margin: 0 0 0.4rem; }
-.home h3 { font-size: 1.15rem; margin: 0; }
-.hero-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-bottom: 1.4rem; }
-.btn-main, .btn-quiet { display: inline-block; padding: 0.62rem 1.1rem; border-radius: 8px; font-weight: 600; font-size: 0.98rem; border: 1px solid var(--accent); }
-.btn-main { background: var(--accent); color: var(--accent-ink); }
-.btn-main:hover { filter: brightness(1.08); color: var(--accent-ink); text-decoration: none; }
-.btn-quiet { color: var(--ink); background: transparent; border-color: var(--line); }
-.btn-quiet:hover { background: var(--surface); text-decoration: none; }
-.hero-note { color: var(--muted); font-size: 0.92rem; }
+/* Bahan ajar: siklus lima pertanyaan */
 .hero-loop svg { width: 100%; height: auto; overflow: visible; }
 .loop-arc { fill: none; stroke: var(--loop-line); stroke-width: 2; }
 .loop-head { fill: var(--loop-line); }
 .center-disc { fill: var(--surface); stroke: var(--line); }
+.loop-node { cursor: pointer; }
 .loop-node text { fill: var(--ink); }
 .loop-code { font-size: 13px; font-weight: 600; fill: var(--muted); }
 .loop-q { font-size: 16.5px; font-weight: 600; }
 .loop-node:hover .loop-q, .loop-node:focus-visible .loop-q { text-decoration: underline; }
+.loop-node:hover .center-disc, .loop-node:focus-visible .center-disc { stroke: var(--accent); }
 .loop-mobile { display: none; }
 
-.section-lead { color: var(--muted); margin-bottom: 1.6rem; max-width: 72ch; }
+/* Peta mata kuliah: tahap, kompetensi (akordeon), subkompetensi */
+.map-tools { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem; padding-bottom: .9rem; border-bottom: 1px solid var(--strong); }
+#quarto-document-content p.map-legend { margin: 0; font-weight: 600; color: var(--muted); font-size: .9rem; }
+.btn-toggle { padding: .4rem .95rem; border-radius: 8px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); font: inherit; font-weight: 600; font-size: .9rem; cursor: pointer; transition: border-color .2s; }
+.btn-toggle:hover { border-color: var(--accent); }
+.m-stage { margin-top: 2.5rem; scroll-margin-top: 24px; }
+#quarto-document-content .m-stage h3 { display: flex; align-items: center; gap: .6rem; margin: 0 0 .3rem; font-size: 1.2rem; }
+#quarto-document-content p.m-desc { max-width: none; margin: 0 0 .9rem; color: var(--muted); font-size: .95rem; }
+.m-list, .m-skills { list-style: none; margin: 0; padding: 0; }
+#quarto-document-content .m-list li, #quarto-document-content .m-skills li { max-width: none; }
+.m-list { display: flex; flex-direction: column; gap: .5rem; }
+.m-list > li { position: relative; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; transition: border-color .2s; }
+.m-list > li:hover { border-color: var(--accent); }
+.m-list summary, .node-scope summary { list-style: none; cursor: pointer; }
+.m-list details, .node-scope { margin: 0; }
+#quarto-document-content .m-list summary, #quarto-document-content .node-scope summary { margin: 0; color: var(--ink); }
+#quarto-document-content .node-scope summary { color: var(--muted); }
+.m-list summary::-webkit-details-marker, .node-scope summary::-webkit-details-marker { display: none; }
+.m-list summary { display: grid; grid-template-columns: 1rem 2.8rem minmax(0, 1fr) auto; gap: .6rem; align-items: baseline; padding: .8rem 5.2rem .8rem 1rem; }
+.m-list summary::before, .node-scope summary::before { content: "\25B6"; font-size: .65rem; color: var(--muted); }
+.m-list details[open] > summary::before, .node-scope[open] > summary::before { content: "\25BC"; }
+.m-name { font-weight: 600; color: var(--ink); }
+.m-meta { font-size: .85rem; color: var(--muted); text-align: right; }
+.m-badge { display: inline-block; margin-left: .5rem; padding: .05rem .55rem; border-radius: 999px; background: var(--tint); color: var(--accent); font-size: .78rem; font-weight: 600; white-space: nowrap; }
+.m-open { position: absolute; top: .65rem; right: .8rem; padding: .15rem .7rem; border: 1px solid var(--line); border-radius: 6px; font-size: .85rem; font-weight: 600; }
+.m-open:hover { border-color: var(--accent); text-decoration: none; }
+.m-skills { border-top: 1px solid var(--line); padding: .35rem 0; }
+.m-skills a { display: grid; grid-template-columns: 3.4rem minmax(0, 1fr) auto; gap: .6rem; align-items: baseline; padding: .4rem 1rem .4rem 2.6rem; color: var(--ink); font-size: .95rem; }
+.m-skills a:hover { background: var(--surface-2); text-decoration: none; }
+.m-skills a:hover .m-skill { text-decoration: underline; text-underline-offset: .18em; }
+.home-notes { margin-top: 72px; padding-top: 1.2rem; border-top: 1px solid var(--line); font-size: .9rem; color: var(--muted); }
+#quarto-document-content .home-notes p { max-width: none; margin-bottom: .5rem; }
+.home-notes strong { color: var(--ink); font-weight: 600; }
 
-.chain { list-style: none; padding: 0; margin: 0 0 1.6rem; display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; counter-reset: none; }
-.chain-step { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 1.1rem 1.1rem 1.2rem; position: relative; }
-.chain-step + .chain-step::before { content: ""; position: absolute; left: -1rem; top: 2rem; width: 1rem; height: 1px; background: var(--muted); }
-.chain-level { font-weight: 650; font-size: 1.05rem; margin: 0 0 0.25rem; }
-.chain-def { color: var(--muted); font-size: 0.92rem; margin: 0 0 0.9rem; }
-.chain-ex { margin: 0; font-weight: 500; padding-top: 0.8rem; border-top: 1px solid var(--line); }
-.chain-ex a { color: var(--ink); display: inline-flex; gap: 0.45rem; align-items: baseline; }
-.chain-ex .dot { align-self: center; }
-.org-notes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
-.org-notes p { margin: 0; color: var(--muted); font-size: 0.95rem; }
-.org-notes strong { color: var(--ink); font-weight: 600; }
+/* Halaman kompetensi: posisi dalam tahap */
+.page-code { display: flex; align-items: center; gap: .5rem; margin: 22px 0 0; font-size: .9rem; font-weight: 600; color: var(--muted); }
+.page-head .page-code + h1 { margin-top: 6px; }
+.stage-strip { margin: 0 0 3rem; padding: .9rem 0; border-top: 1px solid var(--strong); border-bottom: 1px solid var(--line); }
+#quarto-document-content .stage-strip p { margin: 0 0 .5rem; font-size: .75rem; color: var(--muted); }
+.stage-strip ol { display: flex; flex-wrap: wrap; gap: .4rem; list-style: none; margin: 0; padding: 0; }
+.stage-strip a { display: inline-block; min-width: 3rem; padding: .25rem .6rem; text-align: center; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); color: var(--ink); font-size: .85rem; font-weight: 600; }
+.stage-strip a:hover { border-color: var(--accent); text-decoration: none; }
+.stage-strip a[aria-current="page"] { border-color: var(--dc); box-shadow: inset 0 0 0 1px var(--dc); background: var(--surface-2); }
 
-.materials { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
-.material { display: block; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 1.1rem 1.2rem; }
-.material h3 { margin-bottom: 0.35rem !important; color: var(--accent); }
-.material p { color: var(--muted); margin: 0; font-size: 0.95rem; }
-.material:hover { text-decoration: none; border-color: var(--muted); }
+/* Halaman kompetensi: jalur subkompetensi */
+main:has(.node-card) { counter-reset: simpul; }
+main:has(.node-card) > section.level2 { position: relative; counter-increment: simpul; padding: 0 0 1.75rem 56px; }
+main:has(.node-card) > section.level2::before { content: counter(simpul); position: absolute; left: 0; top: 0; z-index: 1; width: 36px; height: 36px; border-radius: 50%; display: flex; align-items: center; justify-content: center; border: 1px solid var(--strong); background: var(--surface); font-weight: 700; font-size: .9rem; }
+main:has(.node-card) > section.level2::after { content: ""; position: absolute; left: 17px; top: 36px; bottom: 0; width: 2px; background: var(--line); }
+main:has(.node-card) > section.level2:last-of-type::after { display: none; }
+main#quarto-document-content:has(.node-card) > section.level2 > h2 { margin: 0 0 .7rem; padding-top: .3rem; font-size: 1.25rem; line-height: 1.35; }
+section.level2 > h2 .code { display: block; font-size: .8rem; line-height: 1.4; letter-spacing: 0; }
+.node-card { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 1rem 1.2rem; }
+#quarto-document-content p.node-outcome { margin: 0 0 .7rem; }
+.node-scope summary { display: flex; align-items: center; gap: .45rem; font-size: .9rem; font-weight: 600; color: var(--muted); }
+#quarto-document-content .node-scope p { margin: .5rem 0 0; font-size: .95rem; color: var(--ink-2); }
+.node-actions { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: .9rem; }
+.node-btn { display: inline-block; padding: .4rem 1rem; border-radius: 8px; background: var(--accent); color: var(--accent-ink); font-weight: 600; font-size: .9rem; }
+.node-btn:hover { color: var(--accent-ink); text-decoration: none; filter: brightness(1.08); }
+#quarto-document-content p.node-soon { margin: .9rem 0 0; font-size: .85rem; color: var(--muted); }
+.comp-materials { margin-bottom: 24px; }
+#quarto-document-content .comp-materials p { margin: 0; font-size: .75rem; color: var(--muted); }
+.comp-materials .node-actions { margin-top: .5rem; }
 
-.domain { display: grid; grid-template-columns: 4fr 7fr; gap: 2.5rem; padding: 1.6rem 0; border-top: 1px solid var(--line); }
-.domain:first-of-type { border-top: none; }
-.domain-code { display: flex; align-items: center; gap: 0.5rem; margin: 0 0 0.3rem; font-size: 0.9rem; font-weight: 600; color: var(--muted); }
-.domain-desc { color: var(--muted); margin: 0.5rem 0 0; font-size: 0.97rem; }
-.comp-list { align-self: start; list-style: none; margin: 0; padding: 0; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; }
-.comp-list li + li { border-top: 1px solid var(--line); }
-.comp-list a { display: grid; grid-template-columns: 3.2rem 1fr auto; gap: 0.75rem; align-items: baseline; padding: 0.7rem 1rem; color: var(--ink); }
-.comp-list a:hover { text-decoration: none; background: var(--surface-2); }
-.comp-list li:first-child a { border-radius: 8px 8px 0 0; }
-.comp-list li:last-child a { border-radius: 0 0 8px 8px; }
-.comp-list a:hover .c-name { text-decoration: underline; text-underline-offset: 0.18em; }
-.c-name { font-weight: 500; }
-.c-count { color: var(--muted); font-size: 0.88rem; }
-
-/* ---------- Skill map ---------- */
-.readme { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 1.2rem 1.4rem; margin-bottom: 1rem; }
-.readme-title { margin-top: 0 !important; font-size: 1.15rem; }
-.readme p { color: var(--ink); }
-h2.domain-title { display: flex; align-items: center; gap: 0.6rem; }
-h2.domain-title::before { content: ""; width: 0.8rem; height: 0.8rem; border-radius: 50%; background: var(--dc); flex: none; }
-.card-grid { display: grid; grid-template-columns: 1fr; gap: 1rem; margin-top: 1rem; }
-.comp-card { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
-.comp-card header { padding: 1rem 1.2rem 0.9rem; border-bottom: 1px solid var(--line); }
-.card-meta { display: flex; align-items: center; gap: 0.55rem; margin: 0 0 0.25rem; font-size: 0.88rem; color: var(--muted); }
-.comp-card h3 { margin: 0 0 0.3rem !important; font-size: 1.22rem; font-weight: 650; }
-.comp-card h3 a { font-weight: 650; }
-.comp-card h3 a { color: var(--ink); }
-.card-stmt { color: var(--muted); font-size: 0.93rem; margin: 0; }
-.skill-count { margin: 0; padding: 0.5rem 1.2rem; font-size: 0.88rem; font-weight: 600; color: var(--muted); border-bottom: 1px solid var(--line); }
-.skill-list { list-style: none; margin: 0; padding: 0; }
-.skill-list li + li { border-top: 1px solid var(--line); }
-.skill-list a { display: grid; grid-template-columns: 3.4rem 1fr; gap: 0.75rem; align-items: baseline; padding: 0.55rem 1.2rem; color: var(--ink); max-width: none; }
-.skill-list a:hover { background: var(--surface-2); text-decoration: none; }
-.skill-list a:hover .s-text { text-decoration: underline; text-underline-offset: 0.18em; }
-#quarto-document-content .skill-list li, #quarto-document-content .comp-list li { max-width: none; }
-
-/* ---------- Competency page ---------- */
-.comp-links { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
-.comp-links > div { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 0.9rem 1.1rem; }
-.comp-links ul, .skill-grid ul { list-style: none; padding: 0; margin: 0; }
-.comp-links li, .skill-grid li { padding: 0.2rem 0; font-size: 0.94rem; }
-.comp-links a, .skill-grid a { color: var(--ink); }
-.comp-howto { color: var(--muted); margin-top: 1.2rem; }
-.skill-body { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 1rem 1.2rem; }
-.skill-scope { margin: 0 0 0.9rem; }
-.skill-grid { display: grid; grid-template-columns: 7rem 1fr 1fr; gap: 1.2rem; padding-top: 0.9rem; border-top: 1px solid var(--line); }
 .comp-pager { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 3rem; }
-.comp-pager a { display: block; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 0.9rem 1.1rem; color: var(--ink); }
-.comp-pager a:hover { border-color: var(--muted); text-decoration: none; }
+main:has(.node-card) .comp-pager { margin-left: -56px; }
+.comp-pager a { display: block; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: .9rem 1.1rem; color: var(--ink); transition: border-color .2s; }
+.comp-pager a:hover { border-color: var(--accent); text-decoration: none; }
 .comp-pager .next { text-align: right; }
-.comp-pager span { display: block; font-size: 0.85rem; color: var(--muted); }
+.comp-pager span { display: block; font-size: .85rem; color: var(--muted); }
 .comp-pager strong { font-weight: 600; }
-
-/* ---------- Materials under each skill ---------- */
-.skill-materials { margin: 0.8rem 0 0; }
-.skill-materials:not(:has(tbody tr)) { display: none; }
-.skill-materials table { font-size: 0.94rem; margin-bottom: 0; }
+.quarto-listing { max-width: 100%; overflow-x: auto; }
 
 @media (max-width: 900px) {
   .home .hero-loop { display: none; }
-  .loop-mobile { display: block; list-style: none; padding: 0; margin: 0.5rem 0 0; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; }
+  .loop-mobile { display: block; list-style: none; padding: 0; margin: .5rem 0 0; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; }
   .loop-mobile li + li { border-top: 1px solid var(--line); }
-  .loop-mobile a { display: grid; grid-template-columns: 0.7rem 4.6rem 1fr; align-items: center; gap: 0.6rem; padding: 0.65rem 1rem; color: var(--ink); font-weight: 600; }
-  .ml-code { color: var(--muted); font-size: 0.9rem; }
-  .chain, .materials, .org-notes, .comp-links, .comp-pager { grid-template-columns: 1fr; }
-  .chain-step + .chain-step::before { left: 2rem; top: -1rem; width: 1px; height: 1rem; }
-  .domain { grid-template-columns: minmax(0, 1fr); gap: 1rem; }
-  .skill-list a { grid-template-columns: 3.2rem 1fr; }
+  .loop-mobile a { display: grid; grid-template-columns: .7rem 4.6rem 1fr; align-items: center; gap: .6rem; padding: .65rem 1rem; color: var(--ink); font-weight: 600; }
+  .ml-code { color: var(--muted); font-size: .9rem; }
+  .comp-pager { grid-template-columns: 1fr; }
 }
-
-/* Peta subkompetensi: nama (nomina) dan capaian (verba) */
-.s-text { display: block; }
-.s-name { display: block; }
-.s-outcome { display: none; margin-top: 0.1rem; color: var(--muted); font-size: 0.9rem; }
-body.show-capaian .s-outcome { display: block; }
-.skill-list a:hover .s-text { text-decoration: none; }
-.skill-list a:hover .s-name { text-decoration: underline; text-underline-offset: 0.18em; }
-.btn-toggle { margin-top: 1rem; padding: 0.45rem 0.95rem; border-radius: 8px; border: 1px solid var(--line); background: transparent; color: var(--ink); font: inherit; font-weight: 600; font-size: 0.93rem; cursor: pointer; }
-.btn-toggle:hover { background: var(--surface-2); }
-.btn-toggle[aria-pressed="true"] { border-color: var(--accent); }
-@media print { .s-outcome { display: block; } .btn-toggle { display: none; } }
-
-/* Kartu, label kecil, dan daftar materi */
-.material.is-off { opacity: .65; }
-.material.is-off h3 { color: var(--muted); }
-.soon { font-size: .75rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; margin-top: .8rem !important; }
-.mini-title { text-transform: uppercase; letter-spacing: .06em; font-size: .75rem !important; }
-.skill-outcome { margin: 0 0 .5rem; }
-.skill-grid { grid-template-columns: 1fr 1fr; }
-.comp-card, .chain-step, .material, .skill-body, .comp-links > div, .comp-pager a, .readme, .comp-list { transition: border-color .2s; }
-.comp-card:hover, a.material:hover, .comp-pager a:hover { border-color: var(--accent); }
-.quarto-listing { max-width: 100%; overflow-x: auto; }
-@media (max-width: 900px) { .skill-grid { grid-template-columns: 1fr; } }
+@media (max-width: 600px) {
+  .m-list summary { grid-template-columns: 1rem 2.6rem minmax(0, 1fr); padding-right: 4.8rem; }
+  .m-meta { grid-column: 3; text-align: left; }
+  .m-meta .m-badge { margin-left: .25rem; }
+  .m-skills a { grid-template-columns: 3.2rem minmax(0, 1fr); padding-left: 1rem; }
+  .m-skills .m-badge { grid-column: 2; justify-self: start; margin-left: 0; }
+  main:has(.node-card) > section.level2 { padding-left: 42px; }
+  main:has(.node-card) > section.level2::before { width: 30px; height: 30px; font-size: .8rem; }
+  main:has(.node-card) > section.level2::after { left: 14px; top: 30px; }
+  main:has(.node-card) .comp-pager { margin-left: -42px; }
+}
 
 /* ── Kerangka halaman, selaras dengan RPS dan portal Metodologi Ilmiah ── */
 #title-block-header { margin: 0; }
@@ -211,20 +177,13 @@ body.quarto-dark .ctl .ic-sun { display: block; }
 body.quarto-dark .ctl .ic-moon { display: none; }
 a.quarto-color-scheme-toggle:not(.ctl) { display: none !important; }
 
-/* Kepala halaman: jejak, judul, pengantar, fakta */
+/* Kepala halaman: jejak, judul, pengantar */
 .eyebrow, .crumb { font-size: .75rem; line-height: 1.4; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); }
 body.quarto-dark .eyebrow, body.quarto-dark .crumb { text-shadow: 0 0 18px rgba(52,211,153,.45); }
 .crumb { display: flex; flex-wrap: wrap; gap: .5rem; }
 .crumb a { color: inherit; }
 .page-head h1 { margin: 14px 0; font-size: clamp(2.2rem, 5vw, 3.4rem); font-weight: 800; letter-spacing: -.025em; line-height: 1.08; text-wrap: balance; }
 #quarto-document-content .page-head p.page-lead { margin: 0 0 24px; font-size: 1.0625rem; color: var(--ink-2); }
-.page-facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 0 0 24px; border-top: 1px solid var(--strong); border-bottom: 1px solid var(--line); }
-.page-facts div { padding: 14px 16px 16px; }
-.page-facts div:first-child { padding-left: 0; }
-.page-facts div + div { border-left: 1px solid var(--line); }
-.page-facts dt { margin-bottom: 4px; font-size: .75rem; font-weight: 400; color: var(--muted); }
-.page-facts dd { margin: 0; font-weight: 600; line-height: 1.35; }
-.page-facts .dot { margin-right: .45rem; }
 body.quarto-dark .page-head h1, body.quarto-dark .home h1 { background: linear-gradient(90deg, #34D399, #60A5FA); -webkit-background-clip: text; background-clip: text; color: transparent; }
 
 /* Bahan ajar */
@@ -233,17 +192,15 @@ body.quarto-dark .page-head h1, body.quarto-dark .home h1 { background: linear-g
 .hero-icon svg { width: 36px; height: 36px; }
 .home h1 { margin: 0 auto 18px; font-size: clamp(2.4rem, 6vw, 3.75rem); font-weight: 800; letter-spacing: -.025em; line-height: 1.12; }
 #quarto-document-content .home p.lead { max-width: 640px; margin: 0 auto 24px; font-size: 1.0625rem; color: var(--ink-2); }
-.hero-actions { justify-content: center; }
-#quarto-document-content .home p.hero-note { max-width: 640px; margin: 0 auto; }
 .hero-loop { width: 100%; max-width: 640px; margin: 40px auto 0; }
 .hero-loop svg, .loop-mobile { text-align: left; }
-.home-section { margin-top: 80px; }
+.loop-section { text-align: center; }
+#quarto-document-content .home-section.loop-section p.section-lead { max-width: 640px; margin: 0 auto; }
+#quarto-document-content .home-section p.loop-hint { max-width: none; margin: 16px 0 0; font-size: .9rem; color: var(--muted); }
+.home-section { margin-top: 64px; scroll-margin-top: 24px; }
 .home-section .eyebrow { margin-bottom: 6px; }
 #quarto-document-content .home-section h2 { margin: 0 0 12px; font-size: 1.6rem; }
 #quarto-document-content .home-section p.section-lead { margin-bottom: 24px; }
-.domain { scroll-margin-top: 24px; }
-#quarto-document-content p.skill-count { max-width: none; }
-@media (max-width: 420px) { .comp-list a { grid-template-columns: 3.2rem minmax(0, 1fr); } .c-count { grid-column: 2; } }
 html:has(body.quarto-dark) { background: #0B1120; }
 
 /* Kaki halaman */
@@ -267,9 +224,5 @@ html:has(body.quarto-dark) { background: #0B1120; }
   .toc-strip a:hover { color: var(--ink); text-decoration: none; }
   .toc-strip a[aria-current="true"] { color: var(--ink); font-weight: 600; border-bottom-color: var(--accent); }
   #quarto-document-content h2 { margin-top: 3.5rem; font-size: 1.45rem; }
-}
-@media (max-width: 600px) {
-  .page-facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .page-facts div:nth-child(3) { grid-column: 1 / -1; padding-left: 0; border-left: none; border-top: 1px solid var(--line); }
 }
 @media print { .ctl-bar, .toc-strip { display: none !important; } }

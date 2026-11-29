@@ -2,179 +2,55 @@
 title: "C11. Rancangan kajian observasional"
 toc: true
 toc-title: "Kompetensi C11 [Rancangan kajian observasional]{.toc-name}"
-listing:
-  - id: m-s11-1
-    contents:
-      - "../ensiklopedia/*.md"
-      - "../panduan/*.md"
-      - "../bahan-tayang/daftar.yml"
-    type: table
-    fields: [type, title]
-    field-display-names:
-      type: Jenis
-      title: Judul
-    sort: type
-    sort-ui: false
-    filter-ui: false
-    include:
-      categories: "S11.1"
-  - id: m-s11-2
-    contents:
-      - "../ensiklopedia/*.md"
-      - "../panduan/*.md"
-      - "../bahan-tayang/daftar.yml"
-    type: table
-    fields: [type, title]
-    field-display-names:
-      type: Jenis
-      title: Judul
-    sort: type
-    sort-ui: false
-    filter-ui: false
-    include:
-      categories: "S11.2"
-  - id: m-s11-3
-    contents:
-      - "../ensiklopedia/*.md"
-      - "../panduan/*.md"
-      - "../bahan-tayang/daftar.yml"
-    type: table
-    fields: [type, title]
-    field-display-names:
-      type: Jenis
-      title: Judul
-    sort: type
-    sort-ui: false
-    filter-ui: false
-    include:
-      categories: "S11.3"
-  - id: m-s11-4
-    contents:
-      - "../ensiklopedia/*.md"
-      - "../panduan/*.md"
-      - "../bahan-tayang/daftar.yml"
-    type: table
-    fields: [type, title]
-    field-display-names:
-      type: Jenis
-      title: Judul
-    sort: type
-    sort-ui: false
-    filter-ui: false
-    include:
-      categories: "S11.4"
-  - id: m-s11-5
-    contents:
-      - "../ensiklopedia/*.md"
-      - "../panduan/*.md"
-      - "../bahan-tayang/daftar.yml"
-    type: table
-    fields: [type, title]
-    field-display-names:
-      type: Jenis
-      title: Judul
-    sort: type
-    sort-ui: false
-    filter-ui: false
-    include:
-      categories: "S11.5"
-  - id: m-s11-6
-    contents:
-      - "../ensiklopedia/*.md"
-      - "../panduan/*.md"
-      - "../bahan-tayang/daftar.yml"
-    type: table
-    fields: [type, title]
-    field-display-names:
-      type: Jenis
-      title: Judul
-    sort: type
-    sort-ui: false
-    filter-ui: false
-    include:
-      categories: "S11.6"
 ---
 
 ```{=html}
 <header class="page-head" style="--dc:var(--d2)">
-<nav class="crumb" aria-label="Jejak halaman"><a href="../bahan-ajar.html">Bahan ajar</a><span aria-hidden="true">›</span><a href="../bahan-ajar.html#d2">Tahap 2</a></nav>
+<nav class="crumb" aria-label="Jejak halaman"><a href="../bahan-ajar.html">Bahan ajar</a><span aria-hidden="true">›</span><a href="../bahan-ajar.html#d2">Tahap 2. Mengapa ia terjadi?</a></nav>
+<p class="page-code"><span class="dot"></span>Kompetensi C11</p>
 <h1>Rancangan kajian observasional</h1>
 <p class="page-lead">Merancang sebuah kajian observasional.</p>
-<dl class="page-facts"><div><dt>Kode</dt><dd>C11</dd></div><div><dt>Tahap 2</dt><dd><span class="dot"></span>Mengapa ia terjadi?</dd></div><div><dt>Subkompetensi</dt><dd>6</dd></div></dl>
+<!--komp:C11-->
 </header>
-<div class="comp-links">
-<div><h2 class="mini-title">Prasyarat</h2><ul><li><a href="populasi-unit-dan-kasus.html"><span class="code">C2</span> Populasi, unit, dan kasus</a></li><li><a href="sumber-data-dan-penarikan-sampel.html"><span class="code">C3</span> Sumber data dan penarikan sampel</a></li><li><a href="perbandingan-kelompok-dan-asosiasi.html"><span class="code">C8</span> Perbandingan kelompok dan asosiasi</a></li><li><a href="analisis-beberapa-faktor-secara-bersamaan.html"><span class="code">C9</span> Analisis beberapa faktor secara bersamaan</a></li><li><a href="telaah-laporan-kajian-observasional.html"><span class="code">C10</span> Telaah laporan kajian observasional</a></li></ul></div>
-<div><h2 class="mini-title">Lanjutan</h2><ul><li>Tidak ada dalam mata kuliah ini</li></ul></div>
-</div>
-<p class="comp-howto">Pelajari subkompetensi secara berurutan.</p>
+<nav class="stage-strip" style="--dc:var(--d2)" aria-label="Posisi dalam Tahap 2"><p>Posisi dalam Tahap 2</p><ol><li><a href="perbandingan-kelompok-dan-asosiasi.html" title="Perbandingan kelompok dan asosiasi" aria-label="C8 Perbandingan kelompok dan asosiasi">C8</a></li><li><a href="analisis-beberapa-faktor-secara-bersamaan.html" title="Analisis beberapa faktor secara bersamaan" aria-label="C9 Analisis beberapa faktor secara bersamaan">C9</a></li><li><a href="telaah-laporan-kajian-observasional.html" title="Telaah laporan kajian observasional" aria-label="C10 Telaah laporan kajian observasional">C10</a></li><li><a href="rancangan-kajian-observasional.html" title="Rancangan kajian observasional" aria-label="C11 Rancangan kajian observasional" aria-current="page">C11</a></li><li><a href="investigasi-wabah.html" title="Investigasi wabah" aria-label="C12 Investigasi wabah">C12</a></li></ol></nav>
 ```
 
-## S11.1 Rancangan kajian untuk pertanyaan penelitian {#s11-1}
+## [S11.1]{.code} Rancangan kajian untuk pertanyaan penelitian {#s11-1}
 
 ```{=html}
-<div class="skill-body"><p class="skill-outcome"><strong>Capaian.</strong> Mencocokkan pertanyaan penelitian dengan rancangan kajian.</p><p class="skill-scope">Kekuatan dan kelemahan tiap rancangan untuk pertanyaan itu.</p>
-<div class="skill-grid"><div><h3 class="mini-title">Prasyarat</h3><ul><li><a href="telaah-laporan-kajian-observasional.html#s10-1"><span class="code">S10.1</span> Rancangan kajian sebuah laporan</a></li></ul></div>
-<div><h3 class="mini-title">Lanjutan</h3><ul><li><a href="rancangan-kajian-observasional.html#s11-2"><span class="code">S11.2</span> Instrumen pengumpulan data</a></li><li><a href="rancangan-kajian-observasional.html#s11-3"><span class="code">S11.3</span> Pengendalian bias dalam rancangan</a></li><li><a href="rancangan-kajian-observasional.html#s11-5"><span class="code">S11.5</span> Etika kajian</a></li></ul></div></div></div>
+<div class="node-card"><p class="node-outcome">Mencocokkan pertanyaan penelitian dengan rancangan kajian.</p><details class="node-scope"><summary>Cakupan</summary><p>Kekuatan dan kelemahan tiap rancangan untuk pertanyaan itu.</p></details><!--aksi:S11.1--></div>
 ```
 
-::: {#m-s11-1 .skill-materials}
-:::
-
-## S11.2 Instrumen pengumpulan data {#s11-2}
+## [S11.2]{.code} Instrumen pengumpulan data {#s11-2}
 
 ```{=html}
-<div class="skill-body"><p class="skill-outcome"><strong>Capaian.</strong> Menyusun draf instrumen pengumpulan data.</p><p class="skill-scope">Variabel, kuesioner, atau formulir catatan.</p>
-<div class="skill-grid"><div><h3 class="mini-title">Prasyarat</h3><ul><li><a href="rancangan-kajian-observasional.html#s11-1"><span class="code">S11.1</span> Rancangan kajian untuk pertanyaan penelitian</a></li><li><a href="populasi-unit-dan-kasus.html#s2-3"><span class="code">S2.3</span> Riwayat alamiah penyakit</a></li></ul></div>
-<div><h3 class="mini-title">Lanjutan</h3><ul><li><a href="rancangan-kajian-observasional.html#s11-6"><span class="code">S11.6</span> Protokol kajian</a></li></ul></div></div></div>
+<div class="node-card"><p class="node-outcome">Menyusun draf instrumen pengumpulan data.</p><details class="node-scope"><summary>Cakupan</summary><p>Variabel, kuesioner, atau formulir catatan.</p></details><!--aksi:S11.2--></div>
 ```
 
-::: {#m-s11-2 .skill-materials}
-:::
-
-## S11.3 Pengendalian bias dalam rancangan {#s11-3}
+## [S11.3]{.code} Pengendalian bias dalam rancangan {#s11-3}
 
 ```{=html}
-<div class="skill-body"><p class="skill-outcome"><strong>Capaian.</strong> Merencanakan pengendalian bias dalam rancangan kajian.</p><p class="skill-scope">Seleksi, pengukuran, dan perancuan, lewat pembatasan atau pencocokan.</p>
-<div class="skill-grid"><div><h3 class="mini-title">Prasyarat</h3><ul><li><a href="rancangan-kajian-observasional.html#s11-1"><span class="code">S11.1</span> Rancangan kajian untuk pertanyaan penelitian</a></li><li><a href="telaah-laporan-kajian-observasional.html#s10-2"><span class="code">S10.2</span> Bias seleksi dan bias informasi</a></li><li><a href="analisis-beberapa-faktor-secara-bersamaan.html#s9-1"><span class="code">S9.1</span> Perancuan</a></li></ul></div>
-<div><h3 class="mini-title">Lanjutan</h3><ul><li><a href="rancangan-kajian-observasional.html#s11-6"><span class="code">S11.6</span> Protokol kajian</a></li></ul></div></div></div>
+<div class="node-card"><p class="node-outcome">Merencanakan pengendalian bias dalam rancangan kajian.</p><details class="node-scope"><summary>Cakupan</summary><p>Seleksi, pengukuran, dan perancuan, lewat pembatasan atau pencocokan.</p></details><!--aksi:S11.3--></div>
 ```
 
-::: {#m-s11-3 .skill-materials}
-:::
-
-## S11.4 Ukuran sampel untuk dua kelompok {#s11-4}
+## [S11.4]{.code} Ukuran sampel untuk dua kelompok {#s11-4}
 
 ```{=html}
-<div class="skill-body"><p class="skill-outcome"><strong>Capaian.</strong> Memperkirakan ukuran sampel untuk membandingkan dua kelompok.</p><p class="skill-scope">Pemakaian kalkulator untuk dua proporsi.</p>
-<div class="skill-grid"><div><h3 class="mini-title">Prasyarat</h3><ul><li><a href="sumber-data-dan-penarikan-sampel.html#s3-8"><span class="code">S3.8</span> Ukuran sampel untuk perkiraan prevalensi</a></li><li><a href="perbandingan-kelompok-dan-asosiasi.html#s8-4"><span class="code">S8.4</span> Rasio risiko, rasio odds, dan selisih risiko</a></li></ul></div>
-<div><h3 class="mini-title">Lanjutan</h3><ul><li><a href="rancangan-kajian-observasional.html#s11-6"><span class="code">S11.6</span> Protokol kajian</a></li></ul></div></div></div>
+<div class="node-card"><p class="node-outcome">Memperkirakan ukuran sampel untuk membandingkan dua kelompok.</p><details class="node-scope"><summary>Cakupan</summary><p>Pemakaian kalkulator untuk dua proporsi.</p></details><!--aksi:S11.4--></div>
 ```
 
-::: {#m-s11-4 .skill-materials}
-:::
-
-## S11.5 Etika kajian {#s11-5}
+## [S11.5]{.code} Etika kajian {#s11-5}
 
 ```{=html}
-<div class="skill-body"><p class="skill-outcome"><strong>Capaian.</strong> Mengidentifikasi persyaratan etika sebuah kajian.</p><p class="skill-scope">Persetujuan etik, kesejahteraan hewan, persetujuan pemilik, dan perlindungan data.</p>
-<div class="skill-grid"><div><h3 class="mini-title">Prasyarat</h3><ul><li><a href="rancangan-kajian-observasional.html#s11-1"><span class="code">S11.1</span> Rancangan kajian untuk pertanyaan penelitian</a></li></ul></div>
-<div><h3 class="mini-title">Lanjutan</h3><ul><li><a href="rancangan-kajian-observasional.html#s11-6"><span class="code">S11.6</span> Protokol kajian</a></li></ul></div></div></div>
+<div class="node-card"><p class="node-outcome">Mengidentifikasi persyaratan etika sebuah kajian.</p><details class="node-scope"><summary>Cakupan</summary><p>Persetujuan etik, kesejahteraan hewan, persetujuan pemilik, dan perlindungan data.</p></details><!--aksi:S11.5--></div>
 ```
 
-::: {#m-s11-5 .skill-materials}
-:::
-
-## S11.6 Protokol kajian {#s11-6}
+## [S11.6]{.code} Protokol kajian {#s11-6}
 
 ```{=html}
-<div class="skill-body"><p class="skill-outcome"><strong>Capaian.</strong> Menulis garis besar protokol kajian.</p><p class="skill-scope">Pertanyaan, rancangan, populasi, variabel, ukuran sampel, pengendalian bias, etika.</p>
-<div class="skill-grid"><div><h3 class="mini-title">Prasyarat</h3><ul><li><a href="rancangan-kajian-observasional.html#s11-2"><span class="code">S11.2</span> Instrumen pengumpulan data</a></li><li><a href="rancangan-kajian-observasional.html#s11-3"><span class="code">S11.3</span> Pengendalian bias dalam rancangan</a></li><li><a href="rancangan-kajian-observasional.html#s11-4"><span class="code">S11.4</span> Ukuran sampel untuk dua kelompok</a></li><li><a href="rancangan-kajian-observasional.html#s11-5"><span class="code">S11.5</span> Etika kajian</a></li></ul></div>
-<div><h3 class="mini-title">Lanjutan</h3><ul><li>Tidak ada dalam mata kuliah ini</li></ul></div></div></div>
+<div class="node-card"><p class="node-outcome">Menulis garis besar protokol kajian.</p><details class="node-scope"><summary>Cakupan</summary><p>Pertanyaan, rancangan, populasi, variabel, ukuran sampel, pengendalian bias, etika.</p></details><!--aksi:S11.6--></div>
 ```
 
-::: {#m-s11-6 .skill-materials}
-:::
-
 ```{=html}
-<nav class="comp-pager"><a class="prev" href="telaah-laporan-kajian-observasional.html"><span>Sebelumnya</span><strong>C10 Telaah laporan kajian observasional</strong></a><a class="next" href="investigasi-wabah.html"><span>Berikutnya</span><strong>C12 Investigasi wabah</strong></a></nav>
+<nav class="comp-pager" aria-label="Kompetensi lain"><a class="prev" href="telaah-laporan-kajian-observasional.html"><span>Sebelumnya</span><strong>C10 Telaah laporan kajian observasional</strong></a><a class="next" href="investigasi-wabah.html"><span>Berikutnya</span><strong>C12 Investigasi wabah</strong></a></nav>
 ```
