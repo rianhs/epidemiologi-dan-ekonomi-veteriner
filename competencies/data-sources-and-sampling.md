@@ -175,7 +175,7 @@ listing:
 
 ```{=html}
 <div class="comp-intro" style="--dc:var(--d1)">
-<p class="comp-domain"><a href="../index.html#d1"><span class="dot"></span>Domain 1: What is happening?</a></p>
+<p class="comp-domain"><a href="../bahan-ajar.html#d1"><span class="dot"></span>Domain 1: What is happening?</a></p>
 <p class="comp-lead">Choose a data source and a sampling strategy for an objective, and calculate the sample size.</p>
 <dl class="comp-facts"><div><dt>Skills</dt><dd>12</dd></div><div><dt>Depth</dt><dd>Core</dd></div></dl>
 <div class="comp-links">

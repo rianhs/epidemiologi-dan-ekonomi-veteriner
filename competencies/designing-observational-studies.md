@@ -91,7 +91,7 @@ listing:
 
 ```{=html}
 <div class="comp-intro" style="--dc:var(--d2)">
-<p class="comp-domain"><a href="../index.html#d2"><span class="dot"></span>Domain 2: Why is it happening?</a></p>
+<p class="comp-domain"><a href="../bahan-ajar.html#d2"><span class="dot"></span>Domain 2: Why is it happening?</a></p>
 <p class="comp-lead">Design an observational study.</p>
 <dl class="comp-facts"><div><dt>Skills</dt><dd>6</dd></div><div><dt>Depth</dt><dd>Applied</dd></div></dl>
 <div class="comp-links">

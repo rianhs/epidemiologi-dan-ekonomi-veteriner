@@ -105,7 +105,7 @@ listing:
 
 ```{=html}
 <div class="comp-intro" style="--dc:var(--d5)">
-<p class="comp-domain"><a href="../index.html#d5"><span class="dot"></span>Domain 5: Did it work?</a></p>
+<p class="comp-domain"><a href="../bahan-ajar.html#d5"><span class="dot"></span>Domain 5: Did it work?</a></p>
 <p class="comp-lead">Evaluate whether an intervention worked.</p>
 <dl class="comp-facts"><div><dt>Skills</dt><dd>7</dd></div><div><dt>Depth</dt><dd>Core</dd></div></dl>
 <div class="comp-links">

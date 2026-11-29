@@ -91,7 +91,7 @@ listing:
 
 ```{=html}
 <div class="comp-intro" style="--dc:var(--d0)">
-<p class="comp-domain"><a href="../index.html#d0"><span class="dot"></span>Domain 0: Why epidemiology?</a></p>
+<p class="comp-domain"><a href="../bahan-ajar.html#d0"><span class="dot"></span>Domain 0: Why epidemiology?</a></p>
 <p class="comp-lead">Explain what epidemiology and veterinary economics are, and frame a population-level animal health problem as an answerable question.</p>
 <dl class="comp-facts"><div><dt>Skills</dt><dd>6</dd></div><div><dt>Depth</dt><dd>Core</dd></div></dl>
 <div class="comp-links">

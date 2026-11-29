@@ -119,7 +119,7 @@ listing:
 
 ```{=html}
 <div class="comp-intro" style="--dc:var(--d4)">
-<p class="comp-domain"><a href="../index.html#d4"><span class="dot"></span>Domain 4: What should be done?</a></p>
+<p class="comp-domain"><a href="../bahan-ajar.html#d4"><span class="dot"></span>Domain 4: What should be done?</a></p>
 <p class="comp-lead">Estimate the economic impact of a disease.</p>
 <dl class="comp-facts"><div><dt>Skills</dt><dd>8</dd></div><div><dt>Depth</dt><dd>Core</dd></div></dl>
 <div class="comp-links">

@@ -105,7 +105,7 @@ listing:
 
 ```{=html}
 <div class="comp-intro" style="--dc:var(--d4)">
-<p class="comp-domain"><a href="../index.html#d4"><span class="dot"></span>Domain 4: What should be done?</a></p>
+<p class="comp-domain"><a href="../bahan-ajar.html#d4"><span class="dot"></span>Domain 4: What should be done?</a></p>
 <p class="comp-lead">Compare interventions economically and recommend a decision under uncertainty.</p>
 <dl class="comp-facts"><div><dt>Skills</dt><dd>7</dd></div><div><dt>Depth</dt><dd>Core for partial budgeting and benefit-cost ratio, Applied for sensitivity analysis</dd></div></dl>
 <div class="comp-links">

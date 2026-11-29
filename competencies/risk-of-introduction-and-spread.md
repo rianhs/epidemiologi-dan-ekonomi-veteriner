@@ -119,7 +119,7 @@ listing:
 
 ```{=html}
 <div class="comp-intro" style="--dc:var(--d3)">
-<p class="comp-domain"><a href="../index.html#d3"><span class="dot"></span>Domain 3: What could happen?</a></p>
+<p class="comp-domain"><a href="../bahan-ajar.html#d3"><span class="dot"></span>Domain 3: What could happen?</a></p>
 <p class="comp-lead">Assess the risk of disease introduction and spread along a pathway.</p>
 <dl class="comp-facts"><div><dt>Skills</dt><dd>8</dd></div><div><dt>Depth</dt><dd>Core for import risk analysis, Introduced for joint risk assessment</dd></div></dl>
 <div class="comp-links">

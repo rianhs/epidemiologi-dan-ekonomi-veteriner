@@ -1,9 +1,9 @@
-"""Generate the home page, the skill map page, and the competency pages from 02-competencies-and-skills.md.
+"""Generate the learning materials page, the skill map page, and the competency pages from 02-competencies-and-skills.md.
 
 Usage (from the repository root):
     python3 tools/generate_pages.py path/to/02-competencies-and-skills.md .
 
-The script rewrites index.md, skills.md, and every file in competencies/.
+The script rewrites bahan-ajar.md, skills.md, and every file in competencies/.
 Run it after every change to the skill map, then commit the changed files.
 """
 import re, math, sys, os, html
@@ -138,7 +138,7 @@ toc: false
 </div>
 ```
 '''
-open(f'{site}/index.md','w').write(index)
+open(f'{site}/bahan-ajar.md','w').write(index)
 
 # ---------------- skill map ----------------
 out = ['---','title: Skill map','toc: true','toc-depth: 2','toc-title: Domains','---','',
@@ -184,7 +184,7 @@ for i,c in enumerate(clist):
     lines += ['---', '',
              '```{=html}',
              f'<div class="comp-intro" style="--dc:var({DV[c["dom"]]})">',
-             f'<p class="comp-domain"><a href="../index.html#{c["dom"].lower()}"><span class="dot"></span>{d[1]}: {d[2]}</a></p>',
+             f'<p class="comp-domain"><a href="../bahan-ajar.html#{c["dom"].lower()}"><span class="dot"></span>{d[1]}: {d[2]}</a></p>',
              f'<p class="comp-lead">{e(c["stmt"])}.</p>',
              f'<dl class="comp-facts"><div><dt>Skills</dt><dd>{c["n"]}</dd></div><div><dt>Depth</dt><dd>{e(c["depth"])}</dd></div></dl>',
              '<div class="comp-links">',

@@ -63,7 +63,7 @@ listing:
 
 ```{=html}
 <div class="comp-intro" style="--dc:var(--dint)">
-<p class="comp-domain"><a href="../index.html#integration"><span class="dot"></span>Integration: All questions together</a></p>
+<p class="comp-domain"><a href="../bahan-ajar.html#integration"><span class="dot"></span>Integration: All questions together</a></p>
 <p class="comp-lead">Compile and defend an integrated control or prevention strategy.</p>
 <dl class="comp-facts"><div><dt>Skills</dt><dd>4</dd></div><div><dt>Depth</dt><dd>Applied</dd></div></dl>
 <div class="comp-links">
