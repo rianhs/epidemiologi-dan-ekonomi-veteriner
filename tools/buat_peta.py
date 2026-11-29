@@ -83,9 +83,11 @@ def skill_url(k): return f"{comp_url(S[k]['comp'])}#{anc(k)}"
 nC, nS = len(C), len(S)
 
 # ---------------- peta mata kuliah di bahan-ajar.md ----------------
-peta = ['<p class="section-lead">Setiap tahap berisi kompetensi, dan setiap kompetensi berisi subkompetensi. '
-        f'Mata kuliah ini memiliki {nC} kompetensi dan {nS} subkompetensi. Kompetensi diberi kode C, sedangkan subkompetensi diberi kode S. '
-        'Sebagai contoh, S4.3 adalah subkompetensi ketiga dari kompetensi C4. Buka sebuah baris untuk melihat subkompetensinya.</p>',
+peta = ['<p class="section-lead">Mata kuliah ini disusun untuk menjawab lima pertanyaan utama. Setiap pertanyaan dibahas dalam satu tahap. '
+        'Tahap 0 diberikan lebih dulu untuk mengajarkan cara berpikir pada tingkat populasi. Setiap tahap berisi kompetensi, dan setiap kompetensi memiliki beberapa subkompetensi. '
+        f'Mata kuliah ini memiliki {nC} kompetensi dan {nS} subkompetensi.</p>',
+        '<p class="section-lead">Kompetensi diberi kode C, sedangkan subkompetensi diberi kode S. Sebagai contoh, S4.3 adalah subkompetensi ketiga dari kompetensi C4. '
+        f'Klik sebuah baris kompetensi (C1–C{nC}) untuk melihat subkompetensi di dalamnya.</p>',
         '<div class="map-tools"><p class="map-legend">Tahap <span aria-hidden="true">›</span> Kompetensi <span aria-hidden="true">›</span> Subkompetensi</p>'
         '<button type="button" class="btn-toggle" id="map-toggle">Buka semua</button></div>']
 for t, did, tn, q, desc in TAHAP:

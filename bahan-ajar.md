@@ -11,12 +11,12 @@ aliases:
 <header class="home-hero">
 <div class="hero-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></div>
 <h1>Bahan ajar</h1>
-<p class="lead">Halaman ini adalah portal ke seluruh bahan ajar mata kuliah Epidemiologi dan Ekonomi Veteriner. Materinya disusun dalam tiga lapisan, yaitu tahap, kompetensi, dan subkompetensi.</p>
+<p class="lead">Halaman ini adalah portal ke seluruh bahan ajar mata kuliah Epidemiologi dan Ekonomi Veteriner.</p>
 </header>
 <section class="loop-grid" aria-labelledby="loop-heading">
 <div class="panel loop-text">
 <div>
-<h2 id="loop-heading">Lima pertanyaan</h2>
+<h2 id="loop-heading">Lima pertanyaan epidemiologis</h2>
 <p class="loop-lead">Seorang dokter hewan yang menghadapi masalah kesehatan pada populasi hewan akan mengajukan lima pertanyaan. Mata kuliah ini mengajarkan Anda cara menjawab pertanyaan-pertanyaan tersebut dengan menggunakan bukti serta penalaran ilmiah.</p>
 </div>
 <p class="loop-hint">Setiap pertanyaan merupakan satu tahap. Pilih sebuah tahap untuk melihat kompetensinya.</p>
@@ -29,7 +29,8 @@ aliases:
 <section class="home-section" id="peta" aria-labelledby="map-heading">
 <h2 id="map-heading" class="grad">Peta mata kuliah</h2>
 <!-- peta:mulai (dihasilkan oleh tools/buat_peta.py, jangan disunting dengan tangan) -->
-<p class="section-lead">Setiap tahap berisi kompetensi, dan setiap kompetensi berisi subkompetensi. Mata kuliah ini memiliki 19 kompetensi dan 137 subkompetensi. Kompetensi diberi kode C, sedangkan subkompetensi diberi kode S. Sebagai contoh, S4.3 adalah subkompetensi ketiga dari kompetensi C4. Buka sebuah baris untuk melihat subkompetensinya.</p>
+<p class="section-lead">Mata kuliah ini disusun untuk menjawab lima pertanyaan utama. Setiap pertanyaan dibahas dalam satu tahap. Tahap 0 diberikan lebih dulu untuk mengajarkan cara berpikir pada tingkat populasi. Setiap tahap berisi kompetensi dan setiap kompetensi memiliki beberapa subkompetensi. Secara keseluruhan, terdapat 19 kompetensi dan 137 subkompetensi.</p>
+<p class="section-lead">Kompetensi diberi kode C, sedangkan subkompetensi diberi kode S. Sebagai contoh, S4.3 adalah subkompetensi ketiga dari kompetensi C4. Klik sebuah baris kompetensi (C1–C19) untuk melihat subkompetensi di dalamnya.</p>
 <div class="map-tools"><p class="map-legend">Tahap <span aria-hidden="true">›</span> Kompetensi <span aria-hidden="true">›</span> Subkompetensi</p><button type="button" class="btn-toggle" id="map-toggle">Buka semua</button></div>
 <div class="m-stage" id="d0" style="--dc:var(--d0)">
 <h3><span class="dot"></span>Tahap 0. Mengapa epidemiologi?</h3>
@@ -98,10 +99,10 @@ aliases:
 <h2 id="jenis-heading" class="grad">Jenis bahan ajar</h2>
 <div class="type-grid">
 <a class="panel type-card" href="bahan-tayang/index.html"><span class="type-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h20"/><path d="M21 3v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V3"/><path d="m7 21 5-5 5 5"/></svg></span><h3>Bahan tayang</h3><p>Menyajikan topik secara interaktif untuk kuliah dan belajar mandiri.</p><span class="type-foot">Lihat daftar <span aria-hidden="true">→</span></span></a>
-<div class="panel type-card is-off"><span class="type-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.500 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg></span><h3>Ensiklopedia</h3><p>Satu artikel menjelaskan satu konsep.</p><span class="type-foot">Segera hadir</span></div>
-<div class="panel type-card is-off"><span class="type-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 17 2 2 4-4"/><path d="m3 7 2 2 4-4"/><path d="M13 6h8"/><path d="M13 12h8"/><path d="M13 18h8"/></svg></span><h3>Panduan</h3><p>Satu panduan menjelaskan satu prosedur.</p><span class="type-foot">Segera hadir</span></div>
+<div class="panel type-card is-off"><span class="type-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.500 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg></span><h3>Ensiklopedia</h3><p>Menjelaskan satu konsep dalam setiap artikel.</p><span class="type-foot">Segera hadir</span></div>
+<div class="panel type-card is-off"><span class="type-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 17 2 2 4-4"/><path d="m3 7 2 2 4-4"/><path d="M13 6h8"/><path d="M13 12h8"/><path d="M13 18h8"/></svg></span><h3>Panduan</h3><p>Menguraikan satu prosedur dalam setiap panduan.</p><span class="type-foot">Segera hadir</span></div>
 </div>
-<div class="panel fiction-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg><p><strong>Tentang contoh.</strong> Kasus, angka, dan nama organisasi dalam bahan ajar bersifat fiktif untuk keperluan pengajaran, kecuali jika sumbernya dicantumkan.</p></div>
+<div class="panel fiction-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg><p><strong>Catatan:</strong> Kasus, angka, dan nama organisasi dalam bahan ajar bersifat fiktif untuk keperluan pengajaran, kecuali jika sumbernya dicantumkan.</p></div>
 </section>
 </div>
 <script>

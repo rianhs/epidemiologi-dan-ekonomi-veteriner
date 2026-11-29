@@ -187,11 +187,11 @@ body.quarto-dark #quarto-document-content .home h2.grad { width: fit-content; ma
 .hero-icon { display: inline-flex; padding: 14px; margin-bottom: 20px; border-radius: 50%; background: var(--tint); color: var(--accent); }
 .hero-icon svg { width: 36px; height: 36px; }
 .home h1 { margin: 0 auto 18px; font-size: clamp(2.4rem, 6vw, 3.75rem); font-weight: 800; letter-spacing: -.025em; line-height: 1.12; }
-#quarto-document-content .home p.lead { max-width: 720px; margin: 0 auto; font-size: 1.0625rem; color: var(--ink-2); text-wrap: balance; }
+#quarto-document-content .home p.lead { margin: 0; font-size: 1.0625rem; color: var(--ink-2); text-align: justify; text-align-last: center; }
 .panel { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; }
 .loop-grid { display: grid; grid-template-columns: 2fr 3fr; gap: 16px; margin-top: 40px; }
 .loop-text { display: flex; flex-direction: column; justify-content: space-between; gap: 24px; padding: 28px; }
-#quarto-document-content .loop-text h2 { margin: 0 0 14px; font-size: 1.6rem; }
+#quarto-document-content .loop-text h2 { margin: 0 0 14px; font-size: 1.25rem; }
 #quarto-document-content p.loop-lead { margin: 0; font-size: 1.0625rem; line-height: 1.75; color: var(--ink-2); }
 #quarto-document-content p.loop-hint { margin: 0; padding-top: 14px; border-top: 1px solid var(--line); font-size: .9rem; color: var(--muted); }
 .loop-visual { display: flex; align-items: center; padding: 16px 20px; min-width: 0; }
@@ -200,6 +200,7 @@ body.quarto-dark #quarto-document-content .home h2.grad { width: fit-content; ma
 .home-section .eyebrow { margin-bottom: 6px; }
 #quarto-document-content .home-section h2 { margin: 0 0 12px; font-size: 1.6rem; }
 #quarto-document-content .home-section p.section-lead { margin-bottom: 24px; color: var(--ink-2); }
+#quarto-document-content .home-section p.section-lead:has(+ p.section-lead) { margin-bottom: 12px; }
 .home h2 .anchorjs-link { display: none; }
 
 /* Bahan ajar: jenis bahan ajar */
@@ -227,7 +228,7 @@ html:has(body.quarto-dark) { background: #0B1120; }
 }
 @media (max-width: 600px) {
   .loop-text { padding: 22px 20px; }
-  #quarto-document-content .home p.lead { text-align: left; text-wrap: pretty; }
+  #quarto-document-content .home p.lead { text-align: left; text-align-last: auto; text-wrap: pretty; }
 }
 
 /* Kaki halaman */
