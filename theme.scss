@@ -18,7 +18,6 @@ a:hover { text-decoration: underline; text-underline-offset: 0.18em; }
 .dot { width: 0.7rem; height: 0.7rem; border-radius: 50%; background: var(--dc); display: inline-block; flex: none; }
 
 /* Article text and tables */
-#quarto-document-content p, #quarto-document-content li { max-width: 72ch; }
 #quarto-document-content h2 { margin: 4.5rem 0 1rem; padding: 0; border: none; font-size: 1.75rem; line-height: 1.2; }
 #quarto-document-content h3 { margin-top: 1.8rem; margin-bottom: 0.4rem; font-size: 1.15rem; font-weight: 650; letter-spacing: -0.005em; }
 #quarto-document-content h4 { margin-top: 1.4rem; font-size: 1rem; font-weight: 650; letter-spacing: 0; }
@@ -53,9 +52,8 @@ a:hover { text-decoration: underline; text-underline-offset: 0.18em; }
 .btn-toggle:hover { border-color: var(--accent); }
 .m-stage { margin-top: 2.5rem; scroll-margin-top: 24px; }
 #quarto-document-content .m-stage h3 { display: flex; align-items: center; gap: .6rem; margin: 0 0 .3rem; font-size: 1.2rem; }
-#quarto-document-content p.m-desc { max-width: none; margin: 0 0 .9rem; color: var(--muted); font-size: .95rem; }
+#quarto-document-content p.m-desc { margin: 0 0 .9rem; color: var(--muted); font-size: .95rem; }
 .m-list, .m-skills { list-style: none; margin: 0; padding: 0; }
-#quarto-document-content .m-list li, #quarto-document-content .m-skills li { max-width: none; }
 .m-list { display: flex; flex-direction: column; gap: .5rem; }
 .m-list > li { position: relative; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; transition: border-color .2s; }
 .m-list > li:hover { border-color: var(--accent); }
@@ -76,9 +74,6 @@ a:hover { text-decoration: underline; text-underline-offset: 0.18em; }
 .m-skills a { display: grid; grid-template-columns: 3.4rem minmax(0, 1fr) auto; gap: .6rem; align-items: baseline; padding: .4rem 1rem .4rem 2.6rem; color: var(--ink); font-size: .95rem; }
 .m-skills a:hover { background: var(--surface-2); text-decoration: none; }
 .m-skills a:hover .m-skill { text-decoration: underline; text-underline-offset: .18em; }
-.home-notes { margin-top: 72px; padding-top: 1.2rem; border-top: 1px solid var(--line); font-size: .9rem; color: var(--muted); }
-#quarto-document-content .home-notes p { max-width: none; margin-bottom: .5rem; }
-.home-notes strong { color: var(--ink); font-weight: 600; }
 
 /* Halaman kompetensi: posisi dalam tahap */
 .page-code { display: flex; align-items: center; gap: .5rem; margin: 22px 0 0; font-size: .9rem; font-weight: 600; color: var(--muted); }
@@ -121,7 +116,7 @@ main:has(.node-card) .comp-pager { margin-left: -56px; }
 
 @media (max-width: 900px) {
   .home .hero-loop { display: none; }
-  .loop-mobile { display: block; list-style: none; padding: 0; margin: .5rem 0 0; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; }
+  .loop-mobile { display: block; width: 100%; list-style: none; padding: 0; margin: 0; }
   .loop-mobile li + li { border-top: 1px solid var(--line); }
   .loop-mobile a { display: grid; grid-template-columns: .7rem 4.6rem 1fr; align-items: center; gap: .6rem; padding: .65rem 1rem; color: var(--ink); font-weight: 600; }
   .ml-code { color: var(--muted); font-size: .9rem; }
@@ -185,23 +180,55 @@ body.quarto-dark .eyebrow, body.quarto-dark .crumb { text-shadow: 0 0 18px rgba(
 .page-head h1 { margin: 14px 0; font-size: clamp(2.2rem, 5vw, 3.4rem); font-weight: 800; letter-spacing: -.025em; line-height: 1.08; text-wrap: balance; }
 #quarto-document-content .page-head p.page-lead { margin: 0 0 24px; font-size: 1.0625rem; color: var(--ink-2); }
 body.quarto-dark .page-head h1, body.quarto-dark .home h1 { background: linear-gradient(90deg, #34D399, #60A5FA); -webkit-background-clip: text; background-clip: text; color: transparent; }
+body.quarto-dark #quarto-document-content .home h2.grad { width: fit-content; max-width: 100%; padding-bottom: .08em; background: linear-gradient(90deg, #34D399, #60A5FA); -webkit-background-clip: text; background-clip: text; color: transparent; }
 
 /* Bahan ajar */
 .home-hero { display: block; text-align: center; padding: 16px 0 0; }
 .hero-icon { display: inline-flex; padding: 14px; margin-bottom: 20px; border-radius: 50%; background: var(--tint); color: var(--accent); }
 .hero-icon svg { width: 36px; height: 36px; }
 .home h1 { margin: 0 auto 18px; font-size: clamp(2.4rem, 6vw, 3.75rem); font-weight: 800; letter-spacing: -.025em; line-height: 1.12; }
-#quarto-document-content .home p.lead { max-width: 640px; margin: 0 auto 24px; font-size: 1.0625rem; color: var(--ink-2); }
-.hero-loop { width: 100%; max-width: 640px; margin: 40px auto 0; }
-.hero-loop svg, .loop-mobile { text-align: left; }
-.loop-section { text-align: center; }
-#quarto-document-content .home-section.loop-section p.section-lead { max-width: 640px; margin: 0 auto; }
-#quarto-document-content .home-section p.loop-hint { max-width: none; margin: 16px 0 0; font-size: .9rem; color: var(--muted); }
+#quarto-document-content .home p.lead { max-width: 720px; margin: 0 auto; font-size: 1.0625rem; color: var(--ink-2); text-wrap: balance; }
+.panel { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; }
+.loop-grid { display: grid; grid-template-columns: 2fr 3fr; gap: 16px; margin-top: 40px; }
+.loop-text { display: flex; flex-direction: column; justify-content: space-between; gap: 24px; padding: 28px; }
+#quarto-document-content .loop-text h2 { margin: 0 0 14px; font-size: 1.6rem; }
+#quarto-document-content p.loop-lead { margin: 0; font-size: 1.0625rem; line-height: 1.75; color: var(--ink-2); }
+#quarto-document-content p.loop-hint { margin: 0; padding-top: 14px; border-top: 1px solid var(--line); font-size: .9rem; color: var(--muted); }
+.loop-visual { display: flex; align-items: center; padding: 16px 20px; min-width: 0; }
+.hero-loop { width: 100%; max-width: 640px; margin: 0 auto; }
 .home-section { margin-top: 64px; scroll-margin-top: 24px; }
 .home-section .eyebrow { margin-bottom: 6px; }
 #quarto-document-content .home-section h2 { margin: 0 0 12px; font-size: 1.6rem; }
-#quarto-document-content .home-section p.section-lead { margin-bottom: 24px; }
+#quarto-document-content .home-section p.section-lead { margin-bottom: 24px; color: var(--ink-2); }
+.home h2 .anchorjs-link { display: none; }
+
+/* Bahan ajar: jenis bahan ajar */
+.type-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 24px; }
+.type-card { display: flex; flex-direction: column; padding: 24px; color: var(--ink); }
+a.type-card { transition: border-color .2s, transform .2s, box-shadow .2s; }
+a.type-card:hover { color: var(--ink); text-decoration: none; border-color: var(--accent); transform: translateY(-3px); box-shadow: 0 12px 28px -14px var(--shadow); }
+.type-icon { align-self: flex-start; display: inline-flex; padding: 10px; margin-bottom: 16px; border-radius: 8px; background: var(--tint); color: var(--accent); }
+.type-icon svg { width: 22px; height: 22px; }
+#quarto-document-content .type-card h3 { margin: 0 0 8px; font-size: 1.1rem; }
+#quarto-document-content .type-card p { flex: 1; margin: 0; font-size: .95rem; color: var(--ink-2); }
+.type-foot { margin-top: 20px; padding-top: 14px; border-top: 1px solid var(--line); font-size: .9rem; font-weight: 600; color: var(--accent); }
+.type-card.is-off .type-icon { background: var(--surface-2); color: var(--muted); }
+.type-card.is-off .type-foot { font-size: .75rem; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.fiction-note { display: flex; align-items: flex-start; gap: 14px; margin-top: 16px; padding: 18px 24px; }
+.fiction-note svg { flex: none; width: 20px; height: 20px; margin-top: 3px; color: var(--accent); }
+#quarto-document-content .fiction-note p { margin: 0; font-size: .95rem; color: var(--ink-2); }
 html:has(body.quarto-dark) { background: #0B1120; }
+
+@media (max-width: 1023.98px) {
+  .loop-grid, .type-grid { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 900px) {
+  .loop-visual { display: block; padding: 0; }
+}
+@media (max-width: 600px) {
+  .loop-text { padding: 22px 20px; }
+  #quarto-document-content .home p.lead { text-align: left; text-wrap: pretty; }
+}
 
 /* Kaki halaman */
 .nav-footer { border-top: 1px solid var(--line); font-size: .8125rem; background: transparent; }

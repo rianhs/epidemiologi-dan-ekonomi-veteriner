@@ -11,19 +11,25 @@ aliases:
 <header class="home-hero">
 <div class="hero-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></div>
 <h1>Bahan ajar</h1>
-<p class="lead">Halaman ini adalah portal ke seluruh bahan ajar mata kuliah Epidemiologi dan Ekonomi Veteriner. Materinya disusun dalam tiga lapisan, yaitu tahap, kompetensi, dan subkompetensi. Cari topik lewat diagram lima pertanyaan atau peta mata kuliah di bawah.</p>
+<p class="lead">Halaman ini adalah portal ke seluruh bahan ajar mata kuliah Epidemiologi dan Ekonomi Veteriner. Materinya disusun dalam tiga lapisan, yaitu tahap, kompetensi, dan subkompetensi.</p>
 </header>
-<section class="home-section loop-section" aria-labelledby="loop-heading">
+<section class="loop-grid" aria-labelledby="loop-heading">
+<div class="panel loop-text">
+<div>
 <h2 id="loop-heading">Lima pertanyaan</h2>
-<p class="section-lead">Seorang dokter hewan yang menghadapi masalah kesehatan pada populasi hewan akan mengajukan lima pertanyaan. Mata kuliah ini mengajarkan Anda cara menjawab pertanyaan-pertanyaan tersebut dengan menggunakan bukti serta penalaran ilmiah.</p>
+<p class="loop-lead">Seorang dokter hewan yang menghadapi masalah kesehatan pada populasi hewan akan mengajukan lima pertanyaan. Mata kuliah ini mengajarkan Anda cara menjawab pertanyaan-pertanyaan tersebut dengan menggunakan bukti serta penalaran ilmiah.</p>
+</div>
+<p class="loop-hint">Setiap pertanyaan merupakan satu tahap. Pilih sebuah tahap untuk melihat kompetensinya.</p>
+</div>
+<div class="panel loop-visual">
 <figure class="hero-loop"><svg viewBox="0 0 660 460" role="group" aria-labelledby="loop-title"><title id="loop-title">Lima pertanyaan membentuk siklus di sekeliling Tahap 0</title><defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="loop-head"/></marker></defs><path d="M358.6,92.8 A150,150 0 0 1 461.2,167.3" class="loop-arc" marker-end="url(#arrow)"/><path d="M478.9,221.7 A150,150 0 0 1 439.7,342.3" class="loop-arc" marker-end="url(#arrow)"/><path d="M393.4,375.9 A150,150 0 0 1 266.6,375.9" class="loop-arc" marker-end="url(#arrow)"/><path d="M220.3,342.3 A150,150 0 0 1 181.1,221.7" class="loop-arc" marker-end="url(#arrow)"/><path d="M198.8,167.3 A150,150 0 0 1 301.4,92.8" class="loop-arc" marker-end="url(#arrow)"/><g class="loop-node" role="link" tabindex="0" data-target="d0" aria-label="Tahap 0. Mengapa epidemiologi?"><circle cx="330" cy="240" r="66" class="center-disc"/><text x="330" y="222" text-anchor="middle"><tspan class="loop-code" x="330">Tahap 0</tspan><tspan class="loop-q" x="330" dy="20">Mengapa</tspan><tspan class="loop-q" x="330" dy="20">epidemiologi?</tspan></text></g><g class="loop-node" role="link" tabindex="0" data-target="d1" aria-label="Tahap 1. Apa yang terjadi?"><circle cx="330.0" cy="90.0" r="11" style="fill:var(--d1)"/><text x="330.0" y="42.0" text-anchor="middle"><tspan class="loop-code" x="330.0">Tahap 1</tspan><tspan class="loop-q" x="330.0" dy="20">Apa yang terjadi?</tspan></text></g><g class="loop-node" role="link" tabindex="0" data-target="d2" aria-label="Tahap 2. Mengapa ia terjadi?"><circle cx="472.7" cy="193.6" r="11" style="fill:var(--d2)"/><text x="492.7" y="187.6" text-anchor="start"><tspan class="loop-code" x="492.7">Tahap 2</tspan><tspan class="loop-q" x="492.7" dy="20">Mengapa ia terjadi?</tspan></text></g><g class="loop-node" role="link" tabindex="0" data-target="d3" aria-label="Tahap 3. Apa yang dapat terjadi?"><circle cx="418.2" cy="361.4" r="11" style="fill:var(--d3)"/><text x="426.2" y="395.4" text-anchor="start"><tspan class="loop-code" x="426.2">Tahap 3</tspan><tspan class="loop-q" x="426.2" dy="20">Apa yang dapat terjadi?</tspan></text></g><g class="loop-node" role="link" tabindex="0" data-target="d4" aria-label="Tahap 4. Apa yang perlu dilakukan?"><circle cx="241.8" cy="361.4" r="11" style="fill:var(--d4)"/><text x="233.8" y="395.4" text-anchor="end"><tspan class="loop-code" x="233.8">Tahap 4</tspan><tspan class="loop-q" x="233.8" dy="20">Apa yang perlu dilakukan?</tspan></text></g><g class="loop-node" role="link" tabindex="0" data-target="d5" aria-label="Tahap 5. Apakah intervensinya berhasil?"><circle cx="187.3" cy="193.6" r="11" style="fill:var(--d5)"/><text x="167.3" y="187.6" text-anchor="end"><tspan class="loop-code" x="167.3">Tahap 5</tspan><tspan class="loop-q" x="167.3" dy="20">Apakah intervensinya</tspan><tspan class="loop-q" x="167.3" dy="20">berhasil?</tspan></text></g></svg></figure>
 <ol class="loop-mobile"><li><a href="#d0"><span class="dot" style="background:var(--d0)"></span><span class="ml-code">Tahap 0</span><span>Mengapa epidemiologi?</span></a></li><li><a href="#d1"><span class="dot" style="background:var(--d1)"></span><span class="ml-code">Tahap 1</span><span>Apa yang terjadi?</span></a></li><li><a href="#d2"><span class="dot" style="background:var(--d2)"></span><span class="ml-code">Tahap 2</span><span>Mengapa ia terjadi?</span></a></li><li><a href="#d3"><span class="dot" style="background:var(--d3)"></span><span class="ml-code">Tahap 3</span><span>Apa yang dapat terjadi?</span></a></li><li><a href="#d4"><span class="dot" style="background:var(--d4)"></span><span class="ml-code">Tahap 4</span><span>Apa yang perlu dilakukan?</span></a></li><li><a href="#d5"><span class="dot" style="background:var(--d5)"></span><span class="ml-code">Tahap 5</span><span>Apakah intervensinya berhasil?</span></a></li></ol>
-<p class="loop-hint">Setiap pertanyaan merupakan satu tahap. Pilih sebuah tahap untuk melihat kompetensinya.</p>
+</div>
 </section>
 <section class="home-section" id="peta" aria-labelledby="map-heading">
-<h2 id="map-heading">Peta mata kuliah</h2>
-<p class="section-lead">Setiap tahap berisi kompetensi, dan setiap kompetensi berisi subkompetensi. Buka sebuah baris untuk melihat subkompetensinya.</p>
+<h2 id="map-heading" class="grad">Peta mata kuliah</h2>
 <!-- peta:mulai (dihasilkan oleh tools/buat_peta.py, jangan disunting dengan tangan) -->
+<p class="section-lead">Setiap tahap berisi kompetensi, dan setiap kompetensi berisi subkompetensi. Mata kuliah ini memiliki 19 kompetensi dan 137 subkompetensi. Kompetensi diberi kode C, sedangkan subkompetensi diberi kode S. Sebagai contoh, S4.3 adalah subkompetensi ketiga dari kompetensi C4. Buka sebuah baris untuk melihat subkompetensinya.</p>
 <div class="map-tools"><p class="map-legend">Tahap <span aria-hidden="true">›</span> Kompetensi <span aria-hidden="true">›</span> Subkompetensi</p><button type="button" class="btn-toggle" id="map-toggle">Buka semua</button></div>
 <div class="m-stage" id="d0" style="--dc:var(--d0)">
 <h3><span class="dot"></span>Tahap 0. Mengapa epidemiologi?</h3>
@@ -88,10 +94,15 @@ aliases:
 </div>
 <!-- peta:selesai -->
 </section>
-<footer class="home-notes">
-<p><strong>Jenis bahan ajar.</strong> <a href="bahan-tayang/index.html">Bahan tayang</a> menyajikan topik secara interaktif. Ensiklopedia dan panduan segera hadir.</p>
-<p><strong>Contoh.</strong> Kasus, angka, dan nama organisasi dalam bahan ajar bersifat fiktif untuk keperluan pengajaran, kecuali jika sumbernya dicantumkan.</p>
-</footer>
+<section class="home-section" aria-labelledby="jenis-heading">
+<h2 id="jenis-heading" class="grad">Jenis bahan ajar</h2>
+<div class="type-grid">
+<a class="panel type-card" href="bahan-tayang/index.html"><span class="type-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h20"/><path d="M21 3v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V3"/><path d="m7 21 5-5 5 5"/></svg></span><h3>Bahan tayang</h3><p>Menyajikan topik secara interaktif untuk kuliah dan belajar mandiri.</p><span class="type-foot">Lihat daftar <span aria-hidden="true">→</span></span></a>
+<div class="panel type-card is-off"><span class="type-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.500 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg></span><h3>Ensiklopedia</h3><p>Satu artikel menjelaskan satu konsep.</p><span class="type-foot">Segera hadir</span></div>
+<div class="panel type-card is-off"><span class="type-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 17 2 2 4-4"/><path d="m3 7 2 2 4-4"/><path d="M13 6h8"/><path d="M13 12h8"/><path d="M13 18h8"/></svg></span><h3>Panduan</h3><p>Satu panduan menjelaskan satu prosedur.</p><span class="type-foot">Segera hadir</span></div>
+</div>
+<div class="panel fiction-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg><p><strong>Tentang contoh.</strong> Kasus, angka, dan nama organisasi dalam bahan ajar bersifat fiktif untuk keperluan pengajaran, kecuali jika sumbernya dicantumkan.</p></div>
+</section>
 </div>
 <script>
 (function () {
