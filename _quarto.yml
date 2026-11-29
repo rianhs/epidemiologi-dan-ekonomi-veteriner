@@ -2,6 +2,8 @@ project:
   type: website
   output-dir: _site
   resources:
+    - "index.html"
+    - "img/dosen/*"
     - "slides/*.html"
     - "assets/fonts/*"
 

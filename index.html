@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Epidemiologi dan Ekonomi Veteriner · Prodi Kedokteran Hewan Unhas</title>
+<meta name="description" content="Portal mata kuliah Epidemiologi dan Ekonomi Veteriner, Program Studi Kedokteran Hewan, Fakultas Kedokteran, Universitas Hasanuddin.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23059669'/%3E%3Ctext x='16' y='22' font-family='Inter,Arial,sans-serif' font-weight='700' font-size='12' fill='%23fff' text-anchor='middle'%3EEEV%3C/text%3E%3C/svg%3E">
+<script>
+/* Tema: dibaca sebelum halaman digambar agar tidak berkedip. Gunakan kunci yang sama di halaman lain. */
+(function () {
+  var t = null;
+  try { t = localStorage.getItem("eev-tema"); } catch (e) {}
+  document.documentElement.dataset.theme = t === "light" ? "light" : "dark";
+})();
+</script>
+<script src="https://unpkg.com/lucide@latest"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<!--
+╔══════════════════════════════════════════════════════════════════╗
+║  BAGIAN YANG DIEDIT                                               ║
+║  Semua isi halaman berasal dari objek EEV di bawah ini.            ║
+║  - href kosong = tampil sebagai "Segera hadir".                   ║
+║  - Foto dosen: simpan di img/dosen/ dengan nama sesuai kolom foto ║
+║    (rasio 4:5, misalnya 800 × 1000 piksel). Jika foto belum ada,  ║
+║    kode dosen tampil sebagai pengganti.                           ║
+╚══════════════════════════════════════════════════════════════════╝
+-->
+<script>
+const EEV = {
+
+  tahun: "2026",
+
+  info: {
+    kode: "23C03114402",
+    bobot: "2 sks",
+    semester: "VI · semester genap",
+    sifat: "Mata kuliah wajib",
+    prasyarat: "Tidak ada",
+    koordinator: "drh. Rian Hari Suharto, M.Sc."
+  },
+
+  deskripsi: "Mata kuliah wajib semester VI yang membekali mahasiswa dengan kemampuan manajemen kesehatan pada populasi hewan sesuai dengan program nasional dan standar internasional. Aktivitas kelas diisi dengan pembelajaran berbasis masalah dan pembelajaran berbasis proyek yang dilengkapi dengan simulasi komputer. Pada akhir semester, mahasiswa secara berkelompok mempresentasikan dokumen rencana pengendalian dan penanggulangan penyakit hewan dengan menggunakan metode world-cafe.",
+
+  dosen: [
+    { kode: "RHS", nama: "drh. Rian Hari Suharto, M.Sc.", peran: "Koordinator", foto: "img/dosen/rhs.jpg" },
+    { kode: "AJW", nama: "drh. Anak Agung Putu Joni Wahyuda, M.Si.", peran: "", foto: "img/dosen/ajw.jpg" },
+    { kode: "BY",  nama: "drh. Baso Yusuf, M.Sc.", peran: "", foto: "img/dosen/by.jpg" },
+    { kode: "EAK", nama: "drh. Elphan Augusta Kajang, M.Sc.", peran: "", foto: "img/dosen/eak.jpg" },
+    { kode: "ZM",  nama: "drh. Zulfikri Mustakdir, M.Si.", peran: "", foto: "img/dosen/zm.jpg" }
+  ],
+
+  /* Kartu bergeser otomatis setiap sekian milidetik. 0 = mati. */
+  jedaCarousel: 5000,
+
+  perencanaan: [
+    { judul: "Rencana Pembelajaran Semester", singkat: "RPS", ikon: "calendar-range",
+      deskripsi: "Capaian pembelajaran, jadwal per pekan, penilaian, dan tim pengajar.",
+      href: "",   // isi "rps.html" jika halaman sudah siap
+      label: "Buka RPS" },
+    { judul: "Satuan Acara Perkuliahan", singkat: "SAP", ikon: "list-checks",
+      deskripsi: "Rincian kegiatan dan alur pembelajaran untuk setiap pekan.",
+      href: "",   // isi "sap.html" jika halaman sudah siap
+      label: "Buka SAP" }
+  ],
+
+  tugas: {
+    href: "",
+    ikon: "clipboard-list",
+    judul: "Tugas dan rubrik penilaian",
+    deskripsi: "Petunjuk tugas, jadwal pengumpulan, dan rubrik penilaian.",
+    label: "Buka tugas"
+  },
+
+  bahanAjar: {
+    href: "bahan-ajar.html",
+    ikon: "book-open",
+    judul: "Bahan ajar",
+    deskripsi: "Tahapan, kompetensi, dan bahan tayang mata kuliah.",
+    label: "Buka bahan ajar"
+  }
+};
+</script>
+<style>
+/* Warna selaras portal Metodologi Ilmiah: terang = marun di atas kertas, gelap = emerald */
+:root{
+  --paper:#F7F6F2; --surface:#FFFFFF; --sunk:#F0EEE8;
+  --ink:#1C1D1F; --ink-2:#45484D; --ink-3:#74777D;
+  --rule:#E3E1DA; --rule-2:#CDCAC1;
+  --accent:#8E2B1E; --tint:#F4E8E4; --on-accent:#fff;
+  --shadow:rgba(28,29,31,.18);
+  --sans:"Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --radius:8px;
+}
+[data-theme="dark"]{
+  color-scheme:dark;
+  --paper:#0B1120; --surface:#172033; --sunk:#222D44;
+  --ink:#F1F5F9; --ink-2:#CBD5E1; --ink-3:#94A3B8;
+  --rule:#2A3650; --rule-2:#3A4866;
+  --accent:#34d399; --tint:rgba(16,185,129,.16); --on-accent:#022c22;
+  --shadow:rgba(16,185,129,.3);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 16px/1.6 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3{margin:0;font-weight:600;letter-spacing:-.01em;color:var(--ink)}
+p,dl,dd{margin:0}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px}
+[data-theme="dark"] ::selection{background:rgba(16,185,129,.3)}
+
+.wrap{max-width:1180px;margin:0 auto;padding-inline:28px}
+.box{background:var(--surface);border:1px solid var(--rule);border-radius:var(--radius)}
+
+/* Kepala */
+.hero{padding-block:72px 8px;text-align:center}
+.hero-icon{display:inline-flex;padding:14px;border-radius:50%;background:var(--tint);color:var(--accent);margin-bottom:20px}
+.hero-icon svg{width:36px;height:36px}
+.hero h1{font-size:clamp(2rem,5vw,3.25rem);font-weight:800;letter-spacing:-.025em;line-height:1.12;max-width:900px;margin:0 auto 18px;text-wrap:balance}
+.hero p{color:var(--ink-2);max-width:640px;margin:0 auto;font-size:1.0625rem}
+
+/* Bagian */
+main{padding-block:56px 96px;display:flex;flex-direction:column;gap:80px}
+.sec-head{margin-bottom:24px;display:flex;justify-content:space-between;align-items:flex-end;gap:16px}
+.eyebrow{font:600 .75rem/1.4 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin-bottom:6px}
+.sec-head h2{font-size:1.6rem;line-height:1.2}
+.tag{display:inline-flex;align-items:center;height:22px;padding:0 8px;border-radius:4px;background:var(--sunk);color:var(--ink-2);font-size:.75rem;font-weight:600;white-space:nowrap}
+.tag-accent{background:var(--tint);color:var(--accent)}
+.code{font-weight:600;font-size:.8125rem;letter-spacing:.02em;color:var(--ink-3)}
+
+/* Informasi umum */
+.info{display:grid;grid-template-columns:2fr 3fr;gap:16px}
+.desc{padding:24px;color:var(--ink-2);font-size:.95rem;line-height:1.7}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.facts div{padding:16px 18px}
+.facts dt{font-size:.75rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3);margin-bottom:4px}
+.facts dd{font-weight:600;font-size:.95rem;line-height:1.4}
+
+/* Dosen */
+.nav{display:flex;gap:8px;flex:none}
+.carousel{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain;padding:2px 2px 6px;margin:-2px -2px 0}
+.carousel::-webkit-scrollbar{display:none}
+.carousel{scroll-padding-inline:2px;cursor:grab}
+.carousel.geser{scroll-snap-type:none;cursor:grabbing;-webkit-user-select:none;user-select:none}
+.ctl[hidden]{display:none}
+.person{flex:none;width:240px;scroll-snap-align:start;padding:14px;display:flex;flex-direction:column}
+.photo{position:relative;aspect-ratio:4/5;border-radius:6px;overflow:hidden;background:var(--tint);color:var(--accent);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:1.9rem;letter-spacing:.04em;margin-bottom:14px}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.p-meta{display:flex;align-items:center;gap:8px;margin-bottom:4px}
+.p-name{font-size:.95rem;line-height:1.4}
+
+/* Kartu */
+.grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{padding:24px;display:flex;flex-direction:column}
+.card-top{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:16px}
+.icon{display:inline-flex;padding:10px;border-radius:var(--radius);background:var(--tint);color:var(--accent);transition:background .2s,color .2s}
+.icon svg{width:22px;height:22px}
+.card h3{font-size:1.1rem;line-height:1.35;margin-bottom:8px;transition:color .2s}
+.card > p{color:var(--ink-2);font-size:.92rem;flex:1}
+.card-foot{margin-top:20px;padding-top:14px;border-top:1px solid var(--rule)}
+.soon{font-size:.75rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3)}
+.is-off{opacity:.65}
+.is-off .icon{background:var(--sunk);color:var(--ink-3)}
+.card-link{transition:border-color .2s,box-shadow .2s,transform .2s}
+.card-link:hover{border-color:var(--accent);transform:translateY(-3px);box-shadow:0 12px 28px -14px var(--shadow)}
+.card-link:hover h3{color:var(--accent)}
+.card-link:hover .icon{background:var(--accent);color:var(--on-accent)}
+.go{display:flex;align-items:center;gap:6px;color:var(--accent);font-weight:600;font-size:.9rem}
+.go svg,.link svg{width:16px;height:16px;flex:none;transition:transform .2s}
+.card-link:hover .go svg{transform:translateX(3px)}
+
+/* Kartu lebar: tugas dan bahan ajar */
+.wide{padding:28px;display:flex;align-items:center;gap:24px}
+.wide-text{flex:1}
+.wide-title{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+.wide-title .icon{padding:8px}
+.wide-title .icon svg{width:20px;height:20px}
+.wide p{color:var(--ink-2);font-size:.92rem;max-width:640px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:44px;padding:0 22px;border-radius:var(--radius);font-size:.9rem;font-weight:600;white-space:nowrap}
+.btn svg{width:16px;height:16px}
+.btn-primary{background:var(--accent);color:var(--on-accent);transition:filter .2s,box-shadow .2s}
+.btn-primary:hover{filter:brightness(1.1)}
+.btn-off{background:var(--sunk);border:1px solid var(--rule-2);color:var(--ink-3);font-size:.75rem;letter-spacing:.06em;text-transform:uppercase}
+
+footer{border-top:1px solid var(--rule);padding:28px 0;text-align:center;font-size:.8125rem;color:var(--ink-3)}
+
+/* Tombol bundar: tema dan geser carousel */
+.theme-ctl{position:fixed;top:14px;right:16px;z-index:45}
+.ctl{width:40px;height:40px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--rule-2);background:var(--surface);color:var(--ink-2);cursor:pointer;padding:0;transition:color .2s,border-color .2s,box-shadow .2s}
+.ctl:hover{color:var(--accent);border-color:var(--accent)}
+.ctl svg{width:18px;height:18px}
+.ic-sun{display:none}
+[data-theme="dark"] .ic-sun{display:block}
+[data-theme="dark"] .ic-moon{display:none}
+
+/* Sentuhan mode gelap */
+[data-theme="dark"] .hero h1{background:linear-gradient(90deg,#34d399,#60a5fa);-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:.08em}
+[data-theme="dark"] .eyebrow{text-shadow:0 0 18px rgba(52,211,153,.45)}
+[data-theme="dark"] .card-link:hover{border-color:rgba(16,185,129,.45)}
+[data-theme="dark"] .person{transition:border-color .2s,box-shadow .2s}
+[data-theme="dark"] .person:hover{border-color:rgba(16,185,129,.45);box-shadow:0 8px 24px -12px rgba(16,185,129,.3)}
+[data-theme="dark"] .ctl:hover,[data-theme="dark"] .btn-primary:hover{box-shadow:0 0 16px -4px rgba(52,211,153,.6)}
+
+/* Cahaya latar (mode gelap) */
+@keyframes blob{0%,100%{transform:translate(0,0) scale(1)}33%{transform:translate(30px,-50px) scale(1.1)}66%{transform:translate(-20px,20px) scale(.9)}}
+.bg-fx{display:none}
+[data-theme="dark"] .bg-fx{display:block;position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+.bg-fx span{position:absolute;width:24rem;height:24rem;border-radius:50%;filter:blur(64px);opacity:.12;animation:blob 12s ease-in-out infinite}
+.bg-fx span:nth-child(1){top:2.5rem;left:2.5rem;background:#059669}
+.bg-fx span:nth-child(2){top:6rem;right:2.5rem;background:#2563eb;animation-delay:-4s}
+.bg-fx span:nth-child(3){bottom:2.5rem;left:33%;background:#9333ea;opacity:.08;animation-delay:-8s}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .bg-fx span{animation:none}
+}
+
+/* Responsif */
+@media (max-width:1023px){
+  .info{grid-template-columns:1fr}
+}
+@media (max-width:720px){
+  body{font-size:15px}
+  .wrap{padding-inline:20px}
+  .hero{padding-block-start:64px}
+  main{gap:64px;padding-block-start:40px}
+  .facts{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .grid-2{grid-template-columns:1fr}
+  .person{width:220px}
+  .wide{flex-direction:column;align-items:stretch}
+  .theme-ctl{top:10px;right:10px}
+  .ctl{width:36px;height:36px}
+}
+</style>
+</head>
+<body>
+
+<div class="bg-fx" aria-hidden="true"><span></span><span></span><span></span></div>
+
+<div class="theme-ctl">
+  <button class="ctl" type="button" id="theme-toggle">
+    <svg class="ic-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+    <svg class="ic-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+  </button>
+</div>
+
+<header class="hero wrap">
+  <div class="hero-icon"><i data-lucide="bar-chart-3"></i></div>
+  <h1>Epidemiologi dan Ekonomi Veteriner</h1>
+  <p>Portal mata kuliah untuk mahasiswa S1 Kedokteran Hewan Fakultas Kedokteran Universitas Hasanuddin</p>
+</header>
+
+<main class="wrap">
+
+  <section id="informasi">
+    <div class="sec-head"><div><p class="eyebrow">Informasi umum</p><h2>Tentang mata kuliah</h2></div></div>
+    <div class="info">
+      <p id="deskripsi" class="box desc"></p>
+      <dl id="facts" class="facts"></dl>
+    </div>
+  </section>
+
+  <section id="dosen">
+    <div class="sec-head">
+      <div><p class="eyebrow">Tim pengajar</p><h2>Dosen</h2></div>
+      <div class="nav">
+        <button id="dosen-jeda" class="ctl" type="button" hidden></button>
+        <button id="dosen-prev" class="ctl" type="button" aria-label="Geser ke dosen sebelumnya"><i data-lucide="chevron-left"></i></button>
+        <button id="dosen-next" class="ctl" type="button" aria-label="Geser ke dosen berikutnya"><i data-lucide="chevron-right"></i></button>
+      </div>
+    </div>
+    <div id="daftar-dosen" class="carousel" tabindex="0" role="region" aria-label="Daftar dosen, geser atau seret untuk melihat semua"></div>
+  </section>
+
+  <section id="perencanaan">
+    <div class="sec-head"><div><p class="eyebrow">Perangkat pembelajaran</p><h2>Rencana perkuliahan</h2></div></div>
+    <div id="daftar-perencanaan" class="grid-2"></div>
+  </section>
+
+  <section id="tugas">
+    <div class="sec-head"><div><p class="eyebrow">Evaluasi pembelajaran</p><h2>Tugas dan penilaian</h2></div></div>
+    <div id="kartu-tugas"></div>
+  </section>
+
+  <section id="bahan-ajar">
+    <div class="sec-head"><div><p class="eyebrow">Belajar</p><h2>Bahan ajar</h2></div></div>
+    <div id="kartu-bahan"></div>
+  </section>
+
+</main>
+
+<footer><div class="wrap" id="footer-teks"></div></footer>
+
+<script>
+(() => {
+"use strict";
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+/* Komponen kecil */
+const icon = ikon => `<span class="icon"><i data-lucide="${esc(ikon)}"></i></span>`;
+const tag = (txt, aktif) => `<span class="tag${aktif ? " tag-accent" : ""}">${esc(txt)}</span>`;
+
+/* Informasi umum */
+function renderInfo() {
+  $("deskripsi").textContent = EEV.deskripsi;
+  const I = EEV.info;
+  $("facts").innerHTML = [
+    ["Kode", I.kode], ["Bobot", I.bobot], ["Semester", I.semester],
+    ["Sifat", I.sifat], ["Prasyarat", I.prasyarat], ["Koordinator", I.koordinator]
+  ].map(([k, v]) => `<div class="box"><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join("");
+}
+
+/* Dosen: kartu vertikal. Jika foto gagal dimuat, kode dosen tampil sebagai pengganti.
+   Daftar dirangkai tiga kali agar bisa berputar tanpa ujung. Salinan di kiri dan kanan disembunyikan dari pembaca layar. */
+function renderDosen() {
+  const kartu = salinan => EEV.dosen.map(d => `
+    <article class="box person"${salinan ? ' aria-hidden="true"' : ""}>
+      <div class="photo">${esc(d.kode)}${d.foto ? `<img src="${esc(d.foto)}" alt="Foto ${esc(d.nama)}" loading="lazy" draggable="false" onerror="this.remove()">` : ""}</div>
+      <div class="p-meta"><span class="code">${esc(d.kode)}</span>${d.peran ? tag(d.peran, true) : ""}</div>
+      <h3 class="p-name">${esc(d.nama)}</h3>
+    </article>`).join("");
+  $("daftar-dosen").innerHTML = kartu(true) + kartu(false) + kartu(true);
+}
+
+/* Carousel: berputar, otomatis dengan tombol jeda, tombol geser, seret tetikus, sentuh, papan ketik */
+function setupCarousel() {
+  const track = $("daftar-dosen"), tombolJeda = $("dosen-jeda");
+  const behavior = reduceMotion ? "auto" : "smooth";
+  const jumlah = EEV.dosen.length;
+  const step = () => track.children[1].offsetLeft - track.children[0].offsetLeft;
+  const putaran = () => step() * jumlah;
+  /* Kembalikan posisi ke salinan tengah. Isi tiap salinan sama, jadi perpindahan tidak terlihat. */
+  const normal = () => {
+    const p = putaran(), x = track.scrollLeft;
+    const geser = x < p * .5 ? p : x >= p * 1.5 ? -p : 0;
+    if (geser) track.scrollLeft = x + geser;
+    return geser;
+  };
+  const go = dir => { normal(); track.scrollBy({ left: dir * step(), behavior }); };
+
+  let timer = null, jedaPengguna = false, diArahkan = false, disentuh = false, terlihat = true, seret = null, tunda, lanjut;
+  const otomatis = !reduceMotion && EEV.jedaCarousel > 0;
+  const atur = () => {
+    clearInterval(timer); timer = null;
+    if (otomatis && !jedaPengguna && !diArahkan && !disentuh && !seret && terlihat && !document.hidden && !track.matches(":focus-visible"))
+      timer = setInterval(() => go(1), EEV.jedaCarousel);
+  };
+
+  /* Tombol jeda dan putar */
+  const gambarJeda = () => {
+    const label = jedaPengguna ? "Putar geser otomatis" : "Jeda geser otomatis";
+    tombolJeda.setAttribute("aria-label", label); tombolJeda.title = label;
+    tombolJeda.innerHTML = `<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">${jedaPengguna ? '<path d="M7 4.5v15l13-7.5z"/>' : '<rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/>'}</svg>`;
+  };
+  tombolJeda.hidden = !otomatis;
+  gambarJeda();
+  tombolJeda.addEventListener("click", () => { jedaPengguna = !jedaPengguna; gambarJeda(); atur(); });
+  $("dosen-prev").addEventListener("click", () => { go(-1); atur(); });
+  $("dosen-next").addEventListener("click", () => { go(1); atur(); });
+
+  /* Setelah gerakan berhenti */
+  const tenang = () => {
+    if (seret || disentuh) return;
+    track.classList.remove("geser");
+    normal();
+  };
+  track.addEventListener("scroll", () => { clearTimeout(tunda); tunda = setTimeout(tenang, 140); }, { passive: true });
+
+  /* Seret dengan tetikus. Layar sentuh memakai geser bawaan peramban. */
+  track.addEventListener("pointerdown", e => {
+    if (e.pointerType !== "mouse" || e.button !== 0) return;
+    e.preventDefault();
+    seret = { x: e.clientX, kiri: track.scrollLeft, akhirX: e.clientX, waktu: e.timeStamp, laju: 0 };
+    track.setPointerCapture(e.pointerId);
+    track.classList.add("geser");
+    atur();
+  });
+  track.addEventListener("pointermove", e => {
+    if (!seret) return;
+    track.scrollLeft = seret.kiri - (e.clientX - seret.x);
+    seret.kiri += normal();
+    const dt = e.timeStamp - seret.waktu;
+    if (dt > 0) seret.laju = (e.clientX - seret.akhirX) / dt;
+    seret.akhirX = e.clientX; seret.waktu = e.timeStamp;
+  });
+  const lepas = e => {
+    if (!seret) return;
+    const diam = e.timeStamp - seret.waktu > 80;
+    const dorong = diam ? 0 : Math.max(-2, Math.min(2, seret.laju)) * 180;
+    const tujuan = Math.round((track.scrollLeft - dorong) / step()) * step();
+    seret = null;
+    track.scrollTo({ left: tujuan, behavior });
+    clearTimeout(tunda); tunda = setTimeout(tenang, 140);
+    atur();
+  };
+  track.addEventListener("pointerup", lepas);
+  track.addEventListener("pointercancel", lepas);
+
+  track.addEventListener("touchstart", () => { clearTimeout(lanjut); disentuh = true; atur(); }, { passive: true });
+  const usaiSentuh = () => {
+    disentuh = false; clearTimeout(tunda); tunda = setTimeout(tenang, 140);
+    clearTimeout(lanjut); lanjut = setTimeout(atur, 4000);
+  };
+  track.addEventListener("touchend", usaiSentuh, { passive: true });
+  track.addEventListener("touchcancel", usaiSentuh, { passive: true });
+
+  track.addEventListener("keydown", e => {
+    if (e.key === "ArrowRight") { e.preventDefault(); go(1); }
+    if (e.key === "ArrowLeft") { e.preventDefault(); go(-1); }
+  });
+
+  // Berhenti saat dibaca atau tidak terlihat
+  track.addEventListener("pointerenter", e => { if (e.pointerType === "mouse") { diArahkan = true; atur(); } });
+  track.addEventListener("pointerleave", e => { if (e.pointerType === "mouse") { diArahkan = false; atur(); } });
+  track.addEventListener("focus", atur);
+  track.addEventListener("blur", atur);
+  document.addEventListener("visibilitychange", atur);
+  if ("IntersectionObserver" in window) new IntersectionObserver(([en]) => { terlihat = en.isIntersecting; atur(); }, { threshold: .4 }).observe(track);
+
+  /* Posisi awal di salinan tengah, dipertahankan saat lebar kartu berubah */
+  let lebar = step();
+  track.scrollLeft = putaran();
+  addEventListener("resize", () => {
+    if (step() === lebar) return;
+    const urut = Math.round(track.scrollLeft / lebar);
+    lebar = step(); track.scrollLeft = urut * lebar;
+  });
+
+  atur();
+}
+
+/* Rencana perkuliahan */
+function kartuPerencanaan(d) {
+  const aktif = !!d.href;
+  const isi = `<div class="card-top">${icon(d.ikon)}${tag(d.singkat, aktif)}</div>
+      <h3>${esc(d.judul)}</h3>
+      <p>${esc(d.deskripsi)}</p>`;
+  if (!aktif) return `<div class="box card is-off">${isi}<div class="card-foot soon">Segera hadir</div></div>`;
+  return `<a href="${esc(d.href)}" class="box card card-link">${isi}
+      <div class="card-foot go">${esc(d.label)} <i data-lucide="arrow-right"></i></div>
+    </a>`;
+}
+
+/* Kartu lebar: nonaktif selama href kosong */
+function renderLebar(id, d) {
+  const aktif = !!d.href;
+  $(id).innerHTML = `
+    <div class="box wide${aktif ? "" : " is-off"}">
+      <div class="wide-text">
+        <div class="wide-title">${icon(d.ikon)}<h3>${esc(d.judul)}</h3></div>
+        <p>${esc(d.deskripsi)}</p>
+      </div>
+      ${aktif
+        ? `<a href="${esc(d.href)}" class="btn btn-primary">${esc(d.label)} <i data-lucide="arrow-right"></i></a>`
+        : `<span class="btn btn-off">Segera hadir</span>`}
+    </div>`;
+}
+
+/* Tema terang/gelap */
+function setupTheme() {
+  const btn = $("theme-toggle"), root = document.documentElement;
+  const sync = () => {
+    const label = root.dataset.theme === "dark" ? "Ganti ke mode terang" : "Ganti ke mode gelap";
+    btn.setAttribute("aria-label", label);
+    btn.title = label;
+  };
+  btn.addEventListener("click", () => {
+    root.dataset.theme = root.dataset.theme === "dark" ? "light" : "dark";
+    try { localStorage.setItem("eev-tema", root.dataset.theme); } catch (e) {}
+    sync();
+  });
+  sync();
+}
+
+/* Mulai */
+$("footer-teks").textContent = `© ${EEV.tahun} · Prodi Kedokteran Hewan, Fakultas Kedokteran, Universitas Hasanuddin · Dibuat oleh RianHS`;
+renderInfo();
+renderDosen();
+$("daftar-perencanaan").innerHTML = EEV.perencanaan.map(kartuPerencanaan).join("");
+renderLebar("kartu-tugas", EEV.tugas);
+renderLebar("kartu-bahan", EEV.bahanAjar);
+if (window.lucide) lucide.createIcons();
+setupCarousel();
+setupTheme();
+})();
+</script>
+</body>
+</html>
