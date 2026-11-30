@@ -12,7 +12,6 @@ Situs dibangun dengan [Quarto](https://quarto.org) dan diterbitkan dengan GitHub
 | `panduan/` | Panduan, satu berkas untuk satu prosedur |
 | `bahan-tayang/` | Bahan tayang interaktif, satu berkas HTML untuk satu bahan |
 | `kompetensi/` | Satu halaman untuk satu kompetensi (dibangkitkan) |
-| `templates/` | Templat shell bahan tayang |
 | `tools/` | Skrip pembangkit halaman |
 
 ## Koordinator

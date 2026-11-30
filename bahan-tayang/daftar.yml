@@ -1,9 +1,9 @@
 # Daftar bahan tayang. Satu entri untuk satu bahan.
 # Subkompetensi pertama setelah kode kompetensi adalah subkompetensi utama.
-- title: Explain epidemiology
+- title: Epidemiologi dan perspektif populasi
   type: Bahan tayang
-  path: /bahan-tayang/explain-epidemiology.html
-  description: Explain the definition of epidemiology and tell clinical questions from population questions.
+  path: /bahan-tayang/epidemiologi-dan-perspektif-populasi.html
+  description: Menjelaskan epidemiologi dan perspektif populasinya.
   categories: [C1, S1.1]
 - title: Set an objective from the disease status of a population
   type: Bahan tayang
