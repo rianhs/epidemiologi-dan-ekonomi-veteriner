@@ -65,17 +65,11 @@ button{cursor:pointer}
 .side a:hover{color:var(--accent)}
 .side a[aria-current="true"]{background:var(--tint);color:var(--accent);font-weight:600}
 .side a .n{font-variant-numeric:tabular-nums;color:var(--ink-3);min-width:1.1em}
-.side a .tick{margin-left:auto;color:var(--ok);font-weight:700}
-.meter{margin-top:18px;padding:12px;border:1px solid var(--rule);border-radius:8px;background:var(--surface);font-size:.8rem;color:var(--ink-2)}
-progress{width:100%;height:6px;border:0;border-radius:3px;background:var(--sunk);overflow:hidden;appearance:none;display:block;margin-top:8px}
-progress::-webkit-progress-bar{background:var(--sunk)}
-progress::-webkit-progress-value{background:var(--accent)}
-progress::-moz-progress-bar{background:var(--accent)}
 .topbar{display:none}
 main{min-width:0;padding:40px 0 96px}
 
 /* Kepala */
-.crumb{font-size:.82rem;color:var(--ink-3);margin-bottom:28px;padding-right:96px}
+.crumb{font-size:.82rem;color:var(--ink-3);margin-bottom:28px;padding-right:52px}
 .crumb a{text-decoration:none}
 .eyebrow{font-size:.75rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin-bottom:8px}
 h1{font-size:clamp(1.9rem,5vw,2.75rem);font-weight:800;letter-spacing:-.025em;line-height:1.14;text-wrap:balance;margin-bottom:14px}
@@ -86,7 +80,6 @@ h1{font-size:clamp(1.9rem,5vw,2.75rem);font-weight:800;letter-spacing:-.025em;li
 .outcome div+div{border-left:1px solid var(--rule)}
 .outcome small{display:block;font-size:.7rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3)}
 .outcome b{font-weight:600;font-size:.95rem}
-.hint{margin-top:12px;font-size:.84rem;color:var(--ink-3)}
 
 section{padding-top:56px;margin-top:56px;border-top:1px solid var(--rule)}
 h2{font-size:1.6rem;margin-bottom:14px;text-wrap:balance}
@@ -184,18 +177,10 @@ legend{padding:0;margin-bottom:8px;font-size:.95rem;font-weight:600}
 .water{grid-row:1/3;border:1px solid var(--rule-2);border-radius:8px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:.72rem;font-weight:600;line-height:1.35;color:var(--ink-2);padding:4px}
 .pen{border:1px solid var(--rule-2);border-radius:8px;background:var(--surface);padding:8px 6px;text-align:center;transition:opacity .2s}
 .pen b{display:block;font-size:.8rem}
-.dots{display:grid;grid-template-columns:repeat(10,1fr);gap:2px;margin:6px auto;max-width:110px}
+.dots{display:grid;grid-template-columns:repeat(20,1fr);gap:1px;margin:6px auto;max-width:150px}
 .dots i{aspect-ratio:1;border-radius:50%;background:var(--rule-2)}
 .dots i.d{background:var(--hot)}
 .pen small{display:block;font-size:.74rem;color:var(--ink-2);line-height:1.35}
-.farm[data-view="one"] .pen{opacity:.28}
-.farm[data-view="one"] .pen:first-of-type{opacity:1;border-color:var(--accent)}
-.farm[data-view="one"] .pen:first-of-type .dots i{opacity:.15}
-.farm[data-view="one"] .pen:first-of-type .dots i.d:first-child{opacity:1;box-shadow:0 0 0 3px var(--accent)}
-.farm[data-view="one"] small{visibility:hidden}
-.farm[data-view="pen"] .pen{opacity:.28}
-.farm[data-view="pen"] .pen:first-of-type{opacity:1;border-color:var(--accent)}
-.farm[data-view="pen"] .pen:not(:first-of-type) small{visibility:hidden}
 .caption{font-size:.8rem;color:var(--ink-3);margin-top:8px}
 .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:14px}
 .two>div{border:1px solid var(--rule);border-radius:8px;background:var(--surface);padding:14px 16px;font-size:.9rem}
@@ -224,15 +209,6 @@ legend{padding:0;margin-bottom:8px;font-size:.95rem;font-weight:600}
 .def small{display:block;font-size:.7rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);margin-bottom:6px}
 .def p{font-size:1.2rem;line-height:1.7;font-weight:500}
 .def.long p{line-height:2}
-.part{border-bottom:2px solid var(--accent);background:var(--tint);padding:1px 3px;border-radius:3px 3px 0 0;font-weight:600;cursor:pointer;-webkit-box-decoration-break:clone;box-decoration-break:clone}
-.part sup{font-size:.62em;margin-left:2px;color:var(--accent)}
-.part[aria-pressed="true"]{background:var(--accent);color:var(--on-accent)}
-.part[aria-pressed="true"] sup{color:var(--on-accent)}
-.explain{margin-top:10px;border:1px solid var(--rule);border-radius:8px;background:var(--surface);padding:16px 18px;font-size:.94rem;min-height:170px}
-.explain h4{font-size:1rem;margin-bottom:8px}
-.explain dt{font-size:.7rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--ink-3);margin-top:10px}
-.explain dd{margin:2px 0 0}
-.explain dl{margin:0}
 .three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:14px}
 .three div{border:1px solid var(--rule);border-radius:8px;background:var(--surface);padding:14px 16px;font-size:.88rem;color:var(--ink-2)}
 .three b{display:block;color:var(--ink);font-size:.98rem}
@@ -244,7 +220,21 @@ legend{padding:0;margin-bottom:8px;font-size:.95rem;font-weight:600}
 .habits li::before{content:counter(h);width:30px;height:30px;border-radius:50%;background:var(--tint);color:var(--accent);font-weight:800;display:flex;align-items:center;justify-content:center;font-size:.9rem}
 .habits b{display:block}
 .habits span{display:block;font-size:.9rem;color:var(--ink-2)}
-.quote{font-weight:600}
+.def+p{margin-top:18px}
+.flow{margin-top:14px;text-align:center}
+.flow-label{font-size:.78rem;font-weight:600;color:var(--ink-3);margin:0 0 8px}
+.chips6{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
+.chips6 li{display:flex;align-items:center;gap:8px;margin:0;padding:7px 12px;border:1px solid var(--rule);border-radius:999px;font-size:.88rem;color:var(--ink-3)}
+.chips6 li.main{border:2px solid var(--accent);color:var(--ink);font-weight:700}
+.chips6 i{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;background:var(--accent);color:var(--on-accent);font-style:normal;font-size:.72rem}
+.flow-arrow{margin:10px 0 6px;color:var(--ink-3)}
+.flow+.three{margin-top:0}
+.days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px;align-items:end;margin-top:14px;padding:16px 12px 10px;border:1px solid var(--rule);border-radius:8px;background:var(--surface)}
+.days div{display:flex;flex-direction:column;align-items:center;gap:4px;min-width:0}
+.days b{font-size:.85rem;font-variant-numeric:tabular-nums}
+.days i{display:block;width:100%;max-width:44px;background:var(--hot);border-radius:4px 4px 0 0}
+.days span{font-size:.72rem;color:var(--ink-2);white-space:nowrap}
+.cmp.pair tbody th,.cmp.pair thead th:first-child{width:36%}
 
 textarea{width:100%;min-height:88px;margin-top:8px;padding:10px 12px;border-radius:8px;border:1px solid var(--rule-2);background:var(--paper);resize:vertical}
 footer{margin-top:56px;border-top:1px solid var(--rule);padding-top:24px;font-size:.8rem;color:var(--ink-3)}
@@ -255,7 +245,7 @@ footer{margin-top:56px;border-top:1px solid var(--rule);padding-top:24px;font-si
   html{scroll-padding-top:68px}
   .shell{display:block;padding:0}
   .side{display:none}
-  .topbar{display:block;position:sticky;top:0;z-index:30;background:var(--paper);border-bottom:1px solid var(--rule);padding:9px 106px 9px 16px}
+  .topbar{display:block;position:sticky;top:0;z-index:30;background:var(--paper);border-bottom:1px solid var(--rule);padding:9px 60px 9px 16px}
   .topbar details{margin:0;border:0;background:none}
   .topbar summary{padding:8px 0;font-size:.85rem}
   .topbar summary span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
@@ -263,8 +253,6 @@ footer{margin-top:56px;border-top:1px solid var(--rule);padding-top:24px;font-si
   .topbar ol{list-style:none;margin:0;padding:0}
   .topbar a{display:flex;gap:10px;padding:9px 4px;text-decoration:none;color:var(--ink);font-size:.9rem}
   .topbar a[aria-current="true"]{color:var(--accent);font-weight:600}
-  .topbar a .tick{margin-left:auto;color:var(--ok)}
-  .topbar progress{position:absolute;left:0;right:0;bottom:-1px;height:3px;margin:0;border-radius:0}
   .ctl-bar{top:8px;right:10px}
   main{max-width:780px;margin:0 auto;padding:24px 20px 72px}
   .crumb{padding-right:0}
@@ -286,7 +274,7 @@ footer{margin-top:56px;border-top:1px solid var(--rule);padding-top:24px;font-si
   .farm{grid-template-columns:30px repeat(4,minmax(0,1fr));gap:5px}
   .water{writing-mode:vertical-rl;transform:rotate(180deg)}
   .pen{padding:6px 3px}
-  .dots{gap:1px}
+  .dots{grid-template-columns:repeat(10,1fr);gap:1px;max-width:64px}
   .pen small{font-size:.66rem}
   .cmp,.cmp thead,.cmp tbody{display:block}
   .cmp tr{display:grid;grid-template-columns:1fr 1fr}
@@ -297,6 +285,11 @@ footer{margin-top:56px;border-top:1px solid var(--rule);padding-top:24px;font-si
   .cmp td{padding:6px 10px 12px 0;font-size:.87rem}
   .bar{grid-template-columns:minmax(0,1fr) auto;row-gap:2px}
   .bar .track{grid-column:1/-1;grid-row:2;height:14px}
+  .cmp.pair tr{grid-template-columns:1fr}
+  .cmp.pair thead{display:none}
+  .cmp.pair td{padding-top:2px}
+  .days{gap:4px;padding:12px 6px 8px}
+  .days span{font-size:.62rem}
   .def{padding:16px}
   .def p{font-size:1.05rem}
   .seg button{font-size:.8rem}
@@ -308,7 +301,6 @@ footer{margin-top:56px;border-top:1px solid var(--rule);padding-top:24px;font-si
 <body>
 
 <div class="ctl-bar">
-  <a class="ctl" href="../index.html" aria-label="Kembali ke portal mata kuliah" title="Portal mata kuliah"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/></svg></a>
   <button class="ctl" type="button" id="theme" aria-label="Ganti mode terang atau gelap" title="Mode terang atau gelap">
     <svg class="ic-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
     <svg class="ic-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
@@ -317,302 +309,235 @@ footer{margin-top:56px;border-top:1px solid var(--rule);padding-top:24px;font-si
 
 <div class="topbar">
   <details id="topnav"><summary><span id="topnav-now">Daftar isi</span></summary><div><ol id="toc-m"></ol></div></details>
-  <progress id="prog-m" max="1" value="0" aria-label="Aktivitas selesai"></progress>
 </div>
 
 <div class="shell">
 <nav class="side" aria-label="Daftar isi">
   <p class="side-title">Daftar isi</p>
   <ol id="toc"></ol>
-  <div class="meter"><span id="prog-text" aria-live="polite"></span><progress id="prog" max="1" value="0" aria-label="Aktivitas selesai"></progress></div>
 </nav>
 
 <main>
 <header id="atas">
-  <p class="crumb"><a href="../index.html">Beranda</a> / <a href="../bahan-ajar.html">Bahan ajar</a> / C1</p>
+  <nav class="crumb" aria-label="Jejak halaman"><a href="../index.html">Beranda</a> <span aria-hidden="true">/</span> <a href="../bahan-ajar.html">Bahan ajar</a> <span aria-hidden="true">/</span> <a href="../kompetensi/cara-berpikir-epidemiologi-dan-ekonomi.html" title="C1 Cara berpikir epidemiologi dan ekonomi">C1</a> <span aria-hidden="true">/</span> <span aria-current="page">S1.1</span></nav>
   <p class="eyebrow">C1 · Cara berpikir epidemiologi dan ekonomi</p>
   <h1>Epidemiologi dan perspektif populasi</h1>
-  <p class="lead">Satu ayam mati di sebuah peternakan. Apa saja yang perlu diketahui dokter hewan sebelum bertindak?</p>
+  <p class="lead">Sejumlah ayam mati mendadak di sebuah peternakan. Apa informasi yang perlu diketahui dokter hewan untuk menangani masalah ini?</p>
   <div class="outcome">
-    <div><small>Capaian</small><b>Menjelaskan epidemiologi dan perspektif populasinya</b></div>
-    <div><small>Waktu belajar</small><b>Sekitar 25 menit</b></div>
+    <div><small>Capaian</small><b>Menjelaskan epidemiologi dan perspektif populasi</b></div>
+    <div><small>Waktu belajar</small><b>Sekitar 30 menit</b></div>
   </div>
-  <p class="hint">Kata bergaris titik membuka penjelasan singkat. Baris bertanda ▶ membuka pendalaman. Skenario dan angkanya fiktif.</p>
 </header>
 
-<!-- 1 -->
-<section id="s1" data-nav="Satu ayam mati">
+<section id="s1" data-nav="Ayam mati mendadak">
   <p class="eyebrow">Bagian 1</p>
-  <h2>Satu ayam mati. Apa langkah pertama Anda?</h2>
-  <p>Anda <span class="term" role="button" tabindex="0" data-tip="Dokter hewan yang menjaga kesehatan dan produksi hewan ternak, misalnya di peternakan unggas atau koperasi susu.">klinisi hewan produksi</span> sebuah <span class="term" role="button" tabindex="0" data-tip="Peternakan yang memelihara ayam untuk menghasilkan telur (layer farm).">peternakan ayam petelur</span>. Pagi ini seorang pekerja membawa seekor ayam mati dari kandang dan meminta Anda mencari tahu penyebabnya.</p>
-  <div class="act" id="a-first" data-act>
+  <h2>Skenario: Banyak ayam mati secara mendadak</h2>
+  <p>Anda adalah seorang dokter hewan <span class="term" role="button" tabindex="0" data-tip="Klinisi hewan produksi (production animal clinician) merupakan salah satu profil lulusan prodi. Ia adalah dokter hewan yang menjaga kesehatan dan produktivitas hewan, misalnya hewan ternak dan satwa akuatik yang dibudidayakan.">klinisi hewan produksi</span> di sebuah peternakan ayam petelur. Pagi ini, seorang pekerja kandang menemukan 30 ayam petelur mati mendadak.</p>
+  <div class="act" id="a-first">
     <p class="eyebrow">Pilihan awal</p>
-    <h3>Mana yang Anda kerjakan lebih dulu?</h3>
-    <p>Pilih menurut pendapat Anda sekarang. Pembahasannya ada di bagian 8.</p>
+    <h3>Apa yang harus Anda lakukan?</h3>
+    <p>Pilih satu tindakan yang menurut Anda paling perlu saat ini. Pembahasannya ada di bagian 9.</p>
     <div class="choices" id="first">
-      <button type="button" class="choice" data-v="a" aria-pressed="false"><span class="k">A</span><span>Membedah ayam itu untuk mencari penyebab kematiannya.</span></button>
-      <button type="button" class="choice" data-v="b" aria-pressed="false"><span class="k">B</span><span>Menanyakan berapa ayam yang mati belakangan ini dan di bagian kandang mana.</span></button>
-      <button type="button" class="choice" data-v="c" aria-pressed="false"><span class="k">C</span><span>Memberi antibiotik kepada seluruh ayam sebagai pencegahan.</span></button>
+      <button type="button" class="choice" data-v="a" aria-pressed="false"><span class="k">A</span><span>Membedah beberapa bangkai untuk mencari dugaan penyebab kematian.</span></button>
+      <button type="button" class="choice" data-v="b" aria-pressed="false"><span class="k">B</span><span>Menghitung kematian di tiap bagian kandang dan sejak kapan terjadinya.</span></button>
+      <button type="button" class="choice" data-v="c" aria-pressed="false"><span class="k">C</span><span>Memberikan antibiotik kepada seluruh ayam untuk mencegah penularan.</span></button>
     </div>
     <div class="feed" aria-live="polite"></div>
   </div>
 </section>
 
-<!-- 2 -->
-<section id="s2" data-nav="Memperluas pandangan">
+<section id="s2" data-nav="Apa populasinya">
   <p class="eyebrow">Bagian 2</p>
-  <h2>Dari satu ayam ke 8.000 ayam</h2>
-  <p>Anda memeriksa catatan peternakan. Kandangnya terbagi menjadi delapan <span class="term" role="button" tabindex="0" data-tip="Bagian kandang yang dibatasi untuk sekelompok ayam (pen).">petak</span> berisi masing-masing 1.000 ayam.</p>
-  <div class="facts">
-    <div><b>120</b><span>dari 8.000 ayam mati dalam sepekan terakhir</span></div>
-    <div><b>±8</b><span>ayam biasanya mati per pekan menurut catatan peternakan ini</span></div>
-    <div><b>5</b><span>bangkai dari petak A1 dan B1 diperiksa, semuanya positif <span class="term" role="button" tabindex="0" data-tip="Kelompok bakteri yang terdiri atas banyak serovar. Sebagian menyebabkan sakit berat pada unggas, sebagian dapat menular ke manusia lewat pangan."><em>Salmonella</em></span></span></div>
-  </div>
-  <p>Telur dari petak A1 dan B1 sudah sampai ke dua pasar. <span class="term" role="button" tabindex="0" data-tip="Penggolongan bakteri Salmonella di bawah tingkat spesies berdasarkan antigennya. Contoh: Enteritidis dan Gallinarum (serovar).">Serovar</span> <em>Salmonella</em> yang ditemukan belum diketahui.</p>
-
-  <h3>Lihat masalah dari tiga cakupan</h3>
-  <p class="sub">Tekan setiap tombol, lalu perhatikan pertanyaan apa yang bisa dijawab.</p>
-  <div class="seg" role="group" aria-label="Cakupan pandangan" id="view">
-    <button type="button" data-v="one" aria-pressed="true">Satu ayam</button>
-    <button type="button" data-v="pen" aria-pressed="false">Satu petak</button>
-    <button type="button" data-v="farm" aria-pressed="false">Seluruh peternakan</button>
-  </div>
-  <div class="farm" id="farm" data-view="one" role="img"></div>
-  <p class="caption">Setiap titik mewakili 10 ayam. Titik berwarna menunjukkan banyaknya kematian dalam sepekan. Saluran masuk air berada di samping petak A1 dan B1.</p>
-  <div class="two" aria-live="polite">
-    <div><h4>Bisa dijawab</h4><ul id="can"></ul></div>
-    <div><h4>Belum bisa dijawab</h4><ul id="cannot"></ul></div>
-  </div>
+  <h2>Apa populasinya?</h2>
+  <p>Kita belum bisa menilai besarnya masalah hanya berdasarkan "30 kematian ayam". Jumlah seluruh ayam perlu diketahui. Kandang ayam terbagi menjadi delapan <span class="term" role="button" tabindex="0" data-tip="Petak (pen) adalah bagian kandang yang dibatasi untuk sekelompok ayam, misalnya petak A1.">petak</span>. Pada awal pekan ini, setiap petak berisi 1.000 ayam.</p>
+  <div class="farm" id="farm-pop" role="img" aria-label="Denah peternakan: delapan petak, A1 sampai A4 dan B1 sampai B4, masing-masing berisi 1.000 ayam. Saluran air masuk berada di samping petak A1 dan B1."></div>
+  <p class="caption">1 titik mewakili 5 ayam. Saluran air masuk berada di samping petak A1 dan B1.</p>
+  <p style="margin-top:18px">Peternakan ini awalnya memiliki 8 × 1.000 = 8.000 ayam. Mereka merupakan populasi dalam skenario.</p>
 </section>
 
-<!-- 3 -->
-<section id="s3" data-nav="Individu dan populasi">
+<section id="s3" data-nav="Besar masalah">
   <p class="eyebrow">Bagian 3</p>
-  <h2>Cara berpikir individu dan populasi</h2>
-  <p>Kasus yang sama dapat dilihat dengan dua cara. <span class="term" role="button" tabindex="0" data-tip="Cara melihat masalah lewat satu hewan: apa penyakitnya dan bagaimana menanganinya (clinical perspective).">Perspektif klinis</span> berpusat pada satu hewan. <span class="term" role="button" tabindex="0" data-tip="Cara melihat masalah lewat sekelompok hewan: berapa yang terdampak, di mana, kapan, dan faktor apa yang berkaitan (population perspective).">Perspektif populasi</span> berpusat pada sekelompok hewan.</p>
-  <div class="seg" role="group" aria-label="Cara berpikir" id="lens">
-    <button type="button" data-v="ind" aria-pressed="true">Cara berpikir individu</button>
-    <button type="button" data-v="pop" aria-pressed="false">Cara berpikir populasi</button>
+  <h2>Seberapa besar masalahnya?</h2>
+  <p>Selama tujuh hari terakhir, ada 120 ayam yang mati, termasuk 30 ekor pagi ini. Menurut catatan historis, biasanya sekitar 8 ayam mati setiap pekan.</p>
+  <div class="bars" role="img" aria-label="Pekan biasa sekitar 8 ayam mati. Pekan ini 120 ayam mati.">
+    <div class="bar base"><span>Pekan biasa</span><span class="track" aria-hidden="true"><span class="fillbar" style="width:6.67%"></span></span><output>±8 ekor</output></div>
+    <div class="bar hot"><span>Pekan ini</span><span class="track" aria-hidden="true"><span class="fillbar" style="width:100%"></span></span><output>120 ekor</output></div>
   </div>
-  <div class="box" id="lens-out" aria-live="polite"></div>
-
-  <h3>Klinisi dan epidemiolog</h3>
-  <p class="sub">Tabel ini merangkum penekanan kerja keduanya pada kasus <em>Salmonella</em>. Dalam praktik, klinisi hewan produksi sering memakai kedua cara dalam satu kunjungan.</p>
-  <table class="cmp">
-    <thead><tr><th scope="col">Segi</th><th scope="col">Klinisi</th><th scope="col"><span class="term" role="button" tabindex="0" data-tip="Orang yang mengkaji peristiwa kesehatan pada kelompok hewan atau manusia (epidemiologist).">Epidemiolog</span></th></tr></thead>
-    <tbody>
-      <tr><th scope="row">Pusat perhatian</th><td>Individu</td><td>Populasi</td></tr>
-      <tr><th scope="row">Tujuan</th><td>Menyembuhkan individu yang sakit</td><td>Mencegah dan mengendalikan penyakit di populasi</td></tr>
-      <tr><th scope="row">Dasar diagnosis atau kesimpulan</th><td><span class="term" role="button" tabindex="0" data-tip="Riwayat hewan sakit yang digali dari pemilik atau pemelihara (anamnesis).">Anamnesis</span>, pemeriksaan fisik, dan uji diagnostik</td><td>Analisis statistik dan kajian epidemiologi pada kelompok hewan</td></tr>
-      <tr><th scope="row">Penanganan</th><td>Terapi medis atau bedah dan perawatan</td><td><span class="term" role="button" tabindex="0" data-tip="Tindakan untuk mencegah atau mengendalikan penyakit, misalnya vaksinasi atau pembatasan perpindahan hewan (intervention).">Intervensi</span> dan kebijakan yang memengaruhi populasi</td></tr>
-    </tbody>
-  </table>
-
-  <div class="act" data-act data-sorter data-cols="2">
+  <p style="margin-top:18px">Jumlah kematian dibandingkan dengan populasi (sebagai <span class="term" role="button" tabindex="0" data-tip="Penyebut (denominator) adalah angka pembagi dalam sebuah hitungan, misalnya 8.000 pada &quot;120 dari 8.000 ayam&quot;.">penyebut</span>) dan dibandingkan dengan angka <span class="term" role="button" tabindex="0" data-tip="Tingkat dasar (baseline) adalah tingkat kematian atau penyakit yang biasa terjadi pada suatu populasi dalam periode tertentu, misalnya sekitar 8 kematian per pekan di peternakan ini.">tingkat dasar</span>. Untuk pekan ini, angka kematiannya adalah 120 ÷ 8.000 = 0,015 = 1,5%.</p>
+  <div class="act" data-act data-select>
     <p class="eyebrow">Aktivitas 1</p>
-    <h3>Masukkan kartu ke jenis pertanyaannya</h3>
-    <p>Seret kartu ke kotak. Di ponsel, ketuk satu kartu lalu ketuk nama kotaknya.</p>
-    <script type="application/json">{"bins":[["k","Pertanyaan klinis"],["p","Pertanyaan populasi"]],
-    "cards":[
-    ["k","Mengapa ayam ini sulit bernapas?","Pertanyaan ini tentang satu ekor ayam."],
-    ["p","Berapa ayam yang mati di tiap petak pekan ini?","Hitungan per petak menyangkut kelompok ayam."],
-    ["k","Apakah kerusakan hati menjelaskan kematian ayam ini?","Jawabannya datang dari pemeriksaan satu bangkai."],
-    ["p","Apakah porsi kematian di A1 dan B1 lebih tinggi daripada di petak lain?","Pertanyaan ini membandingkan dua kelompok."],
-    ["k","Terapi apa yang cocok untuk ayam sakit ini?","Terapi ditujukan kepada satu ayam."],
-    ["p","Pasar mana yang menerima telur dari petak A1 dan B1?","Telur berasal dari kelompok ayam, dan dampaknya menjangkau banyak pembeli."]]}</script>
+    <h3>Bandingkan dengan pekan biasa</h3>
+    <p>Lengkapi kalimat berikut.</p>
+    <p class="fill">Pada pekan-pekan biasa, 8 dari 8.000 ayam mati sehingga angka kematiannya adalah 
+      <select aria-label="Persen kematian pada pekan biasa" data-why="8 ÷ 8.000 = 0,1% per pekan."><option value="">pilih</option><option value="x">0,01%</option><option value="c">0,1%</option><option value="x">1%</option></select>.
+      Kematian pekan ini adalah 1,5% yang setara dengan
+      <select aria-label="Perbandingan dengan tingkat dasar" data-why="1,5% ÷ 0,1% = 15 kali tingkat dasar."><option value="">pilih</option><option value="c">15 kali</option><option value="x">1,4 kali</option><option value="x">150 kali</option></select>
+      tingkat dasar. Jadi, kematian pekan ini
+      <select aria-label="Kesimpulan" data-why="Perbandingan dengan pekan biasa menunjukkan kematian yang tidak lazim."><option value="">pilih</option><option value="x">masih wajar</option><option value="x">belum bisa dinilai</option><option value="c">jauh di atas biasanya</option></select>.</p>
+    <div class="row"><button type="button" class="btn btn-main" data-do="check">Periksa jawaban</button><button type="button" class="btn" data-do="reset">Ulangi</button></div>
+    <div class="feed" aria-live="polite"></div>
   </div>
+  <details><summary>Dari mana data tingkat dasar diperoleh?</summary><div><p>Tingkat dasar (<em>baseline</em>) bergantung pada galur, umur ayam, dan sistem kandang. Angka 0,1% per pekan di sini adalah bagian dari skenario.</p></div></details>
+</section>
 
+<section id="s4" data-nav="Di mana dan kapan">
+  <p class="eyebrow">Bagian 4</p>
+  <h2>Di mana dan kapan ayam mati?</h2>
+  <p>Di tingkat peternakan, kematian pekan ini adalah 120 dari 8.000 ayam (1,5%) atau sekitar 15 kali lipat dari tingkat dasar. Angka gabungan ini belum menggambarkan perbedaan antarpetak. Ubah tampilan peta, lalu bandingkan petaknya.</p>
+  <div class="seg" role="group" aria-label="Tampilan peta" id="view">
+    <button type="button" data-v="n" aria-pressed="true">Jumlah kematian</button>
+    <button type="button" data-v="p" aria-pressed="false">Persentase kematian</button>
+  </div>
+  <div class="farm" id="farm" role="img"></div>
+  <p class="caption">1 titik mewakili 5 ayam. Titik berwarna adalah ayam yang mati selama sepekan. Pada tingkat dasar, kematian sekitar 1 ayam per petak per pekan (0,1%).</p>
+  <h3>Kematian per hari</h3>
+  <p class="sub">Diagram ini menggambarkan 120 kematian tersebut, yang dipilah menurut hari. Hari ke-7 adalah pagi ini. Biasanya sekitar 1 ayam mati per hari pada level peternakan.</p>
+  <div class="days" role="img" aria-label="Kematian per hari. Hari 1: 4. Hari 2: 7. Hari 3: 11. Hari 4: 16. Hari 5: 22. Hari 6: 30. Hari 7: 30."><div><b>4</b><i style="height:15px"></i><span>Hari 1</span></div><div><b>7</b><i style="height:26px"></i><span>Hari 2</span></div><div><b>11</b><i style="height:40px"></i><span>Hari 3</span></div><div><b>16</b><i style="height:59px"></i><span>Hari 4</span></div><div><b>22</b><i style="height:81px"></i><span>Hari 5</span></div><div><b>30</b><i style="height:110px"></i><span>Hari 6</span></div><div><b>30</b><i style="height:110px"></i><span>Hari 7</span></div></div>
   <div class="act" data-act data-select>
     <p class="eyebrow">Aktivitas 2</p>
-    <h3>Ubah pertanyaan klinis menjadi pertanyaan populasi</h3>
-    <p>Untuk setiap pertanyaan klinis, pilih pasangan populasinya.</p>
+    <h3>Baca polanya</h3>
+    
     <div class="qs">
-      <fieldset data-q data-why="Pertanyaan populasi mencari perbedaan kematian antarkelompok."><legend>“Mengapa ayam ini mati?”</legend><label class="opt"><input type="radio" name="a2q1" value="x"><span>Organ mana yang paling rusak pada ayam ini?</span></label><label class="opt"><input type="radio" name="a2q1" value="c"><span>Mengapa porsi kematian di A1 dan B1 lebih tinggi daripada di petak lain?</span></label><label class="opt"><input type="radio" name="a2q1" value="x"><span>Berapa umur ayam ini saat mati?</span></label></fieldset>
-      <fieldset data-q data-why="Pertanyaan populasi menanyakan seberapa luas infeksi di kelompok ayam."><legend>“Apakah ayam ini terinfeksi <em>Salmonella</em>?”</legend><label class="opt"><input type="radio" name="a2q2" value="c"><span>Berapa porsi ayam yang terinfeksi di setiap petak?</span></label><label class="opt"><input type="radio" name="a2q2" value="x"><span>Uji apa yang paling cepat untuk ayam ini?</span></label><label class="opt"><input type="radio" name="a2q2" value="x"><span>Apakah ayam ini perlu diisolasi?</span></label></fieldset>
-      <fieldset data-q data-why="Pertanyaan populasi mencari tindakan yang melindungi ayam yang masih sehat dan pembeli telur."><legend>“Apa yang harus dilakukan pada ayam sakit ini?”</legend><label class="opt"><input type="radio" name="a2q3" value="x"><span>Berapa dosis obat untuk bobot ayam ini?</span></label><label class="opt"><input type="radio" name="a2q3" value="x"><span>Apakah ayam ini masih bisa bertelur?</span></label><label class="opt"><input type="radio" name="a2q3" value="c"><span>Tindakan apa yang mengurangi penyebaran di peternakan dan risiko pada pembeli telur?</span></label></fieldset>
-    </div>
+      <fieldset data-q data-why="5 ÷ 1.000 = 0,5%, atau 5 kali tingkat dasar. Enam petak dengan angka ini (A2, A3, A4, B2, B3, B4) juga bermasalah."><legend>1. Di petak A2, tercatat 5 kematian dari 1.000 ayam. Apa kesimpulan Anda?</legend><label class="opt"><input type="radio" name="a2q1" value="x"><span>Petak A2 aman karena kematiannya termasuk paling sedikit.</span></label><label class="opt"><input type="radio" name="a2q1" value="c"><span>Petak A2 bermasalah karena kematiannya di atas tingkat dasar.</span></label><label class="opt"><input type="radio" name="a2q1" value="x"><span>Petak A2 belum bisa dinilai karena ayamnya belum diperiksa.</span></label></fieldset>
+      <fieldset data-q data-why="Gabungan A1 dan B1 memiliki angka kematian 90 dari 2.000 ayam (4,5%). Angka kematian pada keenam petak lain adalah 30 dari 6.000 ayam (0,5%)."><legend>2. Di mana kematian paling banyak ditemukan?</legend><label class="opt"><input type="radio" name="a2q2" value="c"><span>Di petak A1 dan B1, di samping saluran air masuk.</span></label><label class="opt"><input type="radio" name="a2q2" value="x"><span>Di seluruh petak dengan porsi yang kurang lebih sama.</span></label><label class="opt"><input type="radio" name="a2q2" value="x"><span>Di enam petak lain, karena jumlah petaknya lebih banyak.</span></label></fieldset>
+      <fieldset data-q data-why="Kematian naik dari 4 ekor pada hari pertama menjadi 30 ekor pada dua hari terakhir."><legend>3. Apa yang ditunjukkan catatan harian?</legend><label class="opt"><input type="radio" name="a2q3" value="x"><span>Kematian memuncak pada satu hari, lalu langsung berhenti.</span></label><label class="opt"><input type="radio" name="a2q3" value="x"><span>Kematian harian kurang lebih tetap selama sepekan.</span></label><label class="opt"><input type="radio" name="a2q3" value="c"><span>Kematian harian cenderung meningkat selama sepekan.</span></label></fieldset>
+      </div>
     <div class="row"><button type="button" class="btn btn-main" data-do="check">Periksa jawaban</button><button type="button" class="btn" data-do="reset">Ulangi</button></div>
     <div class="feed" aria-live="polite"></div>
   </div>
 </section>
 
-<!-- 4 -->
-<section id="s4" data-nav="Membaca angka">
-  <p class="eyebrow">Bagian 4</p>
-  <h2>Angka perlu penyebut dan pembanding</h2>
-  <p>“Mati 120 ekor” baru bermakna setelah dibandingkan dengan jumlah ayam seluruhnya (<span class="term" role="button" tabindex="0" data-tip="Jumlah ayam, atau unit lain, yang menjadi pembagi sebuah hitungan (denominator).">penyebut</span>) dan dengan tingkat kematian yang biasa (<span class="term" role="button" tabindex="0" data-tip="Tingkat kematian atau penyakit yang diharapkan pada populasi selama periode tertentu (baseline).">tingkat dasar</span>). Pilih cara membaca angkanya.</p>
-  <div class="seg" role="group" aria-label="Cara membaca angka" id="metric">
-    <button type="button" data-v="n" aria-pressed="true">Jumlah</button>
-    <button type="button" data-v="p" aria-pressed="false">Persen</button>
-    <button type="button" data-v="x" aria-pressed="false">Kali tingkat dasar</button>
-  </div>
-  <div class="bars" id="bars" aria-live="polite"></div>
-  <div class="msg info" id="metric-note" style="margin-top:14px"></div>
-  <details>
-    <summary>Cara menghitung ketiganya</summary>
-    <div><ul>
-      <li>Persen: 50 ÷ 1.000 × 100 = 5,0% untuk petak A1.</li>
-      <li>Tingkat dasar: 8 ÷ 8.000 × 100 = 0,1% per pekan, atau sekitar 1 ayam per petak.</li>
-      <li>Kali tingkat dasar: 5,0% ÷ 0,1% = 50 kali untuk petak A1.</li>
-      <li>A1 dan B1 bersama: 90 ÷ 2.000 = 4,5%. Enam petak lain: 30 ÷ 6.000 = 0,5%. Perbandingannya 9 kali.</li>
-    </ul><p>Tingkat dasar bergantung pada <span class="term" role="button" tabindex="0" data-tip="Kelompok ayam dalam satu jenis dengan sifat produksi yang khas (strain).">galur</span>, umur, dan sistem kandang. Pakai catatan peternakan dan panduan galurnya. Angka 0,1% di sini bagian dari skenario.</p></div>
-  </details>
-
-  <div class="act" data-act data-select>
-    <p class="eyebrow">Aktivitas 3</p>
-    <h3>Apakah petak A2 aman?</h3>
-    <p>Petak A2 mencatat 5 kematian dari 1.000 ayam. Lengkapi kalimatnya.</p>
-    <p class="fill">Porsi kematian di A2 adalah
-      <select aria-label="Porsi kematian di A2" data-why="5 ÷ 1.000 × 100 = 0,5%."><option value="">pilih</option><option value="x">0,05%</option><option value="c">0,5%</option><option value="x">5%</option></select>,
-      atau <select aria-label="Perbandingan dengan tingkat dasar" data-why="0,5% ÷ 0,1% = 5 kali tingkat dasar."><option value="">pilih</option><option value="x">sama dengan</option><option value="c">5 kali</option><option value="x">50 kali</option></select> tingkat dasar. Jadi, petak A2
-      <select aria-label="Kesimpulan tentang A2" data-why="A2 terlihat ringan bila dibandingkan dengan A1, tetapi kematiannya sudah di atas tingkat dasar."><option value="">pilih</option><option value="x">tergolong normal</option><option value="c">juga bermasalah</option><option value="x">bebas Salmonella</option></select>.</p>
-    <div class="row"><button type="button" class="btn btn-main" data-do="check">Periksa jawaban</button><button type="button" class="btn" data-do="reset">Ulangi</button></div>
-    <div class="feed" aria-live="polite"></div>
-  </div>
-</section>
-
-<!-- 5 -->
-<section id="s5" data-nav="Definisi epidemiologi">
+<section id="s5" data-nav="Penyebab dan tindakan">
   <p class="eyebrow">Bagian 5</p>
-  <h2>Definisi epidemiologi</h2>
-  <p>Anda sudah menghitung peristiwa pada kelompok, membandingkannya, dan memikirkan tindakan. Itulah kegiatan epidemiologi.</p>
-  <div class="def">
-    <small>Versi ringkas</small>
-    <p>Epidemiologi adalah kajian tentang <span class="term" role="button" tabindex="0" data-tip="Keadaan atau kejadian terkait kesehatan, misalnya sakit, terinfeksi, mati, atau produksi turun (health event).">peristiwa kesehatan</span> pada <span class="term" role="button" tabindex="0" data-tip="Kelompok hewan tertentu yang berbagi tempat atau sistem produksi, misalnya satu flok atau semua anjing di satu wilayah (population).">populasi</span> untuk mengendalikan masalah kesehatan.</p>
+  <h2>Apa penyebabnya dan apa tindakan kita sekarang?</h2>
+  <p>Sambil menghitung jumlah kematian, Anda memeriksa ayam di kandang dan mengambil sampel. Penyebab kematian dicari lewat dua langkah pemeriksaan.</p>
+  <div class="three">
+    <div><small>Langkah 1</small><b><span class="term" role="button" tabindex="0" data-tip="Nekropsi (necropsy) adalah pemeriksaan bangkai untuk mencari perubahan pada jaringan dan organ.">Nekropsi</span></b>untuk memberi dugaan penyebab dan menentukan sampel yang diambil.</div>
+    <div><small>Langkah 2</small><b><span class="term" role="button" tabindex="0" data-tip="Kultur bakteri (bacterial culture) adalah penumbuhan bakteri dari sampel pada media di laboratorium untuk menemukan dan mengenali bakterinya.">Kultur bakteri</span></b>untuk memastikan ada tidaknya bakteri terduga. Hasilnya butuh beberapa hari.</div>
+    <div><small>Sejak hari pertama</small><b>Tindakan awal</b>Berjalan tanpa menunggu hasil laboratorium.</div>
   </div>
-  <div class="def long" id="deflong">
-    <small>Versi lengkap · tekan frasa yang diberi warna</small>
-    <p>Epidemiologi adalah <span class="part" role="button" tabindex="0" data-p="0" aria-pressed="true">kajian<sup>1</sup></span> tentang <span class="part" role="button" tabindex="0" data-p="1" aria-pressed="false">distribusi<sup>2</sup></span> dan <span class="part" role="button" tabindex="0" data-p="2" aria-pressed="false">determinan<sup>3</sup></span> <span class="part" role="button" tabindex="0" data-p="3" aria-pressed="false">keadaan atau kejadian terkait kesehatan<sup>4</sup></span> pada <span class="part" role="button" tabindex="0" data-p="4" aria-pressed="false">populasi tertentu<sup>5</sup></span>, dan <span class="part" role="button" tabindex="0" data-p="5" aria-pressed="false">penerapan<sup>6</sup></span> kajian ini untuk mengendalikan masalah kesehatan <span class="term" role="button" tabindex="0" data-tip="Last, J. M. (Ed.). (2001). A dictionary of epidemiology (edisi ke-4). Oxford University Press. Kalimat di sini adalah terjemahannya.">(Last, 2001)</span>.</p>
+  <p style="margin-top:18px">Anda membedah lima bangkai ayam yang berasal dari petak A1 dan B1. Temuan nekropsi mengarah ke infeksi bakteri. Beberapa hari kemudian, kultur bakteri mengonfirmasi adanya <em><span class="term" role="button" tabindex="0" data-tip="Salmonella adalah kelompok bakteri yang dapat menimbulkan penyakit pada hewan dan manusia.">Salmonella</span></em> pada kelima bangkai. Telur-telur dari A1 dan B1 sudah didistribusikan ke dua pasar sebelum Anda datang.</p>
+  <div class="act" data-act data-sorter data-cols="2">
+    <p class="eyebrow">Aktivitas 3</p>
+    <h3>Sudah diketahui atau belum?</h3>
+    <p>Setelah hasil kultur keluar, pilah ketujuh informasi di bawah ini berdasarkan statusnya, apakah ia sudah diketahui atau belum. Seret kartu ke kotak, atau ketuk satu kartu lalu ketuk nama kotaknya.</p>
+    <script type="application/json">{"bins": [["y", "Sudah diketahui"], ["n", "Belum diketahui"]], "cards": [["y", "Kematian pekan ini jauh di atas tingkat dasar", "1,5% dibandingkan 0,1% per pekan, yaitu 15 kali."], ["n", "Telur yang beredar membawa Salmonella", "Skenario belum menginformasikan hasil uji pada telur."], ["y", "Salmonella ditemukan pada lima bangkai", "Kultur menemukan bakteri pada kelima bangkai yang diperiksa."], ["n", "Saluran air adalah sumber infeksi", "Letak yang berdekatan memberi dugaan. Pembuktiannya belum ada."], ["y", "Telur dari A1 dan B1 sudah sampai ke dua pasar", "Fakta ini tercatat dalam skenario."], ["n", "Ayam di enam petak lain terinfeksi Salmonella", "Bangkai dari enam petak lain belum diperiksa."], ["n", "Salmonella menjelaskan seluruh kematian", "Pemeriksaan baru mencakup lima dari 120 bangkai."]]}</script>
   </div>
-  <div class="explain" id="explain" aria-live="polite"></div>
+  <h3>Tindakan selagi informasi belum lengkap</h3>
+  <div class="two">
+    <div><h4>Sejak hari pertama peningkatan kematian</h4><ul><li>Memperketat <span class="term" role="button" tabindex="0" data-tip="Biosekuriti (biosecurity) adalah tindakan untuk mencegah bahaya biologis (seperti agen penyakit) untuk masuk, menyebar, dan keluar dari suatu lokasi.">biosekuriti</span> di seluruh peternakan</li><li>Menunda penjualan telur yang masih ada di peternakan sampai keamanannya dipastikan</li><li>Mencatat kematian harian per petak</li></ul></div>
+    <div><h4>Setelah hasil kultur diperoleh</h4><ul><li>Memeriksa petak A1 dan B1 lebih dulu</li><li>Menguji dugaan sumber penyakit: air, pakan, dan asal ayam</li><li>Menelusuri telur yang sudah sampai ke pasar</li></ul></div>
+  </div>
+  <p class="caption">Belum diketahui apakah telur yang beredar membawa <em>Salmonella</em> dan berisiko bagi pembeli. Informasi yang disediakan hanyalah contoh untuk skenario. Kewajiban untuk melaporkan kasus dan menunda penjualan telur mengikuti ketentuan otoritas veteriner setempat.</p>
+</section>
 
+<section id="s6" data-nav="Definisi epidemiologi">
+  <p class="eyebrow">Bagian 6</p>
+  <h2>Itulah epidemiologi</h2>
+  <p>Anda sudah menetapkan populasi, menghitung, membandingkan, melihat tempat dan waktu, lalu bertindak. Semua itu terangkum dalam definisi ringkas epidemiologi di bawah ini.</p>
+  <div class="def">
+    <small>Definisi versi ringkas</small>
+    <p>Epidemiologi adalah kajian tentang <span class="term" role="button" tabindex="0" data-tip="Peristiwa kesehatan (health event) adalah keadaan atau kejadian yang berhubungan dengan kesehatan, misalnya sakit, mati, atau penurunan produksi.">peristiwa kesehatan</span> pada <span class="term" role="button" tabindex="0" data-tip="Populasi (population) adalah kelompok hewan tertentu yang berbagi tempat atau sistem produksi, misalnya satu flok atau semua anjing di satu wilayah.">populasi</span> untuk mengendalikan masalah kesehatan.</p>
+  </div>
+  <div class="def">
+    <small>Definisi versi lengkap</small>
+    <p>Epidemiologi adalah <span class="term" role="button" tabindex="0" data-tip="Kajian (study) adalah penelaahan yang sistematis dan berdasar data, misalnya mencatat dan menghitung kematian dengan cara yang sama di setiap petak.">kajian</span> tentang <span class="term" role="button" tabindex="0" data-tip="Distribusi (distribution) adalah gambaran seberapa sering peristiwa terjadi, pada hewan mana, di mana, dan kapan, misalnya jumlah kematian per petak dan per hari.">distribusi</span> dan <span class="term" role="button" tabindex="0" data-tip="Determinan (determinant) adalah faktor yang mengubah frekuensi peristiwa kesehatan, misalnya agen penyakit, pakan, air, atau cara pengelolaan.">determinan</span> dari <span class="term" role="button" tabindex="0" data-tip="Keadaan atau kejadian terkait kesehatan (health-related state or event) adalah kondisi atau peristiwa yang berhubungan dengan kesehatan, misalnya terinfeksi, sakit, atau mati.">keadaan atau peristiwa yang berhubungan dengan kesehatan</span> pada <span class="term" role="button" tabindex="0" data-tip="Populasi tertentu (specified population) adalah kelompok yang hewan, tempat, dan periodenya ditetapkan, misalnya 8.000 ayam petelur di peternakan ini selama sepekan.">populasi tertentu</span>, dan <span class="term" role="button" tabindex="0" data-tip="Penerapan (application) adalah pemakaian hasil kajian untuk mencegah dan mengendalikan masalah kesehatan, misalnya menunda penjualan telur sambil menunggu hasil uji.">penerapan</span> kajian ini untuk mengendalikan masalah kesehatan (Last, 2001).</p>
+  </div>
+  <p>Definisi lengkap memuat enam istilah kunci. Ketuk istilah bergaris titik untuk membaca artinya, lalu lihat wujudnya di peternakan ini pada tabel berikut.</p>
+  <table class="cmp pair">
+    <thead><tr><th scope="col">Unsur</th><th scope="col">Konteks pada skenario ini</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Kajian</th><td>Kematian dicatat dan dihitung per petak dan per hari</td></tr>
+      <tr><th scope="row">Distribusi</th><td>90 dari 120 kematian ada di petak A1 dan B1</td></tr>
+      <tr><th scope="row">Determinan</th><td>Bakteri, air, pakan, dan asal ayam perlu diperiksa</td></tr>
+      <tr><th scope="row">Keadaan atau kejadian terkait kesehatan</th><td>Kematian ayam dan infeksi <em>Salmonella</em></td></tr>
+      <tr><th scope="row">Populasi tertentu</th><td>8.000 ayam petelur di delapan petak selama sepekan</td></tr>
+      <tr><th scope="row">Penerapan</th><td>Biosekuriti diperketat dan penjualan telur ditunda</td></tr>
+    </tbody>
+  </table>
   <h3>Tiga kegiatan di dalam definisi</h3>
+  <p>Dari enam istilah kunci tersebut, tiga istilah mencerminkan kegiatan utama epidemiologi, yaitu distribusi, determinan, dan penerapan.</p>
+  <div class="flow">
+    <p class="flow-label">Enam istilah kunci</p>
+    <ul class="chips6"><li>Kajian</li><li class="main"><i aria-hidden="true">1</i>Distribusi</li><li class="main"><i aria-hidden="true">2</i>Determinan</li><li>Keadaan atau kejadian terkait kesehatan</li><li>Populasi tertentu</li><li class="main"><i aria-hidden="true">3</i>Penerapan</li></ul>
+    <div class="flow-arrow" aria-hidden="true">▼</div>
+    <p class="flow-label">Tiga kegiatan utama</p>
+  </div>
   <div class="three">
     <div><small>Kegiatan 1</small><b>Distribusi</b>Menggambarkan seberapa sering, pada hewan mana, di mana, dan kapan.</div>
-    <div><small>Kegiatan 2</small><b>Determinan</b>Mencari faktor yang mengubah frekuensi peristiwa.</div>
+    <div><small>Kegiatan 2</small><b>Determinan</b>Mencari faktor yang mengubah frekuensi suatu peristiwa.</div>
     <div><small>Kegiatan 3</small><b>Penerapan</b>Memakai hasil kajian untuk mencegah dan mengendalikan masalah.</div>
   </div>
-
   <div class="act" data-act data-sorter data-cols="3">
     <p class="eyebrow">Aktivitas 4</p>
     <h3>Kegiatan yang mana?</h3>
-    <p>Masukkan setiap contoh ke kegiatan yang sesuai.</p>
-    <script type="application/json">{"bins":[["1","Distribusi"],["2","Determinan"],["3","Penerapan"]],
-    "cards":[
-    ["1","Menghitung kematian per petak","Hitungan per petak menggambarkan di mana peristiwa terjadi."],
-    ["2","Membandingkan sumber pakan petak dengan kematian tinggi dan rendah","Perbandingan ini mencari faktor yang berkaitan dengan kematian."],
-    ["3","Menahan telur sambil menunggu hasil uji","Informasi dipakai untuk melindungi pembeli."],
-    ["1","Mencatat tanggal setiap kematian","Waktu adalah bagian dari distribusi."],
-    ["2","Menguji apakah air tiap petak mengandung Salmonella","Uji air memeriksa satu dugaan faktor."],
-    ["3","Memperketat biosekuriti di seluruh kandang","Tindakan pengendalian termasuk penerapan."]]}</script>
-  </div>
-
-  <div class="act" data-act data-select>
-    <p class="eyebrow">Aktivitas 5</p>
-    <h3>Susun kembali definisinya</h3>
-    <p class="fill">Epidemiologi adalah kajian tentang
-      <select aria-label="Bagian pertama definisi" data-why="Epidemiologi menggambarkan distribusi dan mencari determinan."><option value="">pilih</option><option value="x">anamnesis dan pemeriksaan</option><option value="c">distribusi dan determinan</option><option value="x">diagnosis dan terapi</option></select>
-      keadaan atau kejadian terkait kesehatan pada
-      <select aria-label="Bagian kedua definisi" data-why="Kelompok yang dikaji harus ditetapkan dengan jelas."><option value="">pilih</option><option value="x">pasien perorangan</option><option value="x">hewan sakit di klinik</option><option value="c">populasi tertentu</option></select>,
-      dan
-      <select aria-label="Bagian ketiga definisi" data-why="Hasil kajian dipakai untuk mengendalikan masalah kesehatan."><option value="">pilih</option><option value="c">penerapan</option><option value="x">penerbitan</option><option value="x">perhitungan</option></select>
-      kajian ini untuk mengendalikan masalah kesehatan.</p>
-    <div class="row"><button type="button" class="btn btn-main" data-do="check">Periksa jawaban</button><button type="button" class="btn" data-do="reset">Ulangi</button></div>
-    <div class="feed" aria-live="polite"></div>
+    <p>Masukkan setiap contoh aktivitas berikut ke kegiatan epidemiologis yang sesuai. Seret kartu ke kotak, atau ketuk satu kartu lalu ketuk nama kotaknya.</p>
+    <script type="application/json">{"bins": [["1", "Distribusi"], ["2", "Determinan"], ["3", "Penerapan"]], "cards": [["1", "Menghitung kematian per petak", "Hitungan per petak menggambarkan di mana peristiwa terjadi."], ["2", "Membandingkan sumber pakan petak dengan kematian tinggi dan rendah", "Perbandingan ini mencari faktor yang berkaitan dengan kematian."], ["3", "Menunda penjualan telur sambil menunggu hasil uji", "Informasi dipakai untuk melindungi pembeli."], ["1", "Mencatat tanggal setiap kematian", "Waktu adalah bagian dari distribusi."], ["2", "Menguji apakah air tiap petak mengandung Salmonella", "Uji air memeriksa satu dugaan faktor."], ["3", "Memperketat biosekuriti di seluruh kandang", "Tindakan pengendalian termasuk penerapan."]]}</script>
   </div>
 </section>
 
-<!-- 6 -->
-<section id="s6" data-nav="Kebiasaan berpikir">
-  <p class="eyebrow">Bagian 6</p>
-  <h2>Lima kebiasaan berpikir epidemiologi</h2>
-  <p>Pakai lima pertanyaan ini setiap kali menghadapi masalah kesehatan pada kelompok hewan. Rumusannya disusun untuk mata kuliah ini sebagai alat bantu belajar.</p>
-  <ol class="habits">
-    <li><div><b>Populasinya siapa?</b><span>8.000 petelur di delapan petak selama sepekan terakhir.</span></div></li>
-    <li><div><b>Berapa dari berapa?</b><span>120 dari 8.000 ayam, atau 1,5%.</span></div></li>
-    <li><div><b>Dibandingkan dengan apa?</b><span>Tingkat dasar 0,1% per pekan, dan petak satu dengan petak lain.</span></div></li>
-    <li><div><b>Hewan mana, di mana, dan kapan?</b><span>Kematian menumpuk di A1 dan B1. Umur ayam dan urutan hari kematian masih perlu dicatat.</span></div></li>
-    <li><div><b>Apa yang belum diketahui, dan apa tindakan sekarang?</b><span>Serovar, sumber infeksi, dan keadaan telur belum diketahui. Tindakan awal tetap perlu berjalan.</span></div></li>
-  </ol>
-
-  <div class="act" data-act data-sorter data-cols="2">
-    <p class="eyebrow">Aktivitas 6</p>
-    <h3>Sudah diketahui atau belum?</h3>
-    <p>Keputusan lapangan hampir selalu diambil dengan informasi yang belum lengkap. Pilah dulu informasinya.</p>
-    <script type="application/json">{"bins":[["y","Sudah diketahui"],["n","Belum diketahui"]],
-    "cards":[
-    ["y","Kematian seluruh peternakan jauh di atas tingkat dasar","1,5% dibandingkan 0,1% per pekan, yaitu 15 kali."],
-    ["n","Serovar Salmonella yang ditemukan","Laboratorium belum menentukan serovarnya."],
-    ["y","Telur dari A1 dan B1 sudah sampai ke dua pasar","Fakta ini tercatat dalam skenario."],
-    ["n","Telur yang sudah beredar membawa Salmonella","Skenario belum memuat hasil uji telur."],
-    ["n","Saluran air adalah sumber infeksi","Letak yang berdekatan memberi dugaan. Pembuktiannya belum ada."],
-    ["y","Lima bangkai dari A1 dan B1 positif Salmonella","Hasil ini berlaku untuk lima bangkai yang diperiksa."]]}</script>
-  </div>
-
-  <h3>Tindakan awal selagi informasi belum lengkap</h3>
-  <div class="two">
-    <div><h4>Seluruh peternakan, sekarang</h4><ul><li>Memperketat <span class="term" role="button" tabindex="0" data-tip="Tindakan untuk mencegah agen penyakit masuk, menyebar, dan keluar dari peternakan (biosecurity).">biosekuriti</span></li><li>Menahan telur sambil menunggu hasil uji</li><li>Mencatat kematian harian per petak</li></ul></div>
-    <div><h4>Diperiksa lebih dulu</h4><ul><li>Petak A1 dan B1</li><li>Dugaan yang setara: air, pakan, dan asal ayam</li><li>Serovar <em>Salmonella</em> dan telur yang sudah beredar</li></ul></div>
-  </div>
-  <p class="caption">Daftar ini contoh untuk skenario. Kewajiban pelaporan mengikuti ketentuan otoritas kesehatan hewan setempat.</p>
-
-  <details>
-    <summary>Mengapa serovar mengubah arah masalahnya?</summary>
-    <div>
-      <p>Dua contoh di bawah ini menunjukkan perbedaannya. Skenario ini belum menetapkan serovar mana pun.</p>
-      <ul>
-        <li><em>S.</em> Gallinarum, penyebab tifoid unggas, dapat menimbulkan banyak kasus sakit dan kematian pada petelur komersial. Risiko penularannya ke manusia sangat kecil.</li>
-        <li><em>S.</em> Enteritidis penting bagi keamanan pangan. Ayam yang terinfeksi biasanya tidak tampak sakit, dan telurnya tampak normal.</li>
-      </ul>
-      <p>Bila ditemukan serovar seperti Enteritidis pada skenario ini, penyebab kematian yang tinggi masih perlu dicari. Sumber rujukan ada di bagian bawah halaman.</p>
-    </div>
-  </details>
-
-  <h3>Empat jebakan berpikir</h3>
-  <p class="sub">Baca ucapan rekan Anda, tentukan dulu apa masalahnya, lalu buka penjelasannya.</p>
-  <details><summary>“Petak A1 kehilangan 50 ayam, jadi keadaannya gawat.”</summary><div><p><b>Penyebut dan pembanding belum disebut.</b> Tanyakan 50 dari berapa ayam, dalam berapa lama, dan berapa biasanya.</p></div></details>
-  <details><summary>“Petak lain masing-masing mati lima ekor saja, jadi aman.”</summary><div><p><b>Pembandingnya keliru.</b> Petak itu lebih ringan daripada A1 dan B1, tetapi kematiannya 5 kali tingkat dasar.</p></div></details>
-  <details><summary>“Lima bangkai positif, berarti seluruh ayam terinfeksi.”</summary><div><p><b>Sampelnya terpilih dari tempat terparah.</b> Bangkai dari A1 dan B1 belum menggambarkan ayam hidup atau enam petak lain.</p></div></details>
-  <details><summary>“A1 dan B1 dekat saluran air, jadi sumbernya air.”</summary><div><p><b>Dugaan diperlakukan sebagai kesimpulan.</b> Bandingkan air, pakan, dan asal ayam antarpetak, lalu uji sampelnya.</p></div></details>
-</section>
-
-<!-- 7 -->
-<section id="s7" data-nav="Skenario baru">
+<section id="s7" data-nav="Individu dan populasi">
   <p class="eyebrow">Bagian 7</p>
-  <h2>Skenario baru: anjing sakit di satu lingkungan</h2>
-  <p>Dalam sepekan, beberapa anjing dari satu lingkungan di Makassar muntah dan diare berdarah. Seorang <span class="term" role="button" tabindex="0" data-tip="Dokter hewan yang merawat, mencegah penyakit, dan membedah hewan kesayangan, misalnya di klinik atau rumah sakit hewan.">klinisi hewan kesayangan</span> mengobati mereka satu per satu di kliniknya.</p>
+  <h2>Satu masalah, dua perspektif</h2>
+  <p>Satu masalah dapat dilihat dari <span class="term" role="button" tabindex="0" data-tip="Perspektif klinis (clinical perspective) adalah cara melihat masalah lewat satu hewan: apa penyakitnya dan bagaimana menanganinya.">perspektif klinis</span> dan <span class="term" role="button" tabindex="0" data-tip="Perspektif populasi (population perspective) adalah cara melihat masalah lewat sekelompok hewan: berapa yang terdampak, di mana, kapan, dan faktor apa yang berkaitan.">perspektif populasi</span>. Dalam berpraktik, klinisi hewan produksi sering memakai keduanya.</p>
+  <table class="cmp">
+    <thead><tr><th scope="col">Aspek</th><th scope="col">Klinisi</th><th scope="col"><span class="term" role="button" tabindex="0" data-tip="Epidemiolog (epidemiologist) adalah orang yang mengkaji peristiwa kesehatan pada kelompok hewan atau manusia.">Epidemiolog</span></th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Pusat perhatian</th><td>Individu</td><td>Populasi</td></tr>
+      <tr><th scope="row">Tujuan</th><td>Menyembuhkan individu yang sakit</td><td>Mencegah dan mengendalikan penyakit pada populasi</td></tr>
+      <tr><th scope="row">Dasar diagnosis atau kesimpulan</th><td><span class="term" role="button" tabindex="0" data-tip="Anamnesis adalah penggalian riwayat hewan sakit dari pemilik atau pemelihara, misalnya sejak kapan nafsu makannya turun.">Anamnesis</span>, pemeriksaan fisik, dan uji diagnostik</td><td>Analisis statistika dan kajian epidemiologis pada kelompok hewan</td></tr>
+      <tr><th scope="row">Penanganan</th><td>Terapi medis atau bedah dan perawatan</td><td><span class="term" role="button" tabindex="0" data-tip="Intervensi (intervention) adalah tindakan untuk mencegah atau mengendalikan penyakit, misalnya vaksinasi atau pembatasan perpindahan hewan.">Intervensi</span> dan kebijakan yang memengaruhi populasi</td></tr>
+      <tr><th scope="row">Contoh di peternakan ini</th><td>Memeriksa ayam sakit dan membedah bangkai</td><td>Membandingkan kematian antarpetak</td></tr>
+    </tbody>
+  </table>
+  <h3>Tiga jebakan berpikir</h3>
+  <p class="sub">Berikut ini adalah tiga kalimat yang diucapkan oleh rekan Anda. Tentukan dulu apa kekeliruan di dalam kalimat tersebut, lalu buka setiap kotak untuk mendapatkan penjelasannya.</p>
+  <details><summary>“Petak A1 kehilangan 50 ayam, petak lain 5 saja, jadi petak lain aman.”</summary><div><p>Pembandingnya perlu ditambah. Lima kematian dari 1.000 ayam adalah 5 kali tingkat dasar, sehingga petak lain juga perlu diperhatikan.</p></div></details>
+  <details><summary>“Lima bangkai positif, berarti seluruh ayam terinfeksi.”</summary><div><p>Hasil itu berlaku untuk lima bangkai dari dua petak. Seberapa luas infeksi baru diketahui setelah lebih banyak ayam dari semua petak diperiksa.</p></div></details>
+  <details><summary>“A1 dan B1 dekat saluran air, jadi sumbernya air.”</summary><div><p>Letak memberi dugaan. Pakan dan asal ayam di kedua petak juga perlu diperiksa, lalu setiap dugaan diuji.</p></div></details>
+  <div class="act" data-act data-sorter data-cols="2">
+    <p class="eyebrow">Aktivitas 5</p>
+    <h3>Pertanyaan klinis atau populasi?</h3>
+    <p>Tentukan apakah pertanyaan menyangkut satu ayam atau kelompok. Seret kartu ke kotak, atau ketuk satu kartu lalu ketuk nama kotaknya.</p>
+    <script type="application/json">{"bins": [["k", "Pertanyaan klinis"], ["p", "Pertanyaan populasi"]], "cards": [["k", "Apakah perubahan pada hati ayam ini menjelaskan kematiannya?", "Jawabannya datang dari pemeriksaan satu bangkai."], ["p", "Berapa porsi ayam yang terinfeksi di setiap petak?", "Porsi dihitung pada kelompok ayam."], ["k", "Apakah Salmonella ditemukan pada organ ayam ini?", "Pertanyaan ini tentang satu ekor ayam, walaupun memakai uji laboratorium."], ["p", "Sejak hari apa kematian harian mulai meningkat?", "Pola menurut waktu dibaca dari kematian di kelompok ayam."], ["k", "Terapi apa yang cocok untuk ayam sakit ini?", "Terapi ditujukan kepada satu ayam."], ["p", "Apakah pakan di petak A1 dan B1 berbeda dari petak lain?", "Pertanyaan ini membandingkan dua kelompok."]]}</script>
+  </div>
+</section>
+
+<section id="s8" data-nav="Skenario baru">
+  <p class="eyebrow">Bagian 8</p>
+  <h2>Skenario baru: anjing sakit di satu desa</h2>
+  <p>Anda adalah seorang dokter hewan <span class="term" role="button" tabindex="0" data-tip="Klinisi hewan kesayangan (companion animal clinician) merupakan salah satu profil lulusan prodi. Ia adalah dokter hewan yang merawat, mencegah penyakit, dan melakukan terapi pada hewan kesayangan, misalnya di klinik atau rumah sakit hewan.">klinisi hewan kesayangan</span>. Dalam sepekan, beberapa anjing dari satu desa dibawa ke klinik Anda dengan muntah dan diare berdarah.</p>
   <div class="act" data-act data-select>
-    <p class="eyebrow">Aktivitas 7</p>
-    <h3>Terapkan lima kebiasaan berpikir</h3>
-    <p>Untuk setiap kebiasaan, pilih pertanyaan yang paling membantu klinisi.</p>
+    <p class="eyebrow">Aktivitas 6</p>
+    <h3>Terapkan pada skenario anjing</h3>
+    <p>Pilih satu jawaban untuk setiap pertanyaan.</p>
     <div class="qs">
-      <fieldset data-q data-why="Populasi mencakup anjing sehat dan sakit di wilayah dan periode yang jelas."><legend>1. Populasinya siapa?</legend><label class="opt"><input type="radio" name="a7q1" value="x"><span>Anjing mana yang dibawa ke klinik hari ini?</span></label><label class="opt"><input type="radio" name="a7q1" value="c"><span>Berapa seluruh anjing di lingkungan itu, di wilayah dan periode mana?</span></label><label class="opt"><input type="radio" name="a7q1" value="x"><span>Ras apa pasien pertama?</span></label></fieldset>
-      <fieldset data-q data-why="Jumlah anjing sakit memerlukan penyebut."><legend>2. Berapa dari berapa?</legend><label class="opt"><input type="radio" name="a7q2" value="x"><span>Berapa kali pasien pertama muntah?</span></label><label class="opt"><input type="radio" name="a7q2" value="x"><span>Berapa biaya pengobatan setiap anjing?</span></label><label class="opt"><input type="radio" name="a7q2" value="c"><span>Berapa anjing yang sakit dari seluruh anjing di lingkungan itu?</span></label></fieldset>
-      <fieldset data-q data-why="Tingkat dasar menunjukkan apakah jumlah pekan ini tidak biasa."><legend>3. Dibandingkan dengan apa?</legend><label class="opt"><input type="radio" name="a7q3" value="c"><span>Berapa kasus serupa yang biasanya muncul per pekan di lingkungan itu?</span></label><label class="opt"><input type="radio" name="a7q3" value="x"><span>Obat mana yang lebih murah?</span></label><label class="opt"><input type="radio" name="a7q3" value="x"><span>Apakah pasien pertama lebih kurus daripada bulan lalu?</span></label></fieldset>
-      <fieldset data-q data-why="Ciri hewan, alamat, dan tanggal sakit menggambarkan distribusi."><legend>4. Hewan mana, di mana, dan kapan?</legend><label class="opt"><input type="radio" name="a7q4" value="x"><span>Berapa suhu tubuh pasien pertama sekarang?</span></label><label class="opt"><input type="radio" name="a7q4" value="c"><span>Berapa umur dan status vaksinasi anjing sakit, di jalan mana, dan sejak tanggal berapa?</span></label><label class="opt"><input type="radio" name="a7q4" value="x"><span>Siapa nama pemilik pasien pertama?</span></label></fieldset>
-      <fieldset data-q data-why="Perawatan dan pencegahan berjalan selagi penyebab dicari."><legend>5. Apa yang belum diketahui, dan apa tindakan sekarang?</legend><label class="opt"><input type="radio" name="a7q5" value="x"><span>Bagaimana menunda semua tindakan sampai penyebabnya pasti?</span></label><label class="opt"><input type="radio" name="a7q5" value="x"><span>Antibiotik apa yang diberikan ke semua anjing di lingkungan itu?</span></label><label class="opt"><input type="radio" name="a7q5" value="c"><span>Penyebabnya apa, dan pencegahan apa yang perlu disampaikan kepada pemilik sementara diperiksa?</span></label></fieldset>
-    </div>
+      <fieldset data-q data-why="Populasi mencakup anjing sehat dan sakit pada tempat dan periode yang jelas."><legend>1. Populasi mana yang perlu diperhatikan?</legend><label class="opt"><input type="radio" name="a6q1" value="x"><span>Semua anjing sakit yang dibawa ke klinik selama pekan ini.</span></label><label class="opt"><input type="radio" name="a6q1" value="c"><span>Semua anjing di desa itu, sehat dan sakit, selama pekan ini.</span></label><label class="opt"><input type="radio" name="a6q1" value="x"><span>Semua anjing yang pernah terdaftar sebagai pasien di klinik.</span></label></fieldset>
+      <fieldset data-q data-why="Umur, alamat, dan tanggal sakit menunjukkan pada hewan mana, di mana, dan kapan."><legend>2. Langkah mana menggambarkan distribusi?</legend><label class="opt"><input type="radio" name="a6q2" value="c"><span>Mencatat umur, alamat, dan tanggal sakit setiap anjing sakit.</span></label><label class="opt"><input type="radio" name="a6q2" value="x"><span>Memberikan cairan dan obat kepada setiap anjing sakit di klinik.</span></label><label class="opt"><input type="radio" name="a6q2" value="x"><span>Meminta pemilik membersihkan tempat pakan dan minum anjingnya.</span></label></fieldset>
+      <fieldset data-q data-why="Perbandingan anjing sakit dan sehat mencari faktor yang berkaitan dengan penyakit."><legend>3. Langkah mana mencari determinan?</legend><label class="opt"><input type="radio" name="a6q3" value="x"><span>Menghitung anjing sakit di setiap bagian desa selama pekan ini.</span></label><label class="opt"><input type="radio" name="a6q3" value="x"><span>Merawat anjing sakit sampai muntah dan diare berdarahnya berhenti.</span></label><label class="opt"><input type="radio" name="a6q3" value="c"><span>Membandingkan status vaksinasi anjing sakit dan anjing sehat.</span></label></fieldset>
+      <fieldset data-q data-why="Pencegahan memakai informasi yang sudah ada, sementara penyebab tetap diperiksa."><legend>4. Langkah mana termasuk penerapan?</legend><label class="opt"><input type="radio" name="a6q4" value="x"><span>Mencatat kebiasaan berkeliaran setiap anjing sakit selama pekan ini.</span></label><label class="opt"><input type="radio" name="a6q4" value="c"><span>Menyarankan pemilik membatasi anjing berkeliaran selama penyebab diperiksa.</span></label><label class="opt"><input type="radio" name="a6q4" value="x"><span>Membandingkan kebiasaan berkeliaran anjing sakit dan anjing sehat.</span></label></fieldset>
+      </div>
     <div class="row"><button type="button" class="btn btn-main" data-do="check">Periksa jawaban</button><button type="button" class="btn" data-do="reset">Ulangi</button></div>
     <div class="feed" aria-live="polite"></div>
   </div>
   <div class="box">
-    <label for="own"><b>Tulis satu pertanyaan populasi buatan Anda sendiri untuk kasus anjing ini.</b></label>
+    <label for="own"><b>Tulis satu pertanyaan populasi buatan Anda untuk skenario anjing ini.</b></label>
     <textarea id="own" placeholder="Pertanyaan saya"></textarea>
-    <details><summary>Bandingkan dengan contoh</summary><div><p>“Apakah porsi anjing sakit lebih tinggi pada anjing yang berkeliaran daripada anjing yang dipelihara di dalam pagar?” Periksa pertanyaan Anda: apakah menyangkut kelompok, bisa dihitung, dan punya pembanding?</p></div></details>
+    <details><summary>Bandingkan dengan contoh</summary><div><p>“Apakah porsi anjing sakit lebih tinggi pada anjing yang berkeliaran daripada anjing yang dipelihara di dalam pagar?” Periksa pertanyaan Anda: apakah menyangkut kelompok, dapat dihitung, dan punya pembanding?</p></div></details>
   </div>
 </section>
 
-<!-- 8 -->
-<section id="s8" data-nav="Tinjau pilihan awal">
-  <p class="eyebrow">Bagian 8</p>
-  <h2>Kembali ke satu ayam mati</h2>
+<section id="s9" data-nav="Tinjau pilihan awal">
+  <p class="eyebrow">Bagian 9</p>
+  <h2>Tinjau kembali pilihan Anda</h2>
   <div class="box" id="recall" aria-live="polite"></div>
-  <h3>Poin utama</h3>
+  <h3>Poin-poin utama</h3>
   <ol class="habits">
-    <li><div><b>Epidemiologi mengkaji peristiwa kesehatan pada populasi</b><span>Hasilnya dipakai untuk mengendalikan masalah kesehatan.</span></div></li>
-    <li><div><b>Tiga kegiatannya adalah distribusi, determinan, dan penerapan</b><span>Ketiganya terbaca dalam definisi lengkap.</span></div></li>
+    <li><div><b>Satu bangkai menjelaskan satu ayam</b><span>Masalah populasi dipahami lewat hitungan dan perbandingan pada kelompok.</span></div></li>
+    <li><div><b>Angka dibaca bersama penyebut dan pembanding</b><span>120 kematian berarti 1,5% dari 8.000 ayam, sekitar 15 kali tingkat dasar.</span></div></li>
+    <li><div><b>Epidemiologi mengkaji peristiwa kesehatan pada populasi</b><span>Kegiatannya mencakup distribusi, determinan, dan penerapan.</span></div></li>
+    <li><div><b>Tindakan berjalan selagi bukti dikumpulkan</b><span>Hal yang belum diketahui dinyatakan dengan jelas.</span></div></li>
     <li><div><b>Perspektif klinis dan populasi saling melengkapi</b><span>Hewan sakit tetap diperiksa, dan kelompoknya ikut dikaji.</span></div></li>
-    <li><div><b>Angka dibaca bersama penyebut dan pembanding</b><span>Kesimpulan mengikuti bukti yang sudah ada.</span></div></li>
   </ol>
   <div class="row">
     <span class="btn" aria-disabled="true">Berikutnya: Status penyakit dan tujuan (segera hadir)</span>
@@ -624,16 +549,16 @@ footer{margin-top:56px;border-top:1px solid var(--rule);padding-top:24px;font-si
   <details><summary>Istilah kunci dalam bahasa Inggris</summary><div><ul>
     <li>Epidemiologi (<em lang="en">epidemiology</em>), distribusi (<em lang="en">distribution</em>), determinan (<em lang="en">determinant</em>), penerapan (<em lang="en">application</em>)</li>
     <li>Peristiwa kesehatan (<em lang="en">health event</em>), populasi tertentu (<em lang="en">specified population</em>)</li>
-    <li>Perspektif populasi (<em lang="en">population perspective</em>), klinisi (<em lang="en">clinician</em>), epidemiolog (<em lang="en">epidemiologist</em>)</li>
-    <li>Penyebut (<em lang="en">denominator</em>), tingkat dasar (<em lang="en">baseline</em>), biosekuriti (<em lang="en">biosecurity</em>)</li>
+    <li>Perspektif klinis (<em lang="en">clinical perspective</em>), perspektif populasi (<em lang="en">population perspective</em>), epidemiolog (<em lang="en">epidemiologist</em>)</li>
+    <li>Penyebut (<em lang="en">denominator</em>), tingkat dasar (<em lang="en">baseline</em>), nekropsi (<em lang="en">necropsy</em>), kultur bakteri (<em lang="en">bacterial culture</em>), biosekuriti (<em lang="en">biosecurity</em>)</li>
   </ul></div></details>
   <details><summary>Sumber rujukan</summary><div><ol class="refs">
     <li>Last, J. M. (Ed.). (2001). <em>A dictionary of epidemiology</em> (4th ed.). Oxford University Press.</li>
-    <li>World Organisation for Animal Health. Informasi penyakit tifoid unggas. <a href="https://www.woah.org/?p=44486" target="_blank" rel="noopener">woah.org</a></li>
-    <li>Merck Veterinary Manual. Fowl typhoid. <a href="https://www.merckvetmanual.com/poultry/salmonelloses-in-poultry/fowl-typhoid" target="_blank" rel="noopener">merckvetmanual.com</a></li>
-    <li>Department of Primary Industries and Regions, South Australia. <em>Salmonella</em> Enteritidis. <a href="https://pir.sa.gov.au/biosecurity/animal_health/animal_species/poultry/salmonella_enteritidis" target="_blank" rel="noopener">pir.sa.gov.au</a></li>
+    <li>World Organisation for Animal Health. (2018). Fowl typhoid and pullorum disease (Chapter 3.3.7). In <em>Manual of diagnostic tests and vaccines for terrestrial animals</em>. <a href="https://woah.org/fileadmin/Home/fr/Health_standards/tahm/3.03.07_FOWL_TYPHOID.pdf" target="_blank" rel="noopener">woah.org</a></li>
+    <li>World Organisation for Animal Health. (2022). Salmonellosis (Chapter 3.10.7). In <em>Manual of diagnostic tests and vaccines for terrestrial animals</em>. <a href="https://woah.org/fileadmin/Home/fr/Health_standards/tahm/3.10.07_SALMONELLOSIS.pdf" target="_blank" rel="noopener">woah.org</a></li>
   </ol></div></details>
-  <p style="margin-top:16px">Epidemiologi dan Ekonomi Veteriner, Universitas Hasanuddin</p>
+  <p style="margin-top:16px">Skenario dan angka di halaman ini fiktif.</p>
+  <p>Epidemiologi dan Ekonomi Veteriner, Universitas Hasanuddin</p>
 </footer>
 </main>
 </div>
@@ -679,18 +604,7 @@ $$(".term").forEach(el => {
 document.addEventListener("click", e => { if (!e.target.closest(".term")) hideTip(); });
 document.addEventListener("keydown", e => { if (e.key === "Escape") { hideTip(); id("topnav").open = false; } });
 
-/* Kemajuan aktivitas */
-const acts = $$("[data-act]"), done = new Set();
-function setDone(a, yes) {
-  yes ? done.add(a) : done.delete(a);
-  id("prog-text").textContent = done.size + " dari " + acts.length + " aktivitas selesai";
-  $$("progress").forEach(p => { p.max = acts.length; p.value = done.size; });
-  $$("main section").forEach(s => {
-    const own = acts.filter(x => s.contains(x));
-    const all = own.length && own.every(x => done.has(x));
-    $$('a[href="#' + s.id + '"] .tick').forEach(t => { t.textContent = all ? "✓" : ""; });
-  });
-}
+/* Umpan balik */
 function say(box, kind, html) { box.innerHTML = html ? '<div class="msg ' + kind + '">' + html + "</div>" : ""; }
 
 /* Elemen span yang berperan sebagai tombol */
@@ -701,7 +615,7 @@ document.addEventListener("keydown", e => {
 /* Daftar isi */
 const secs = $$("main section");
 [id("toc"), id("toc-m")].forEach(ol => {
-  ol.innerHTML = secs.map((s, i) => '<li><a href="#' + s.id + '"><span class="n">' + (i + 1) + "</span><span>" + s.dataset.nav + '</span><span class="tick" aria-label=""></span></a></li>').join("");
+  ol.innerHTML = secs.map((s, i) => '<li><a href="#' + s.id + '"><span class="n">' + (i + 1) + "</span><span>" + s.dataset.nav + '</span></a></li>').join("");
 });
 id("toc-m").addEventListener("click", e => { if (e.target.closest("a")) id("topnav").open = false; });
 let ticking = false;
@@ -721,95 +635,41 @@ function seg(el, fn) {
   fn(bs[0].dataset.v);
 }
 
-/* Bagian 1 dan 8: pilihan awal */
+/* Bagian 1 dan 9: pilihan awal */
 const FIRST = {
-  a: ["Membedah ayam itu", "Pemeriksaan ini berguna untuk mencari petunjuk tentang agen. Hasil satu bangkai belum menunjukkan berapa ayam terdampak atau di petak mana, jadi tanyakan juga catatan kematian."],
-  b: ["Menanyakan jumlah dan letak kematian", "Pertanyaan ini cepat, murah, dan menunjukkan apakah masalahnya menyangkut satu ayam atau kelompok. Pada skenario ini jawabannya mengarahkan pemeriksaan ke seluruh peternakan, dengan A1 dan B1 lebih dulu. Nekropsi tetap dilakukan."],
-  c: ["Memberi antibiotik ke seluruh ayam", "Penyebab dan luas masalahnya belum diketahui. Pemberian antibiotik tanpa dasar berisiko mendorong resistansi, meninggalkan residu pada telur, dan mengaburkan hasil uji."]
+  a: ["Membedah beberapa bangkai", "Pembedahan memberi dugaan tentang penyebab. Bangkai yang paling berguna lebih mudah dipilih setelah diketahui di petak mana ayam mati dan sejak kapan."],
+  b: ["Menghitung kematian di tiap bagian kandang", "Hitungan ini cepat dan menunjukkan seberapa luas masalahnya, di mana, dan sejak kapan. Informasi itu mengarahkan pengambilan sampel."],
+  c: ["Memberikan antibiotik kepada seluruh ayam", "Penyebab dan luas masalahnya belum diketahui. Pemberian antibiotik tanpa dasar berisiko mendorong resistansi, meninggalkan residu pada telur, dan mengaburkan hasil uji."]
 };
 function recall(v) {
   const box = id("recall");
   if (!v) { box.innerHTML = '<p>Anda belum membuat pilihan awal. <a href="#s1">Pilih di bagian 1</a>, lalu kembali ke sini.</p>'; return; }
   box.innerHTML = "<p>Pilihan awal Anda: <b>" + v.toUpperCase() + ". " + FIRST[v][0] + "</b></p><p>" + FIRST[v][1] + "</p>"
-    + (v !== "b" ? "<p><b>Urutan yang disarankan:</b> mulai dari B. " + FIRST.b[1] + "</p>" : "")
-    + "<p>Sebutkan sekarang satu pertanyaan tambahan yang akan Anda ajukan kepada pekerja kandang.</p>";
+    + (v !== "b" ? "<p><b>Saran: mulai dari B.</b> " + FIRST.b[1] + "</p>" : "")
+    + "<p>Di lapangan, penghitungan, pengambilan sampel, dan biosekuriti berjalan hampir bersamaan.</p>";
 }
 function pick(v) {
   $$("#first .choice").forEach(b => b.setAttribute("aria-pressed", b.dataset.v === v));
-  if (v) { say($("#a-first .feed"), "info", 'Pilihan ' + v.toUpperCase() + ' tersimpan. Lanjutkan ke bagian 2.'); setDone(id("a-first"), true); }
+  if (v) say($("#a-first .feed"), "info", "Pilihan " + v.toUpperCase() + " tersimpan. Lanjutkan ke bagian 2.");
   recall(v);
 }
 $$("#first .choice").forEach(b => b.addEventListener("click", () => { store.set("eev-s11-pilihan", b.dataset.v); pick(b.dataset.v); }));
 
-/* Bagian 2: peta */
+/* Bagian 2 dan 4: peta */
 const PENS = [["A1", 50], ["A2", 5], ["A3", 5], ["A4", 5], ["B1", 40], ["B2", 5], ["B3", 5], ["B4", 5]];
+const drawFarm = (el, label, dead) => {
+  el.innerHTML = '<div class="water">Air masuk</div>' + PENS.map(([n, d]) => {
+    const k = dead ? d / 5 : 0;
+    return '<div class="pen"><b>' + n + '</b><div class="dots" aria-hidden="true">' + Array.from({ length: 200 }, (_, i) => "<i" + (i < k ? ' class="d"' : "") + "></i>").join("") + "</div><small>" + label(d) + "</small></div>";
+  }).join("");
+};
+drawFarm(id("farm-pop"), () => "1.000 ayam", false);
 const farm = id("farm");
-farm.innerHTML = '<div class="water">Air masuk</div>' + PENS.map(([n, d]) => {
-  const k = Math.max(1, Math.round(d / 10));
-  return '<div class="pen"><b>' + n + '</b><div class="dots">' + Array.from({ length: 100 }, (_, i) => "<i" + (i < k ? ' class="d"' : "") + "></i>").join("") + "</div><small>" + d + " mati</small></div>";
-}).join("");
-const VIEW = {
-  one: ["Satu ayam di petak A1 disorot.",
-    ["Apa perubahan pada tubuh ayam ini?", "Apakah agen tertentu ditemukan pada ayam ini?"],
-    ["Apakah ayam lain terdampak?", "Apakah kematian ini tidak biasa?", "Di mana tindakan perlu dimulai?"]],
-  pen: ["Petak A1 disorot: 50 dari 1.000 ayam mati.",
-    ["Berapa ayam yang mati di A1? 50 dari 1.000, atau 5%.", "Apakah itu di atas tingkat dasar? Ya, sekitar 50 kali."],
-    ["Apakah petak lain mengalami hal serupa?", "Apakah A1 berbeda dari petak lain?"]],
-  farm: ["Delapan petak: A1 50 mati, B1 40 mati, enam petak lain masing-masing 5 mati.",
-    ["Berapa porsi kematian seluruhnya? 1,5%.", "Di mana kematian menumpuk? A1 dan B1.", "Apakah petak lain ikut terdampak? Ya, di atas tingkat dasar."],
-    ["Apa penyebab perbedaan antarpetak?", "Serovar apa yang terlibat?", "Apakah telur yang beredar membawa Salmonella?"]]
-};
 seg(id("view"), v => {
-  farm.dataset.view = v; farm.setAttribute("aria-label", "Denah peternakan. " + VIEW[v][0]);
-  id("can").innerHTML = VIEW[v][1].map(t => "<li>" + t + "</li>").join("");
-  id("cannot").innerHTML = VIEW[v][2].map(t => "<li>" + t + "</li>").join("");
+  const label = d => v === "n" ? d + " mati" : (d / 10).toLocaleString("id-ID", { minimumFractionDigits: 1 }) + "% mati";
+  drawFarm(farm, label, true);
+  farm.setAttribute("aria-label", "Denah peternakan. " + PENS.map(([n, d]) => n + ": " + label(d)).join(", ") + ".");
 });
-
-/* Bagian 3: dua cara berpikir */
-const LENS = {
-  ind: [["Pertanyaan utama", "Ayam ini sakit apa, dan bagaimana menanganinya?"], ["Data yang dicari", "Riwayat ayam, tanda klinis, hasil nekropsi, dan uji laboratorium."], ["Contoh tindakan", "Menangani atau mengisolasi ayam sakit dan memeriksa bangkai."], ["Mudah terlewat", "Penyebaran masalah di kandang dapat terlewat."]],
-  pop: [["Pertanyaan utama", "Berapa ayam terdampak, di mana, kapan, dan faktor apa yang berkaitan?"], ["Data yang dicari", "Jumlah ayam, catatan kematian per petak dan per hari, tingkat dasar, pakan, air, dan asal ayam."], ["Contoh tindakan", "Memperketat biosekuriti, menahan telur, dan membandingkan antarpetak."], ["Mudah terlewat", "Rincian penyakit pada satu hewan tetap memerlukan pemeriksaan klinis."]]
-};
-seg(id("lens"), v => { id("lens-out").innerHTML = LENS[v].map(([a, b]) => "<p><b>" + a + ".</b> " + b + "</p>").join(""); });
-
-/* Bagian 4: angka */
-const ROWS = [["Tingkat dasar, per petak", 1, 1000, "base"], ["Petak A1", 50, 1000, "hot"], ["Petak B1", 40, 1000, "hot"], ["Tiap petak lain", 5, 1000, ""], ["Seluruh peternakan", 120, 8000, "total"]];
-const fmt = (n, d = 0) => n.toLocaleString("id-ID", { minimumFractionDigits: d, maximumFractionDigits: d });
-const NOTE = {
-  n: "<b>Jumlah.</b> Angka 120 terlihat paling besar karena dihitung dari 8.000 ayam. Jumlah dari kelompok berbeda ukuran sulit dibandingkan.",
-  p: "<b>Persen.</b> Penyebut disamakan. Seluruh peternakan (1,5%) berada di antara petak terparah dan petak lain.",
-  x: "<b>Kali tingkat dasar.</b> Setiap petak berada di atas tingkat dasar, termasuk enam petak yang tampak ringan."
-};
-const barsEl = id("bars");
-barsEl.innerHTML = ROWS.map(r => '<div class="bar ' + r[3] + '"><span>' + r[0] + '</span><span class="track" aria-hidden="true"><span class="fillbar"></span></span><output></output></div>').join("");
-seg(id("metric"), m => {
-  const val = r => m === "n" ? r[1] : m === "p" ? r[1] / r[2] * 100 : (r[1] / r[2]) / .001;
-  const max = Math.max(...ROWS.map(val));
-  $$(".bar", barsEl).forEach((el, i) => {
-    const r = ROWS[i], v = val(r);
-    $(".fillbar", el).style.width = Math.max(.8, v / max * 100) + "%";
-    $("output", el).textContent = m === "n" ? fmt(v) + " dari " + fmt(r[2]) : m === "p" ? fmt(v, 1) + "%" : fmt(v) + " kali";
-  });
-  id("metric-note").innerHTML = NOTE[m];
-});
-
-/* Bagian 5: bedah definisi */
-const PARTS = [
-  ["Kajian", "Penelaahan yang sistematis dan berdasar data.", "Kematian dicatat dan dihitung dengan cara yang sama di setiap petak.", "Apakah datanya dikumpulkan dengan cara yang jelas?"],
-  ["Distribusi", "Seberapa sering peristiwa terjadi, pada hewan mana, di mana, dan kapan.", "90 dari 120 kematian ada di A1 dan B1.", "Hewan mana, di mana, dan kapan?"],
-  ["Determinan", "Faktor yang mengubah frekuensi peristiwa kesehatan, misalnya agen, ciri hewan, lingkungan, dan pengelolaan.", "Air, pakan, dan asal ayam masih berupa dugaan.", "Apa yang berbeda antara kelompok dengan kejadian tinggi dan rendah?"],
-  ["Keadaan atau kejadian terkait kesehatan", "Keadaan berlangsung selama beberapa waktu, misalnya terinfeksi. Kejadian muncul pada satu waktu, misalnya mati. Mata kuliah menyebutnya peristiwa kesehatan.", "Infeksi Salmonella, kematian, dan penurunan produksi telur bila ada.", "Peristiwa apa yang dihitung?"],
-  ["Populasi tertentu", "Kelompok yang hewan, tempat, dan periodenya ditetapkan.", "8.000 petelur di delapan petak selama sepekan terakhir.", "Populasinya siapa?"],
-  ["Penerapan", "Pemakaian hasil kajian untuk mencegah dan mengendalikan masalah kesehatan.", "Biosekuriti diperketat dan telur ditahan sambil menunggu hasil uji.", "Apa tindakan dengan bukti yang ada sekarang?"]
-];
-const parts = $$("#deflong .part");
-function part(i) {
-  parts.forEach((b, k) => b.setAttribute("aria-pressed", k === i));
-  const p = PARTS[i];
-  id("explain").innerHTML = "<h4>" + (i + 1) + ". " + p[0] + "</h4><p>" + p[1] + "</p><dl><dt>Di peternakan ini</dt><dd>" + p[2] + "</dd><dt>Tanyakan</dt><dd>" + p[3] + "</dd></dl>";
-}
-parts.forEach((b, i) => b.addEventListener("click", () => part(i)));
-part(0);
 
 /* Isian pilihan: dropdown atau tombol radio */
 $$("[data-select]").forEach(a => {
@@ -817,7 +677,7 @@ $$("[data-select]").forEach(a => {
   const picked = q => q.tagName === "SELECT" ? q : $("input:checked", q);
   const target = q => q.tagName === "SELECT" ? q : picked(q).closest(".opt");
   const clear = () => { $$(".ok, .bad", a).forEach(x => { if (!x.classList.contains("msg")) x.classList.remove("ok", "bad"); }); say(feed, "", ""); };
-  a.addEventListener("change", () => { clear(); setDone(a, false); });
+  a.addEventListener("change", () => { clear(); });
   $('[data-do="check"]', a).addEventListener("click", () => {
     clear();
     if (qs.some(q => !picked(q) || !picked(q).value)) { say(feed, "info", "Isi semua pilihan lebih dulu."); return; }
@@ -825,9 +685,9 @@ $$("[data-select]").forEach(a => {
     qs.forEach((q, i) => { const ok = picked(q).value === "c"; target(q).classList.add(ok ? "ok" : "bad"); if (!ok) wrong.push("<br>Pilihan " + (i + 1) + ": " + q.dataset.why); });
     if (wrong.length) say(feed, "bad", "<b>" + (qs.length - wrong.length) + " dari " + qs.length + " benar.</b> Perbaiki pilihan yang ditandai merah." + wrong.join(""));
     else say(feed, "ok", "<b>Semua benar.</b>" + qs.map((q, i) => "<br>" + (i + 1) + ". " + q.dataset.why).join(""));
-    setDone(a, !wrong.length);
+
   });
-  $('[data-do="reset"]', a).addEventListener("click", () => { qs.forEach(q => { if (q.tagName === "SELECT") q.value = ""; else $$("input", q).forEach(i => { i.checked = false; }); }); clear(); setDone(a, false); });
+  $('[data-do="reset"]', a).addEventListener("click", () => { qs.forEach(q => { if (q.tagName === "SELECT") q.value = ""; else $$("input", q).forEach(i => { i.checked = false; }); }); clear(); });
 });
 
 /* Sortir kartu */
@@ -847,7 +707,7 @@ $$("[data-sorter]").forEach((a, n) => {
     pool.appendChild(b); return b;
   });
   function choose(c) { sel = c; cards.forEach(x => x.setAttribute("aria-pressed", x === c)); a.classList.toggle("picking", !!c); }
-  function unmark() { cards.forEach(c => { c.classList.remove("ok", "bad"); c.textContent = c.dataset.text; }); say(feed, "", ""); setDone(a, false); }
+  function unmark() { cards.forEach(c => { c.classList.remove("ok", "bad"); c.textContent = c.dataset.text; }); say(feed, "", ""); }
   function move(c, to) { unmark(); to.appendChild(c); choose(null); }
   bins.forEach(b => {
     b.addEventListener("click", () => { if (sel) move(sel, b); });
@@ -861,15 +721,12 @@ $$("[data-sorter]").forEach((a, n) => {
     cards.forEach(c => { const ok = c.parentElement.dataset.k === c.dataset.k; c.classList.add(ok ? "ok" : "bad"); c.innerHTML = '<span class="mark">' + (ok ? "✓" : "✗") + "</span>"; c.append(c.dataset.text); if (!ok) wrong.push("<br>“" + c.dataset.text + "”: " + c.dataset.why); });
     if (wrong.length) say(feed, "bad", "<b>" + (cards.length - wrong.length) + " dari " + cards.length + " benar.</b> Pindahkan kartu bertanda ✗." + wrong.join(""));
     else say(feed, "ok", "<b>Semua benar.</b>" + cards.map(c => "<br>• " + c.dataset.why).join(""));
-    setDone(a, !wrong.length);
+
   });
   $('[data-do="reset"]', a).addEventListener("click", () => { unmark(); choose(null); cards.forEach(c => pool.appendChild(c)); });
 });
 
 /* Mulai */
-setDone(null, false); done.clear();
-id("prog-text").textContent = "0 dari " + acts.length + " aktivitas selesai";
-$$("progress").forEach(p => { p.max = acts.length; p.value = 0; });
 const saved = store.get("eev-s11-pilihan");
 pick(FIRST[saved] ? saved : null);
 spy();
