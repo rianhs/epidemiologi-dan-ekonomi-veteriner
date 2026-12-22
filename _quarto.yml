@@ -5,6 +5,7 @@ project:
     - "index.html"
     - "img/dosen/*"
     - "bahan-tayang/*.html"
+    - "modul/*.html"
     - "assets/fonts/*"
 
 website:

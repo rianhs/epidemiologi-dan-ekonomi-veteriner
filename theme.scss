@@ -48,32 +48,29 @@ a:hover { text-decoration: underline; text-underline-offset: 0.18em; }
 /* Peta mata kuliah: tahap, kompetensi (akordeon), subkompetensi */
 .map-tools { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem; padding-bottom: .9rem; border-bottom: 1px solid var(--strong); }
 #quarto-document-content p.map-legend { margin: 0; font-weight: 600; color: var(--muted); font-size: .9rem; }
-.btn-toggle { padding: .4rem .95rem; border-radius: 8px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); font: inherit; font-weight: 600; font-size: .9rem; cursor: pointer; transition: border-color .2s; }
-.btn-toggle:hover { border-color: var(--accent); }
 .m-stage { margin-top: 2.5rem; scroll-margin-top: 24px; }
 #quarto-document-content .m-stage h3 { display: flex; align-items: center; gap: .6rem; margin: 0 0 .3rem; font-size: 1.2rem; }
 #quarto-document-content p.m-desc { margin: 0 0 .9rem; color: var(--muted); font-size: .95rem; }
-.m-list, .m-skills { list-style: none; margin: 0; padding: 0; }
+.m-list { list-style: none; margin: 0; padding: 0; }
 .m-list { display: flex; flex-direction: column; gap: .5rem; }
-.m-list > li { position: relative; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; transition: border-color .2s; }
+.m-list > li { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .7rem 1rem; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; transition: border-color .2s; }
 .m-list > li:hover { border-color: var(--accent); }
-.m-list summary, .node-scope summary { list-style: none; cursor: pointer; }
-.m-list details, .node-scope { margin: 0; }
-#quarto-document-content .m-list summary, #quarto-document-content .node-scope summary { margin: 0; color: var(--ink); }
+.node-scope summary { list-style: none; cursor: pointer; }
+.node-scope { margin: 0; }
+#quarto-document-content .node-scope summary { margin: 0; color: var(--ink); }
 #quarto-document-content .node-scope summary { color: var(--muted); }
-.m-list summary::-webkit-details-marker, .node-scope summary::-webkit-details-marker { display: none; }
-.m-list summary { display: grid; grid-template-columns: 1rem 2.8rem minmax(0, 1fr) auto; gap: .6rem; align-items: baseline; padding: .8rem 5.2rem .8rem 1rem; }
-.m-list summary::before, .node-scope summary::before { content: "\25B6"; font-size: .65rem; color: var(--muted); }
-.m-list details[open] > summary::before, .node-scope[open] > summary::before { content: "\25BC"; }
+.node-scope summary::-webkit-details-marker { display: none; }
+.node-scope summary::before { content: "\25B6"; font-size: .65rem; color: var(--muted); }
+.node-scope[open] > summary::before { content: "\25BC"; }
 .m-name { font-weight: 600; color: var(--ink); }
 .m-meta { font-size: .85rem; color: var(--muted); text-align: right; }
 .m-badge { display: inline-block; margin-left: .5rem; padding: .05rem .55rem; border-radius: 999px; background: var(--tint); color: var(--accent); font-size: .78rem; font-weight: 600; white-space: nowrap; }
-.m-open { position: absolute; top: .65rem; right: .8rem; padding: .15rem .7rem; border: 1px solid var(--line); border-radius: 6px; font-size: .85rem; font-weight: 600; }
+.m-row { display: grid; grid-template-columns: 2.8rem minmax(0, 1fr) auto; gap: .6rem; align-items: baseline; flex: 1; min-width: 0; }
+.m-links { display: flex; gap: .5rem; flex: none; }
+.m-open { padding: .15rem .7rem; border: 1px solid var(--line); border-radius: 6px; font-size: .85rem; font-weight: 600; }
 .m-open:hover { border-color: var(--accent); text-decoration: none; }
-.m-skills { border-top: 1px solid var(--line); padding: .35rem 0; }
-.m-skills a { display: grid; grid-template-columns: 3.4rem minmax(0, 1fr) auto; gap: .6rem; align-items: baseline; padding: .4rem 1rem .4rem 2.6rem; color: var(--ink); font-size: .95rem; }
-.m-skills a:hover { background: var(--surface-2); text-decoration: none; }
-.m-skills a:hover .m-skill { text-decoration: underline; text-underline-offset: .18em; }
+.m-open.m-modul { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.m-open.m-modul:hover { color: var(--accent-ink); filter: brightness(1.08); }
 
 /* Halaman kompetensi: posisi dalam tahap */
 .page-code { display: flex; align-items: center; gap: .5rem; margin: 22px 0 0; font-size: .9rem; font-weight: 600; color: var(--muted); }
@@ -123,11 +120,10 @@ main:has(.node-card) .comp-pager { margin-left: -56px; }
   .comp-pager { grid-template-columns: 1fr; }
 }
 @media (max-width: 600px) {
-  .m-list summary { grid-template-columns: 1rem 2.6rem minmax(0, 1fr); padding-right: 4.8rem; }
-  .m-meta { grid-column: 3; text-align: left; }
-  .m-meta .m-badge { margin-left: .25rem; }
-  .m-skills a { grid-template-columns: 3.2rem minmax(0, 1fr); padding-left: 1rem; }
-  .m-skills .m-badge { grid-column: 2; justify-self: start; margin-left: 0; }
+  .m-list > li { flex-wrap: wrap; }
+  .m-row { grid-template-columns: 2.6rem minmax(0, 1fr); }
+  .m-links { margin-left: 3.2rem; }
+  .m-meta { grid-column: 2; text-align: left; }
   main:has(.node-card) > section.level2 { padding-left: 42px; }
   main:has(.node-card) > section.level2::before { width: 30px; height: 30px; font-size: .8rem; }
   main:has(.node-card) > section.level2::after { left: 14px; top: 30px; }
@@ -204,7 +200,8 @@ body.quarto-dark #quarto-document-content .home h2.grad { width: fit-content; ma
 .home h2 .anchorjs-link { display: none; }
 
 /* Bahan ajar: jenis bahan ajar */
-.type-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 24px; }
+.type-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin-top: 24px; }
+@media (max-width: 1100px) { .type-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .type-card { display: flex; flex-direction: column; padding: 24px; color: var(--ink); }
 a.type-card { transition: border-color .2s, transform .2s, box-shadow .2s; }
 a.type-card:hover { color: var(--ink); text-decoration: none; border-color: var(--accent); transform: translateY(-3px); box-shadow: 0 12px 28px -14px var(--shadow); }
