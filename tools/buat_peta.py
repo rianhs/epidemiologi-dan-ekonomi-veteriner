@@ -9,8 +9,11 @@ Hasil pemeriksaan dicetak sebagai peringatan. Di bahan-ajar.md, skrip mengganti 
 penanda "peta:mulai" dan "peta:selesai". Bagian lain disunting dengan tangan.
 Prasyarat diperiksa di sini untuk penyusun materi dan tidak ditampilkan di situs.
 
-Daftar bahan tidak ditulis oleh skrip ini. Penanda seperti <!--aksi:S2.1--> diisi saat render
-oleh tools/bahan.lua dari bahan-tayang/daftar.yml.
+Tautan modul ditulis oleh skrip ini. Skrip mencari berkas modul di folder modul/ dengan pola
+NN-00-*.html (NN adalah nomor kompetensi dua angka, misalnya 04-00-kualitas-uji-diagnostik.html).
+Peta dan halaman kompetensi hanya menaut ke modul sebuah kompetensi, tidak ke bahan per subkompetensi.
+Submodul dibuka dari dalam modulnya. Bahan tayang dinonaktifkan sementara, sehingga skrip ini tidak
+menulis penanda bahan tayang.
 """
 import os, re, sys, html
 
@@ -18,10 +21,10 @@ ref, site = sys.argv[1], sys.argv[2]
 s = open(ref, encoding='utf-8').read()
 
 # ---------------- baca 02 ----------------
-comps = re.findall(r'^\| (C\d+) \| (T\d|Integrasi) \| (.+?) \| (.+?) \| (\d+) \| ([a-z0-9-]+) \|$', s, re.M)
+comps = re.findall(r'^\| (C\d+) \| (\d+) \| (T\d) \| (.+?) \| (.+?) \| (\d+) \| ([a-z0-9-]+) \|$', s, re.M)
 skills = re.findall(r'^\| (S(\d+)\.\d+) \| (.+?) \| (.+?) \| (.+?) \| (.+?) \|$', s, re.M)
 xs = re.findall(r'^\| (X\d) \| (.+?) \|$', s, re.M)
-C = {c[0]: dict(code=c[0], tahap=c[1], nama=c[2], capaian=c[3], n=int(c[4]), slug=c[5]) for c in comps}
+C = {c[0]: dict(code=c[0], pekan=int(c[1]), tahap=c[2], nama=c[3], capaian=c[4], n=int(c[5]), slug=c[6]) for c in comps}
 S = {}
 for code, cn, nama, capaian, cakupan, pre in skills:
     S[code] = dict(code=code, comp='C' + cn, nama=nama, capaian=capaian, cakupan=cakupan,
@@ -30,7 +33,9 @@ X = dict(xs)
 
 # ---------------- periksa 02 ----------------
 warn = []
+if not C: warn.append('tabel kompetensi di 02 tidak terbaca')
 for c in C.values():
+    if c['pekan'] != int(c['code'][1:]): warn.append(f"{c['code']}: pekan {c['pekan']} tidak sama dengan nomor kompetensi")
     n = sum(1 for v in S.values() if v['comp'] == c['code'])
     if n != c['n']:
         warn.append(f"{c['code']}: tabel kompetensi menyebut {c['n']} subkompetensi, rinciannya {n}")
@@ -67,43 +72,47 @@ for k, t in [(k, v['nama'] + ' ' + v['capaian']) for k, v in {**S, **C}.items()]
 # ---------------- bantuan ----------------
 TAHAP = [
  ("T0", "d0", "Tahap 0", "Mengapa epidemiologi?", "Apa itu epidemiologi dan ekonomi veteriner, serta cara melihat masalah kesehatan hewan sebagai masalah populasi."),
- ("T1", "d1", "Tahap 1", "Apa yang terjadi?", "Tentukan populasi dan kasus, kumpulkan data, nilai uji diagnostik, dan deskripsikan pola penyakit."),
- ("T2", "d2", "Tahap 2", "Mengapa ia terjadi?", "Bandingkan kelompok, analisis beberapa faktor secara bersamaan, telaah laporan, rancang kajian, dan selidiki wabah."),
+ ("T1", "d1", "Tahap 1", "Apa yang terjadi?", "Tentukan populasi dan kasus, kumpulkan data, nilai uji diagnostik, gambarkan pola penyakit, dan telaah sistem surveilans."),
+ ("T2", "d2", "Tahap 2", "Mengapa ia terjadi?", "Bandingkan kelompok, analisis beberapa faktor secara bersamaan, telaah dan rancang kajian observasional, dan selidiki wabah."),
  ("T3", "d3", "Tahap 3", "Apa yang dapat terjadi?", "Proyeksikan penyebaran penyakit dalam populasi dan nilai risiko masuknya penyakit."),
- ("T4", "d4", "Tahap 4", "Apa yang perlu dilakukan?", "Pilih intervensi dan bandingkan dari sisi kesehatan dan ekonomi."),
+ ("T4", "d4", "Tahap 4", "Apa yang perlu dilakukan?", "Susun opsi intervensi dan bandingkan dari sisi kesehatan dan ekonomi."),
  ("T5", "d5", "Tahap 5", "Apakah intervensinya berhasil?", "Nilai apakah intervensi mengubah penyakit atau mengubah cara deteksinya."),
- ("Integrasi", "integration", "Integrasi", "Semua pertanyaan bersama", "Gabungkan bukti menjadi satu strategi dan pertahankan strategi itu."),
 ]
-VAR = {"T0": "--d0", "T1": "--d1", "T2": "--d2", "T3": "--d3", "T4": "--d4", "T5": "--d5", "Integrasi": "--dint"}
+VAR = {"T0": "--d0", "T1": "--d1", "T2": "--d2", "T3": "--d3", "T4": "--d4", "T5": "--d5"}
 def e(t): return html.escape(t, quote=True)
+def miring(t): return re.sub(r'\*([^*]+)\*', r'<em>\1</em>', t)
 def anc(code): return code.lower().replace('.', '-')
 def comp_url(c): return f"kompetensi/{C[c]['slug']}.html"
-def skill_url(k): return f"{comp_url(S[k]['comp'])}#{anc(k)}"
+
+# Modul: berkas modul/NN-00-*.html milik tiap kompetensi (NN dua angka). Templat tidak dihitung.
+MODUL = {}
+if os.path.isdir(f'{site}/modul'):
+    for f in sorted(os.listdir(f'{site}/modul')):
+        m = re.match(r'^(\d{2})-00-.+\.html$', f)
+        if m: MODUL['C' + str(int(m.group(1)))] = f
+def modul_url(c, awal): return f"{awal}modul/{MODUL[c]}"
 
 nC, nS = len(C), len(S)
 
 # ---------------- peta mata kuliah di bahan-ajar.md ----------------
 peta = ['<p class="section-lead">Mata kuliah ini disusun untuk menjawab lima pertanyaan utama. Setiap pertanyaan dibahas dalam satu tahap. '
-        'Tahap 0 diberikan lebih dulu untuk mengajarkan cara berpikir pada tingkat populasi. Setiap tahap berisi kompetensi, dan setiap kompetensi memiliki beberapa subkompetensi. '
+        'Tahap 0 diberikan lebih dulu untuk mengajarkan cara berpikir pada tingkat populasi. Setiap tahap berisi kompetensi yang dipelajari satu per pekan, dan setiap kompetensi memiliki beberapa subkompetensi. '
         f'Mata kuliah ini memiliki {nC} kompetensi dan {nS} subkompetensi.</p>',
         '<p class="section-lead">Kompetensi diberi kode C, sedangkan subkompetensi diberi kode S. Sebagai contoh, S4.3 adalah subkompetensi ketiga dari kompetensi C4. '
-        f'Klik sebuah baris kompetensi (C1–C{nC}) untuk melihat subkompetensi di dalamnya.</p>',
-        '<div class="map-tools"><p class="map-legend">Tahap <span aria-hidden="true">›</span> Kompetensi <span aria-hidden="true">›</span> Subkompetensi</p>'
-        '<button type="button" class="btn-toggle" id="map-toggle">Buka semua</button></div>']
-for t, did, tn, q, desc in TAHAP:
-    peta += [f'<div class="m-stage" id="{did}" style="--dc:var({VAR[t]})">',
+        'Buka halaman sebuah kompetensi untuk melihat subkompetensinya, atau buka modulnya bila sudah tersedia.</p>',
+        '<div class="map-tools"><p class="map-legend">Tahap <span aria-hidden="true">›</span> Kompetensi</p></div>']
+for t_, did, tn, q, desc in TAHAP:
+    peta += [f'<div class="m-stage" id="{did}" style="--dc:var({VAR[t_]})">',
              f'<h3><span class="dot"></span>{tn}. {q}</h3>', f'<p class="m-desc">{desc}</p>', '<ol class="m-list">']
     for c in C.values():
-        if c['tahap'] != t: continue
-        milik = [v for v in S.values() if v['comp'] == c['code']]
-        lis = ''.join(
-            f'<li><a href="{skill_url(v["code"])}"><span class="code">{v["code"]}</span><span class="m-skill">{e(v["nama"])}</span><!--ada:{v["code"]}--></a></li>'
-            for v in milik)
+        if c['tahap'] != t_: continue
+        links = f'<a class="m-open" href="{comp_url(c["code"])}" aria-label="Buka halaman {c["code"]} {e(c["nama"])}">Buka</a>'
+        if c['code'] in MODUL:
+            links += f'<a class="m-open m-modul" href="{modul_url(c["code"], "")}" aria-label="Buka modul {c["code"]} {e(c["nama"])}">Modul</a>'
         peta.append(
-            f'<li><details><summary><span class="code">{c["code"]}</span><span class="m-name">{e(c["nama"])}</span>'
-            f'<span class="m-meta">{len(milik)} subkompetensi<!--jumlah:{c["code"]}--></span></summary>'
-            f'<ol class="m-skills">{lis}</ol></details>'
-            f'<a class="m-open" href="{comp_url(c["code"])}" aria-label="Buka halaman {c["code"]} {e(c["nama"])}">Buka</a></li>')
+            f'<li><div class="m-row"><span class="code">{c["code"]}</span><span class="m-name">{e(c["nama"])}</span>'
+            f'<span class="m-meta">Pekan {c["pekan"]} · {c["n"]} subkompetensi</span></div>'
+            f'<div class="m-links">{links}</div></li>')
     peta += ['</ol>', '</div>']
 ba = open(f'{site}/bahan-ajar.md', encoding='utf-8', newline='').read().replace('\r\n', '\n')
 pola = re.compile(r'(<!-- peta:mulai[^\n]*-->\n).*?(<!-- peta:selesai -->)', re.S)
@@ -132,8 +141,10 @@ for i, c in enumerate(daftar):
          f'<p class="page-code"><span class="dot"></span>Kompetensi {c["code"]}</p>',
          f'<h1>{e(c["nama"])}</h1>',
          f'<p class="page-lead">{e(c["capaian"])}.</p>',
-         f'<!--komp:{c["code"]}-->',
          '</header>']
+    if c['code'] in MODUL:
+        L.insert(L.index('</header>'), '<div class="comp-materials"><p>Bahan untuk seluruh kompetensi</p><div class="node-actions">'
+                 f'<a class="node-btn" href="{modul_url(c["code"], "../")}">Modul</a></div></div>')
     setahap = [d for d in daftar if d['tahap'] == c['tahap']]
     if len(setahap) > 1:
         chips = ''.join(
@@ -144,8 +155,7 @@ for i, c in enumerate(daftar):
     for v in milik:
         L += [f'## [{v["code"]}]{{.code}} {v["nama"]} {{#{anc(v["code"])}}}', '', '```{=html}',
               f'<div class="node-card"><p class="node-outcome">{e(v["capaian"])}.</p>'
-              f'<details class="node-scope"><summary>Cakupan</summary><p>{e(v["cakupan"])}</p></details>'
-              f'<!--aksi:{v["code"]}--></div>', '```', '']
+              f'<details class="node-scope"><summary>Cakupan</summary><p>{miring(e(v["cakupan"]))}</p></details></div>', '```', '']
     nav = '<nav class="comp-pager" aria-label="Kompetensi lain">'
     for kelas, label, j in (('prev', 'Sebelumnya', i - 1), ('next', 'Berikutnya', i + 1)):
         if 0 <= j < len(daftar):
