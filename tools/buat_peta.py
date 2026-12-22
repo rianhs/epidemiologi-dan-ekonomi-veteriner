@@ -99,8 +99,9 @@ peta = ['<p class="section-lead">Mata kuliah ini disusun untuk menjawab lima per
         'Tahap 0 diberikan lebih dulu untuk mengajarkan cara berpikir pada tingkat populasi. Setiap tahap berisi kompetensi yang dipelajari satu per pekan, dan setiap kompetensi memiliki beberapa subkompetensi. '
         f'Mata kuliah ini memiliki {nC} kompetensi dan {nS} subkompetensi.</p>',
         '<p class="section-lead">Kompetensi diberi kode C, sedangkan subkompetensi diberi kode S. Sebagai contoh, S4.3 adalah subkompetensi ketiga dari kompetensi C4. '
-        'Buka halaman sebuah kompetensi untuk melihat subkompetensinya, atau buka modulnya bila sudah tersedia.</p>',
-        '<div class="map-tools"><p class="map-legend">Tahap <span aria-hidden="true">›</span> Kompetensi</p></div>']
+        f'Klik sebuah baris kompetensi (C1–C{nC}) untuk melihat subkompetensi di dalamnya. Tombol Buka menuju halaman kompetensi, dan tombol Modul menuju modulnya bila sudah tersedia.</p>',
+        '<div class="map-tools"><p class="map-legend">Tahap <span aria-hidden="true">›</span> Kompetensi <span aria-hidden="true">›</span> Subkompetensi</p>'
+        '<button type="button" class="btn-toggle" id="map-toggle">Buka semua</button></div>']
 for t_, did, tn, q, desc in TAHAP:
     peta += [f'<div class="m-stage" id="{did}" style="--dc:var({VAR[t_]})">',
              f'<h3><span class="dot"></span>{tn}. {q}</h3>', f'<p class="m-desc">{desc}</p>', '<ol class="m-list">']
@@ -109,9 +110,12 @@ for t_, did, tn, q, desc in TAHAP:
         links = f'<a class="m-open" href="{comp_url(c["code"])}" aria-label="Buka halaman {c["code"]} {e(c["nama"])}">Buka</a>'
         if c['code'] in MODUL:
             links += f'<a class="m-open m-modul" href="{modul_url(c["code"], "")}" aria-label="Buka modul {c["code"]} {e(c["nama"])}">Modul</a>'
+        milik = [v for v in S.values() if v['comp'] == c['code']]
+        lis = ''.join(f'<li><span class="code">{v["code"]}</span><span class="m-skill">{e(v["nama"])}</span></li>' for v in milik)
         peta.append(
-            f'<li><div class="m-row"><span class="code">{c["code"]}</span><span class="m-name">{e(c["nama"])}</span>'
-            f'<span class="m-meta">Pekan {c["pekan"]} · {c["n"]} subkompetensi</span></div>'
+            f'<li><details><summary><span class="code">{c["code"]}</span><span class="m-name">{e(c["nama"])}</span>'
+            f'<span class="m-meta">Pekan {c["pekan"]} · {len(milik)} subkompetensi</span></summary>'
+            f'<ol class="m-skills">{lis}</ol></details>'
             f'<div class="m-links">{links}</div></li>')
     peta += ['</ol>', '</div>']
 ba = open(f'{site}/bahan-ajar.md', encoding='utf-8', newline='').read().replace('\r\n', '\n')
